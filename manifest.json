@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-11-30T14:18:04.9212385Z",
+  "generatedAt": "2026-11-30T14:29:22.7494434Z",
   "files": [
     {
       "path": "BepInEx/config/aedenthorn.CraftFromContainers.cfg",
@@ -889,8 +889,8 @@
     },
     {
       "path": "BepInEx/config/BepInEx.cfg",
-      "sha256": "973c6f57fbdc00e22bb61d2d08e274a366a1003a69b4520d038e1cb6f130d0ba",
-      "size": 5802
+      "sha256": "3d460196bb8f993fc71048efc6d1bbc21b5364eefac778df61955138c83cc677",
+      "size": 5592
     },
     {
       "path": "BepInEx/config/Clan/emblems/bajjes.png",
@@ -1524,8 +1524,8 @@
     },
     {
       "path": "BepInEx/config/RustyMods.Almanac.cfg",
-      "sha256": "35529035b1cbd3c289afc3d4df06c4e2919c739343d97b8965395559642b79f9",
-      "size": 14872
+      "sha256": "13cd595bb73243cd1df55016d1d6b88e4b45407e3b13765c0db4f090b02ac06a",
+      "size": 14899
     },
     {
       "path": "BepInEx/config/RustyMods.AlmanacClasses.cfg",
