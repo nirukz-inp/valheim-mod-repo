@@ -1,0 +1,12 @@
+id: firewood
+name: Firewood for the Elder
+description: Elder Runa needs 20 wood before winter.
+giver: elder
+repeat: once
+steps:
+  - { type: gather, target: Wood, amount: 20 }
+rewards:
+  coins: 50
+  items: [ { item: Coal, amount: 10 } ]
+events:
+  onAccept: [ { message: Any wood will do. Bring it back to Runa. } ]

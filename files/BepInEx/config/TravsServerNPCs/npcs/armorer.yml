@@ -1,0 +1,60 @@
+# Armorer Torsten - shield-wall veteran, Brokk's rival. Hand-in for A Warm Welcome.
+id: armorer
+name: Armorer Torsten
+role: trader
+model: Player
+greeting: Iron on your back is cheaper than a tombstone.
+look:
+  helmet: HelmetIron
+  chest: ArmorIronChest
+  legs: ArmorIronLegs
+  rightHand: MaceIron
+  leftHand: ShieldIronTower
+  beard: Beard12
+behaviour:
+  interactAnimation: emote_thumbsup
+  craftingPose: 1
+dialogue:
+  start: hello
+  nodes:
+    hello:
+      text: "You walk like someone who's never stood in a shield wall. That's fine. Armour fixes most of it."
+      choices:
+        - text: "Who are you?"
+          next: who
+        - text: "What do you think of Brokk?"
+          next: brokk
+        - text: "I've brought the bronze axe."
+          requires: { questActive: a_warm_welcome }
+          actions: [ { completeQuest: a_warm_welcome } ]
+          next: axe
+        - text: "Let's trade."
+          action: openShop
+        - text: "Farewell."
+    who:
+      text: "Torsten. Twelve years in the wall, three ships, one shipwreck. I fit armour now because the alternative is burying people I fitted badly."
+      choices:
+        - text: "Let's trade."
+          action: openShop
+        - text: "Back."
+          next: hello
+    brokk:
+      text: "Good hands, bad habits. Won't touch iron until some bog horror is dead, as if the metal cares. Still, his rivets hold, and I buy them, and if you tell him I said so I'll charge you double."
+      choices:
+        - text: "Let's trade."
+          action: openShop
+        - text: "Back."
+          next: hello
+    axe:
+      text: "Brokk's bronze, your work. Not bad. The forge is christened. Here, you'll want something between you and the next troll."
+      choices:
+        - text: "Much obliged."
+stock:
+  - { item: ShieldWood, amount: 1, sell: 40 }
+  - { item: ArmorLeatherChest, amount: 1, sell: 80 }
+  - { item: ArmorLeatherLegs, amount: 1, sell: 80 }
+  - { item: HelmetBronze, amount: 1, sell: 300, requires: defeated_eikthyr, dailyLimit: 1 }
+  - { item: ArmorBronzeChest, amount: 1, sell: 450, requires: defeated_eikthyr, dailyLimit: 1 }
+  - { item: ArmorBronzeLegs, amount: 1, sell: 450, requires: defeated_eikthyr, dailyLimit: 1 }
+  - { item: ShieldBanded, amount: 1, sell: 700, requires: defeated_bonemass, dailyLimit: 1 }
+  - { item: HelmetIron, amount: 1, sell: 900, requires: defeated_bonemass, dailyLimit: 1 }

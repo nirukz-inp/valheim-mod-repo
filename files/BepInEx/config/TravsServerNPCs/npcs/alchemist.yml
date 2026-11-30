@@ -1,0 +1,50 @@
+# Alchemist Yrsa - carries a Yagluth burn and a recipe for every resistance.
+id: alchemist
+name: Alchemist Yrsa
+role: trader
+model: PlayerFemale
+greeting: Drink first, ask later.
+look:
+  chest: ArmorRagsChest
+  legs: ArmorRagsLegs
+  cape: CapeLinen
+  hair: Hair19
+  hairColor: '#2a6a3a'
+behaviour:
+  interactSound: sfx_haldor_laugh
+dialogue:
+  start: hello
+  nodes:
+    hello:
+      text: "Meads for cold, for poison, for the stupidity of standing in fire. I have brewed for all three. Mostly the third."
+      choices:
+        - text: "Who are you?"
+          next: who
+        - text: "Where did you get that burn?"
+          next: burn
+        - text: "Let's trade."
+          action: openShop
+        - text: "Farewell."
+    who:
+      text: "Yrsa. I brew. Eyvind's honey, Freya's bloodbags, thistle from the dark wood. Bring me those and I pay; buy the result and you live longer. Simple trade."
+      choices:
+        - text: "Let's trade."
+          action: openShop
+        - text: "Back."
+          next: hello
+    burn:
+      text: "A plains king with a crown of fire. I stood too close with the wrong mead in my hand. Now I make the right one. If you ever go south, buy two."
+      choices:
+        - text: "Let's trade."
+          action: openShop
+        - text: "Back."
+          next: hello
+stock:
+  - { item: MeadHealthMinor, amount: 3, sell: 60 }
+  - { item: MeadStaminaMinor, amount: 3, sell: 60 }
+  - { item: MeadPoisonResist, amount: 3, sell: 90, requires: defeated_gdking }
+  - { item: MeadFrostResist, amount: 3, sell: 120, requires: defeated_bonemass }
+  - { item: MeadHealthMedium, amount: 3, sell: 150, requires: defeated_bonemass }
+  - { item: Honey, amount: 10, buy: 12 }
+  - { item: Thistle, amount: 10, buy: 20 }
+  - { item: Bloodbag, amount: 5, buy: 25 }

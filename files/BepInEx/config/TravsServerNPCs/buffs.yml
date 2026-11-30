@@ -1,0 +1,31 @@
+# Custom buffs. Buffer NPCs, quest rewards, dialogue 'buff' actions and factions refer to them by id.
+# Multipliers are fractions: speed 0.1 = 10% faster, healthRegen 0.5 = 50% more regeneration.
+- id: swift_feet
+  name: Swift Feet
+  description: The wind at your back.
+  icon: MeadStaminaMinor
+  speed: 0.1
+  runStaminaDrain: -0.2
+- id: ox_back
+  name: Back of an Ox
+  description: Carry more before you slow.
+  icon: BeltStrength
+  carryWeight: 100
+- id: hearth_warmth
+  name: Hearth Warmth
+  description: Wounds close faster.
+  icon: MeadHealthMinor
+  healthRegen: 0.5
+  healthPerSecond: 1
+- id: warden_blade
+  name: Warden's Blade
+  description: The grove remembers its friends.
+  icon: SwordIron
+  skillBonusSkill: Swords
+  skillBonus: 10
+- id: seers_sight
+  name: Seer's Sight
+  description: Quieter steps, keener eyes.
+  icon: HelmetTrollLeather
+  speed: 0.05
+  staminaRegen: 0.2

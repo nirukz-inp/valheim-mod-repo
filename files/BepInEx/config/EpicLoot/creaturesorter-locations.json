@@ -1,0 +1,1486 @@
+{
+  "Key": "format 2",
+  "Prefabs": {
+    "5331b07f2f41b914bb3b638c751ff578": {
+      "Name": "StoneCircle",
+      "Source": "files 10FDFD1A2D357915455FFDC75EA6C884D16423B355A632EF5835ABC0A443F0C4",
+      "Spawns": []
+    },
+    "24e6c3b1f9d00f144b1d778748d8d546": {
+      "Name": "StartTemple",
+      "Source": "files 17D7696536405AFBFF6953CB86B9A7607AC809906E0BD84E5B66980448BC0F78",
+      "Spawns": []
+    },
+    "b09dd9b640db65246ad065276ef57ca5": {
+      "Name": "Eikthyrnir",
+      "Source": "files AF9486DF7A2C345F6B9C50D72B662252D786EC5A93FFE8B3E845F706F006040C",
+      "Spawns": [
+        {
+          "Prefab": "Eikthyr"
+        }
+      ]
+    },
+    "945d32de22a22dd499949784f631bbad": {
+      "Name": "GoblinKing",
+      "Source": "files 407366540D8038647C84FF2D52259EE2CFC9A38E9381D218B5EAB3F5D4DC8FD4",
+      "Spawns": [
+        {
+          "Prefab": "GoblinKing"
+        }
+      ]
+    },
+    "f6ac84934d9d52d4584a67587d09b820": {
+      "Name": "Greydwarf_camp1",
+      "Source": "files 55DA32CF121CA47F2425E73DA3ECB8CE6920DDE0770BD63F641BE385260C59D0",
+      "Spawns": [
+        {
+          "Prefab": "Greydwarf"
+        },
+        {
+          "Prefab": "Greydwarf_Elite"
+        },
+        {
+          "Prefab": "Greydwarf_Shaman"
+        }
+      ]
+    },
+    "e065c9977e4dfae4f85a10d93b25248b": {
+      "Name": "Runestone_Greydwarfs",
+      "Source": "files 7270BDD69A299F909409D99B49AF2C3C1A4E122032FF15F046231597AEF5158E",
+      "Spawns": [
+        {
+          "Prefab": "Greydwarf"
+        }
+      ]
+    },
+    "d683fba891bec854d99bd3592c3aec5c": {
+      "Name": "Grave1",
+      "Source": "files 63F13B756B261FE52D99146D207E65B618FCAE90588B7B35B453413DFD4B24DA",
+      "Spawns": [
+        {
+          "Prefab": "Draugr"
+        },
+        {
+          "Prefab": "Skeleton_Swamps"
+        },
+        {
+          "Prefab": "Draugr_Elite"
+        },
+        {
+          "Prefab": "Draugr_Ranged"
+        }
+      ]
+    },
+    "85cf2a6e73ba1434793789d121001bf5": {
+      "Name": "SwampRuin1",
+      "Source": "files D22139515A37C21279EF025DBFAC6BFED810C3FBBE5B1B3726A27D7F6B6E27E0",
+      "Spawns": [
+        {
+          "Prefab": "Draugr_Elite"
+        },
+        {
+          "Prefab": "Draugr"
+        },
+        {
+          "Prefab": "Draugr_Ranged"
+        }
+      ]
+    },
+    "999f31d6de300ca4aada634614b80e33": {
+      "Name": "SwampRuin2",
+      "Source": "files FBD39BE97D9B4FC61ACE5A04CA5B74AF7FCE603F6133402BCA0BC7D90634602F",
+      "Spawns": [
+        {
+          "Prefab": "Draugr_Elite"
+        },
+        {
+          "Prefab": "Draugr"
+        },
+        {
+          "Prefab": "Draugr_Ranged"
+        }
+      ]
+    },
+    "4718fb2f4b7c3c248be8dbdc92174119": {
+      "Name": "FireHole",
+      "Source": "files 94432221964FFA49DD75B80F732160D5053FA4FCAA6BEEAA8D87BAB71BB5C994",
+      "Spawns": [
+        {
+          "Prefab": "Surtling"
+        }
+      ]
+    },
+    "b57a3068c3912314f945f979f4bbe3c1": {
+      "Name": "Runestone_Draugr",
+      "Source": "files FD7BFDC4BD5D750A380C3B642029786F3E7FE472AE5878F781B92852906C0D45",
+      "Spawns": [
+        {
+          "Prefab": "Draugr"
+        }
+      ]
+    },
+    "9358235c6d93eee42b642a8fe40bac82": {
+      "Name": "GDKing",
+      "Source": "files 61F6FA30F74E47FB3BC7AF79534EE18C4EAA14A255AB19D00D19D47A4168F408",
+      "Spawns": [
+        {
+          "Prefab": "gd_king"
+        }
+      ]
+    },
+    "dc4942ee971061b47be02d0944f45a03": {
+      "Name": "Bonemass",
+      "Source": "files 05ED002FFD7C4EFCC1C836534334BAB692A621A575459CCF92D2923256D00AB5",
+      "Spawns": [
+        {
+          "Prefab": "Bonemass"
+        }
+      ]
+    },
+    "04bf1b018eec22e4f9a39639feda6355": {
+      "Name": "Crypt2",
+      "Source": "files 91685223953CD732266A3AD3A91648CAA726FF7FCEDBECAECD27315A2FBB9060",
+      "Spawns": [
+        {
+          "Prefab": "Skeleton"
+        }
+      ]
+    },
+    "90fa7d580c5e82646a0478f2fe9cf630": {
+      "Name": "Ruin1",
+      "Source": "files 746F7418D14B7D103F4D7BFDC9FA5A487F7F24ADEE4E462B8D1578988D404F29",
+      "Spawns": [
+        {
+          "Prefab": "Greydwarf"
+        },
+        {
+          "Prefab": "Greydwarf_Shaman"
+        }
+      ]
+    },
+    "fb4373cebc9d200479118a64ac7971a7": {
+      "Name": "Ruin2",
+      "Source": "files 6F1145CAC0DEF4F6AC9692B85D573F2BFA0F1CD88316E09F16852AEC76BB5AD8",
+      "Spawns": [
+        {
+          "Prefab": "Greydwarf_Elite"
+        },
+        {
+          "Prefab": "Greydwarf"
+        }
+      ]
+    },
+    "326a500f403eb6e4a925b8bca4131378": {
+      "Name": "StoneHouse1_heath",
+      "Source": "files F25753AE024CAF96C6A43EA1A16DA3895E4D7966C499936B280A54B6184E334B",
+      "Spawns": [
+        {
+          "Prefab": "Goblin"
+        }
+      ]
+    },
+    "5664e5f5a9fd54b4f8e2ff16a92bc993": {
+      "Name": "StoneHouse2_heath",
+      "Source": "files A5E9AD6A2005BF8648A1EADEC851F6B51C7C03494307A3E5916E9FAE0863CEFE",
+      "Spawns": [
+        {
+          "Prefab": "Goblin"
+        }
+      ]
+    },
+    "47744455c5bc7ec4a8f5de64f943f28e": {
+      "Name": "StoneHouse5_heath",
+      "Source": "files 936FEF0C4E076B3BD72499083024729C788C6CF019A534C6AAB40D34BCB6E080",
+      "Spawns": []
+    },
+    "187bf21ca9453aa41bcb65b9243e4903": {
+      "Name": "StoneHouse3",
+      "Source": "files 2B51D05AB4E285F0CE87567F7B45B7E1ACBE7355FF37823D997CA5656D92FA25",
+      "Spawns": [
+        {
+          "Prefab": "Greydwarf"
+        }
+      ]
+    },
+    "699d87ed336e23947afed26af461bfd9": {
+      "Name": "StoneHouse4",
+      "Source": "files 8474893BD7206FA9FBBFB32E4E066A2C2B436B0EA5847A5E324241E51483EC45",
+      "Spawns": [
+        {
+          "Prefab": "Greydwarf"
+        }
+      ]
+    },
+    "93702a745f5781d419d5d9c49c4c7c4c": {
+      "Name": "Ruin3",
+      "Source": "files F05E22190628B2E0E865E740F527593F132D77299D1E7D374394EE1690BB9AF5",
+      "Spawns": [
+        {
+          "Prefab": "Goblin"
+        }
+      ]
+    },
+    "09d34c421caabec479355913450d9b0e": {
+      "Name": "GoblinCamp2",
+      "Source": "files E2B31600CAAF17D180007EF1F7F3FB0A759FD009480C3A213167CC6C6782545A",
+      "Spawns": []
+    },
+    "a2594667f2c6f4a4495255bbc3860a2b": {
+      "Name": "StoneTower1",
+      "Source": "files 458AE49A4F8BCA3889B305BA2C65587D31B978582727B620A7BAD1491D5E6051",
+      "Spawns": [
+        {
+          "Prefab": "Goblin"
+        }
+      ]
+    },
+    "fbe51999292eeb648afd08a53d96d033": {
+      "Name": "StoneTower3",
+      "Source": "files 9F11501D157790D0F607C752B4A74A650F0551373F32B9E93E968260E70E7DB5",
+      "Spawns": [
+        {
+          "Prefab": "Goblin"
+        }
+      ]
+    },
+    "1c66312e683f706419681762b3382429": {
+      "Name": "StoneHenge1",
+      "Source": "files 6C5DB219213696FED37E3988961EDA1E5FD36A730CEEBE3B42B1A14D63F7CC2D",
+      "Spawns": [
+        {
+          "Prefab": "GoblinBrute"
+        }
+      ]
+    },
+    "4bd719330e5d26c4387d953c3c1dda91": {
+      "Name": "StoneHenge2",
+      "Source": "files 89A04577BFF070237D7EA0034823732D4A58041CF89F85B856B520F999DF8087",
+      "Spawns": [
+        {
+          "Prefab": "GoblinBrute"
+        }
+      ]
+    },
+    "1ffac439ded109d418b23d696e56205e": {
+      "Name": "StoneHenge3",
+      "Source": "files D5E3759AEB74975F63973C480329BC01345FF4C33A7A24273F5BE7A8F605BC50",
+      "Spawns": [
+        {
+          "Prefab": "GoblinBrute"
+        }
+      ]
+    },
+    "a7987ff82244e9440b58239033060f00": {
+      "Name": "StoneHenge4",
+      "Source": "files A076918C550410DCB73CA8292345E8868BF8F2E11F7CFC4946C72A8B84A4A8C5",
+      "Spawns": [
+        {
+          "Prefab": "GoblinBrute"
+        }
+      ]
+    },
+    "5fd5261a2f0de964a8d51bfdfa107a77": {
+      "Name": "StoneHenge5",
+      "Source": "files D5490DA099E7BFCB11F1659D2C1FA1348601572DD2509F20B56DF7E29D73C96D",
+      "Spawns": [
+        {
+          "Prefab": "Goblin"
+        }
+      ]
+    },
+    "c12ad558bc42d3347a1635da6c39a060": {
+      "Name": "StoneHenge6",
+      "Source": "files CE05193FCBBCB67EF72F267E4E1EC6D9D6C810820679C480277EF23966C1F1C7",
+      "Spawns": []
+    },
+    "8c80c5118a0a780489c3952f410276e3": {
+      "Name": "WoodHouse1",
+      "Source": "files 2057494DE6E5D2B64A64082097B529ECBB4504BA98FCF83438C2E08C65F3BA68",
+      "Spawns": []
+    },
+    "dfd4621e79a265a4c871b6f7cca2633c": {
+      "Name": "WoodHouse2",
+      "Source": "files 49DF4A2F913783A2683B38CD1C81A27924B89A51B07CBD7111000BD5162F84C4",
+      "Spawns": []
+    },
+    "8ce4d73b3c140914d9e37ccdd399237c": {
+      "Name": "WoodHouse3",
+      "Source": "files 62DB642744E20DB858775950E03844763BEA3D99CB6AE8F5C6181E447C084B2E",
+      "Spawns": []
+    },
+    "50d0f119dcb8428499da5d62605ed29f": {
+      "Name": "WoodHouse4",
+      "Source": "files 1ED2CE6877EE40EA158723A096C8394C8A2C0301574A58DFF224136CE6C9C280",
+      "Spawns": []
+    },
+    "92651ae6f29a83142863528c7e6b7e43": {
+      "Name": "WoodHouse5",
+      "Source": "files 89C04F405D9A33C6069DFDA5CB0BCF55957778CF1905D323D0DEC359859DD7EC",
+      "Spawns": []
+    },
+    "c1828197668c4f943b766084d31d467e": {
+      "Name": "WoodHouse6",
+      "Source": "files 0520F09632165467EC24A76CC4532947B925654D19469DC33E26764BFD787545",
+      "Spawns": [
+        {
+          "Prefab": "Greydwarf"
+        }
+      ]
+    },
+    "498ccf35ff9226f4097d38d5cedbbaaf": {
+      "Name": "WoodHouse7",
+      "Source": "files D76B57D5D4AD9696CFC70D77EDCAEF819FF31AA0F6B01C26F85F0113ABAED6C9",
+      "Spawns": []
+    },
+    "6460aee285fe016438bd4a42273a33a6": {
+      "Name": "WoodHouse8",
+      "Source": "files 2B251F2FD525B62AAD6D8581D2FEC4DC3257572C1E8E82D610F00BC3C9312569",
+      "Spawns": []
+    },
+    "c16e104812d765747a3298cb28962fa4": {
+      "Name": "WoodHouse9",
+      "Source": "files 971E59FD4D5EE571B5F826FBCD15359FEFDED2A520FCE53B6A71038BDA3A3F94",
+      "Spawns": []
+    },
+    "5702c44c51ae4334eb1705e0a433bf64": {
+      "Name": "WoodHouse10",
+      "Source": "files 3E3CFC4561F946E79C184370D653620A5B3280C0417DD7391AA2D1D5404DAF29",
+      "Spawns": []
+    },
+    "822c061c910a72a428540ecb3f5dd455": {
+      "Name": "WoodHouse11",
+      "Source": "files 36FB71EA6CE59909BCE79FBAB29B142334AB25C900235031097AD36D2003CC15",
+      "Spawns": [
+        {
+          "Prefab": "Greydwarf"
+        }
+      ]
+    },
+    "73305d4f57379474190479da67f94b2e": {
+      "Name": "WoodHouse12",
+      "Source": "files 323B84275186E433942EDC9E367468F04329AFECB98CC92BC26205D018DBD522",
+      "Spawns": []
+    },
+    "e6f987f36da13464a9d28a868133ef43": {
+      "Name": "WoodHouse13",
+      "Source": "files D957E8BB666CC3560215C31DCA352C21F1C4424E2158ECE012330F4474D2001B",
+      "Spawns": [
+        {
+          "Prefab": "Greydwarf"
+        }
+      ]
+    },
+    "1d5da0671dfe7ab4ba682e6e7651a26a": {
+      "Name": "WoodFarm1",
+      "Source": "files EE36A12484BD622C315E8FB8A360F80C2115E68616BADDCC1210EA29F1FB56B4",
+      "Spawns": []
+    },
+    "0c74cde9ef71f8e4f9b22e2c8d2283f3": {
+      "Name": "WoodVillage1",
+      "Source": "files B4E4B5282699DDEE5F176371BA14ACB6E1D3C29F1B3584CE89BF5D61DA0A9214",
+      "Spawns": []
+    },
+    "27cdc3e970b2a3f44ba8380e3102648a": {
+      "Name": "TrollCave02",
+      "Source": "files 8B9D0C0E2B1789F420A46A3494867A0C7DDDBCD361B53CC89C4D52DF338ADA86",
+      "Spawns": [
+        {
+          "Prefab": "Troll"
+        }
+      ]
+    },
+    "e4b3e7092e0d4c040a0937d6bf28673a": {
+      "Name": "SunkenCrypt4",
+      "Source": "files 9448D771E865D43903C2DDCD188A4BDF81016C1A89BCE88AE0E245155AEEAE47",
+      "Spawns": [
+        {
+          "Prefab": "Draugr"
+        },
+        {
+          "Prefab": "BlobElite"
+        }
+      ]
+    },
+    "3e9b5ec1eaec27d478a41a5bcbc82e03": {
+      "Name": "Dolmen01",
+      "Source": "files 0FC41C3998D287860ADD9BBF932DDEA7C4269360E782BEE3E0376A3556A65EBA",
+      "Spawns": [
+        {
+          "Prefab": "Skeleton_Meadows_noarcher"
+        }
+      ]
+    },
+    "6f14c420b615ebb4e9961bea19890923": {
+      "Name": "Dolmen02",
+      "Source": "files D8E1A660E07B4A0039943EC9E1F6A849BFC56DB3B6127E433CD6985F38C0A940",
+      "Spawns": [
+        {
+          "Prefab": "Skeleton_Meadows_noarcher"
+        }
+      ]
+    },
+    "5af8cc033d46abd4fb00ebc86814d31b": {
+      "Name": "Dolmen03",
+      "Source": "files C11970015437FBE080ED904C23D5771C4FED8AFF691213D3A838EEBB9387AD59",
+      "Spawns": [
+        {
+          "Prefab": "Skeleton_Meadows_noarcher"
+        }
+      ]
+    },
+    "e7d50f42af455984d91d33cdb4ed1e2b": {
+      "Name": "Crypt3",
+      "Source": "files E2412FBA45A3633AE23B4B0833D68E867EF2DA4CAB937027285B08D06E5DC07A",
+      "Spawns": [
+        {
+          "Prefab": "Skeleton"
+        }
+      ]
+    },
+    "5b29053b1efbe3d43840c59f2bf342d2": {
+      "Name": "Crypt4",
+      "Source": "files 2152F347C6EC4F8747A98BA9FFB1BAC0539DCA5B65207FFFB6202B12CB0BD653",
+      "Spawns": [
+        {
+          "Prefab": "Skeleton"
+        }
+      ]
+    },
+    "7fcf2484db820ed44a3c980ae4ea8522": {
+      "Name": "InfestedTree01",
+      "Source": "files 4D6F49EB2F33E64AD182A152E52F2341F16DFD17570785F36CEB00A3B10592CD",
+      "Spawns": []
+    },
+    "0fe266d90305f4543b3ec5228ea54c2b": {
+      "Name": "SwampHut1",
+      "Source": "files 75C9A8A9B573EFB532071D41272C31919BEA8F5EC94A945EEDE814B0CB02977D",
+      "Spawns": [
+        {
+          "Prefab": "Wraith"
+        }
+      ]
+    },
+    "ea258e6d5cf3ead48b477417b1196996": {
+      "Name": "SwampHut2",
+      "Source": "files 4A7E657BBD1CFC612E4C13C73BBD3A90F2B661774B5A555E0FCF765D72C0C65A",
+      "Spawns": [
+        {
+          "Prefab": "Wraith"
+        }
+      ]
+    },
+    "d32fa5413bb18604e99870666810bc1e": {
+      "Name": "SwampHut3",
+      "Source": "files 05D799D5292DDDCC470199B625EB6909CBBB78173359B099A4E26E7A2CA730FE",
+      "Spawns": [
+        {
+          "Prefab": "Wraith"
+        }
+      ]
+    },
+    "d147b1ce159ae704c85b9f6187e51ae0": {
+      "Name": "SwampHut4",
+      "Source": "files 6F6ECC7A0292F7C56FC5142387609ABD6C093DF0939E52D0C879E11BD63F00FF",
+      "Spawns": [
+        {
+          "Prefab": "Draugr"
+        },
+        {
+          "Prefab": "Draugr_Ranged"
+        }
+      ]
+    },
+    "138a47f307e1bce4a9dccb5913bd9295": {
+      "Name": "SwampHut5",
+      "Source": "files 45CDC2E5FDF77EA6B4A0D24899164371031610E026FC83A34D3307076391B7D3",
+      "Spawns": [
+        {
+          "Prefab": "Wraith"
+        }
+      ]
+    },
+    "74afe70d92995f844a115c61b0d09448": {
+      "Name": "SwampWell1",
+      "Source": "files C52EBE7D75DC21656765140F53BA1225503648E22524E7B8845E22FACF74353A",
+      "Spawns": [
+        {
+          "Prefab": "Draugr_Elite"
+        }
+      ]
+    },
+    "f6f3caffd4a2be745be58a58248f01d7": {
+      "Name": "StoneTowerRuins04",
+      "Source": "files 3B4627DFEFB2561507FB9E0BD2075BE0AE773FC8759351E76D44A3D000406677",
+      "Spawns": [
+        {
+          "Prefab": "Skeleton_Mountains"
+        }
+      ]
+    },
+    "9ca15fa78aa3f264ab719bcaba59a6ae": {
+      "Name": "StoneTowerRuins05",
+      "Source": "files 85A31D06AF17670C06DE56BA5C9715416CEC383AB016CEE7711F2F6DF6769B54",
+      "Spawns": [
+        {
+          "Prefab": "Skeleton_Mountains"
+        },
+        {
+          "Prefab": "Skeleton"
+        }
+      ]
+    },
+    "a47fdc7501f7e95478f4922bc921da1c": {
+      "Name": "StoneTowerRuins03",
+      "Source": "files 83859356D25BD688AD0FEBCABEF9C551F7BF560726C60B59457A6E5CCFF0CFFA",
+      "Spawns": [
+        {
+          "Prefab": "Greydwarf"
+        },
+        {
+          "Prefab": "Greydwarf_Elite"
+        },
+        {
+          "Prefab": "Skeleton"
+        }
+      ]
+    },
+    "3bd3d80de99f50f41ab2b58dd8fc2042": {
+      "Name": "StoneTowerRuins07",
+      "Source": "files DDD0F6ECBA47FC7D8055F861E303E6C9CC630288C94A89F217CAE7AF68570DDF",
+      "Spawns": [
+        {
+          "Prefab": "Skeleton"
+        }
+      ]
+    },
+    "bd0e21172d65f1b42b26e0272dee716c": {
+      "Name": "StoneTowerRuins08",
+      "Source": "files B0879B6CFADAF0A6F24B773AAECFC90F535C13197193641108F71951A24005D5",
+      "Spawns": [
+        {
+          "Prefab": "Skeleton"
+        }
+      ]
+    },
+    "7a5a2c535ac032940abf333d2b7bafc3": {
+      "Name": "StoneTowerRuins09",
+      "Source": "files 718F966FD41D38F05AF238FBE0D7DB0CEDDF522A1B1A403088AAC9A39B7BE42D",
+      "Spawns": [
+        {
+          "Prefab": "Skeleton"
+        }
+      ]
+    },
+    "31b9b088edfb18541b5f7d0879d5e147": {
+      "Name": "StoneTowerRuins10",
+      "Source": "files 7C675F1E4FCA84F850D826709EF24A3C4002EA6721AF63ACD428EED6C47F3C62",
+      "Spawns": [
+        {
+          "Prefab": "Skeleton"
+        }
+      ]
+    },
+    "8ccfdadafafce5f4a9441f2f3926c14c": {
+      "Name": "Vendor_BlackForest",
+      "Source": "files 9DF787F180A4099E0A62604E8A4625E0A2CCBC824C48DFA824B640B7DEA683BE",
+      "Spawns": []
+    },
+    "93cf387acd86f0147a63d9c8787285d7": {
+      "Name": "ShipSetting01",
+      "Source": "files 8F7C90A24149EE7E044A05078096D9F168B9D1ED3DAAA562C92C74B13804681A",
+      "Spawns": [
+        {
+          "Prefab": "Skeleton_Meadows_noarcher"
+        }
+      ]
+    },
+    "419aea7c570a12b4fa9da37fdd828e79": {
+      "Name": "Dragonqueen",
+      "Source": "files EE2A9DF0FB889AB960540BC5CFD0434AD98938E20BBF4BD5F571CF2412E2A469",
+      "Spawns": [
+        {
+          "Prefab": "Dragon"
+        }
+      ]
+    },
+    "796b47151ea2eab4a9326053ec101633": {
+      "Name": "DrakeNest01",
+      "Source": "files 1E9DDB09FA7E425B619DA228003CA7E2CBB438982FBAB334FD65B655F460CFFB",
+      "Spawns": [
+        {
+          "Prefab": "Hatchling"
+        }
+      ]
+    },
+    "348787a07432ba44898c3a47e517517c": {
+      "Name": "Waymarker01",
+      "Source": "files 6B4A0818E7FF29E7C66C39C636F7A760919DB50E3F4288C6425F2243D6CBF3E5",
+      "Spawns": []
+    },
+    "c8349574f07dbb4408f6ab3f530f293a": {
+      "Name": "Waymarker02",
+      "Source": "files 42AA1F5C26C1801EDDC91359F14E90901AF2F8E8554918E0629E78E3D1FB2C27",
+      "Spawns": []
+    },
+    "f3bf89863afa43d41b761f3d986da18b": {
+      "Name": "AbandonedLogCabin02",
+      "Source": "files 0081F9E75AD21994E1ED126BE5241C5813C07D18F1B089206ECC3CCB34CFC1C5",
+      "Spawns": [
+        {
+          "Prefab": "StoneGolem"
+        }
+      ]
+    },
+    "7aaca6800435f344f993d0818121c901": {
+      "Name": "AbandonedLogCabin03",
+      "Source": "files 148BE963D4154E7ECDCFBC43FAEBF78CD2537F5B44EA9E7F5C5FA0D10CFE4B11",
+      "Spawns": [
+        {
+          "Prefab": "Skeleton_Mountains"
+        },
+        {
+          "Prefab": "StoneGolem"
+        }
+      ]
+    },
+    "27120db0911618b489a47cf844b9554e": {
+      "Name": "AbandonedLogCabin04",
+      "Source": "files A37382B3E537816828F25552B5270DDA3F79B641ED5DE60DC67AB9017E99130A",
+      "Spawns": [
+        {
+          "Prefab": "Skeleton_Mountains"
+        },
+        {
+          "Prefab": "StoneGolem"
+        }
+      ]
+    },
+    "8dfc70f50ec2d4b4098ec6a9b43e5179": {
+      "Name": "MountainGrave01",
+      "Source": "files 0653CE4D8517520440331D7D7DA6FE1C7C411AD54F1B2066CA31202214DD3307",
+      "Spawns": []
+    },
+    "d0d596b81d1026544b057d55b0b3cfce": {
+      "Name": "DrakeLorestone",
+      "Source": "files E8B21F8851C114E8F1B6EE4D666FC2CDFFB391CB56E7140BB589D88362744988",
+      "Spawns": []
+    },
+    "d3573a7ffe944a44bba165cdb522ea65": {
+      "Name": "MountainWell1",
+      "Source": "files 8C265CD78A4C2027B21F2F6107779FCCAF46AD6DF056E02EF3198A5C7474AB2C",
+      "Spawns": []
+    },
+    "86a97041cd76c664d82d24f8149d4f5d": {
+      "Name": "Runestone_Meadows",
+      "Source": "files D532D33BB9AB09F14C4136AD5B3E0746B1F33353DBD4BAED1570E4763D3C7AE1",
+      "Spawns": []
+    },
+    "e795ba803f62a7340bf92b63cf2f2c64": {
+      "Name": "Runestone_Boars",
+      "Source": "files 3E6A889745BAA9B72C7D790C26C6974F9AA526546DED49224A5ED5B62D711827",
+      "Spawns": [
+        {
+          "Prefab": "Boar"
+        }
+      ]
+    },
+    "40a1de4c190bedf42acf975f34a18b42": {
+      "Name": "Runestone_Swamps",
+      "Source": "files 408075A8F0E279827A79130183ED36A3F8716F9DE1639E9DC947B998ED3854F5",
+      "Spawns": []
+    },
+    "71e24cf31c576c54096faf407e09e9fd": {
+      "Name": "Runestone_Mountains",
+      "Source": "files F538363173C7727CC4520AD0E832BEE28A0DE447045EC2CE83375D1227CDD581",
+      "Spawns": []
+    },
+    "32bc075713128154e9c2e68edf50c709": {
+      "Name": "Runestone_Plains",
+      "Source": "files DDE9C064C83361FA0F5298C395821A30FA10AA03231604002D5AC229F03FE656",
+      "Spawns": []
+    },
+    "4f771a5dfc1dc734ba22d5501f764eee": {
+      "Name": "CombatRuin01",
+      "Source": "files F104A7D4162E95CFE1F3089E9CFD96CE8F21EF8ED6F16A2F10309145B6B03653",
+      "Spawns": [
+        {
+          "Prefab": "Skeleton"
+        }
+      ]
+    },
+    "2fb91e4a7c917b649b5feecfd5fe230a": {
+      "Name": "BigRockClearing",
+      "Source": "files 5659CE7593DFCBF2D4BE62F230D98EEB7129BEE5B762E9748A2AF4C519BD1E78",
+      "Spawns": []
+    },
+    "3476505872848fe4c86404a14719291c": {
+      "Name": "TarPit1",
+      "Source": "files 707569F0A19DCE4D0DE1B5B008EA3ABDB1FB5D6CED476627BB132CD38074F2D3",
+      "Spawns": [
+        {
+          "Prefab": "BlobTar"
+        }
+      ]
+    },
+    "4b3b882dd2f1c804284a03b8f2e57e21": {
+      "Name": "TarPit2",
+      "Source": "files C7F0DB5BAFD9A32F923F0CA2F865C1E946177256D6FF5CD5DCA0A6D18C544388",
+      "Spawns": [
+        {
+          "Prefab": "BlobTar"
+        }
+      ]
+    },
+    "e06a5de4cbf74394aa661a91231d9df9": {
+      "Name": "TarPit3",
+      "Source": "files D4424F99DF8CDF16AE7F7C6675A52C256E7BAB0B5C81A045109D42A2E1AC1500",
+      "Spawns": [
+        {
+          "Prefab": "BlobTar"
+        }
+      ]
+    },
+    "ab5056c7b99c1b04583386beeafd5395": {
+      "Name": "MountainCave02",
+      "Source": "files BDC15726099A238F8BD2F4510E37F0152BBCB724F3FE2BD4C4D26F7107BBED83",
+      "Spawns": []
+    },
+    "7cfe646703e7829a0b9d88ba9b8f4b74": {
+      "Name": "AncientUpgradeStation",
+      "Source": "files E082A673FA3BACD27E59E60232268ED37D64F5B093F03913970E6C9697BE5142",
+      "Spawns": []
+    },
+    "1e6401215f0fca942aeddb7a0ffaa557": {
+      "Name": "Mistlands_GuardTower1_new",
+      "Source": "files 1984A0208A9861AD8994BB6AF985E3FD8B3B270618D295F26D2DAB3E3EA58D0B",
+      "Spawns": [
+        {
+          "Prefab": "Dverger"
+        },
+        {
+          "Prefab": "DvergerMage"
+        }
+      ]
+    },
+    "157d445af44af174e9847498809285e8": {
+      "Name": "Mistlands_GuardTower1_ruined_new",
+      "Source": "files B0074856E4D6A5E3C1A30A4057B6DABB48ED9CFE4DB3DB170EB367D8C4E4229F",
+      "Spawns": [
+        {
+          "Prefab": "Seeker"
+        }
+      ]
+    },
+    "ae4183da668e92d4e8daa85910a968f8": {
+      "Name": "Mistlands_GuardTower1_ruined_new2",
+      "Source": "files E3FA678B1BCEB2C0E534A62B736F3F2C19A2A8B521F758BD403E61F058CA5930",
+      "Spawns": [
+        {
+          "Prefab": "Seeker"
+        }
+      ]
+    },
+    "961b9d8922a6ea44bb00722e63020180": {
+      "Name": "Mistlands_GuardTower2_new",
+      "Source": "files EBC2E99A03E1FBFFD59383C0969E0D80CB1B2279A6C582E3B0591877210E16D6",
+      "Spawns": [
+        {
+          "Prefab": "Dverger"
+        },
+        {
+          "Prefab": "DvergerMage"
+        }
+      ]
+    },
+    "36cb9e0a16c8faa4f96133a06ee870ab": {
+      "Name": "Mistlands_GuardTower3_new",
+      "Source": "files 96CF3264127E8DFC9AD46C530084B16D3A7F79167801CA0D1A6F1707956F0C07",
+      "Spawns": [
+        {
+          "Prefab": "Dverger"
+        },
+        {
+          "Prefab": "DvergerMage"
+        }
+      ]
+    },
+    "ffc68b0ccae767141a92700ff28544c8": {
+      "Name": "Mistlands_GuardTower3_ruined_new",
+      "Source": "files A1DEC33925154BDE14A5F1E5A4DC610D92746782291D268AAFDB3C594BE50701",
+      "Spawns": [
+        {
+          "Prefab": "Seeker"
+        }
+      ]
+    },
+    "e28bc59a8ac659f4da2cf0e44978feb0": {
+      "Name": "Mistlands_Lighthouse1_new",
+      "Source": "files 21DB365A1100D7F0419C811FCA1F73075D37693AD27AAE9373E45E5826E62DEC",
+      "Spawns": [
+        {
+          "Prefab": "Dverger"
+        },
+        {
+          "Prefab": "DvergerMage"
+        }
+      ]
+    },
+    "1034e885deadae74a8ebf7dff36cdb80": {
+      "Name": "Mistlands_Excavation1",
+      "Source": "files A9ED65129476C37791DB118E56D316779B524A08641CA37FAC7CF8AFBB335AC4",
+      "Spawns": [
+        {
+          "Prefab": "DvergerMage"
+        },
+        {
+          "Prefab": "Dverger"
+        }
+      ]
+    },
+    "80941bbd00212b646b51d98ca42086a2": {
+      "Name": "Mistlands_Excavation2",
+      "Source": "files B65A17D083A4C8102A2703288F4572EEA3E4A2D98EF67B1F76D7108431BB9612",
+      "Spawns": [
+        {
+          "Prefab": "DvergerMage"
+        },
+        {
+          "Prefab": "Dverger"
+        }
+      ]
+    },
+    "e5a6d8645bd77e34983f1d5364e02562": {
+      "Name": "Mistlands_Excavation3",
+      "Source": "files 7D7ED8DFE04EFF0A06DE93B487219F0F890AC34F10D49757AD127B05EBF3646C",
+      "Spawns": [
+        {
+          "Prefab": "Seeker"
+        }
+      ]
+    },
+    "351ad667a0aa37e4f88ce28a9a27c06a": {
+      "Name": "Mistlands_Harbour1",
+      "Source": "files 6AB3F0965308BFE3DA258081BC647E8548702A2EFD27437479027003064A7B13",
+      "Spawns": [
+        {
+          "Prefab": "Dverger"
+        },
+        {
+          "Prefab": "DvergerMage"
+        }
+      ]
+    },
+    "7b2f4b01b434d6e4f9cfad1b1a9cdb6c": {
+      "Name": "Mistlands_Viaduct1",
+      "Source": "files EC00151E1F35E31F8F927A2CE7A99A6A2E6EC796CC81242908C40EE9B3B160BA",
+      "Spawns": []
+    },
+    "5996f8f1398ce09438e24cc12c357e6d": {
+      "Name": "Mistlands_Viaduct2",
+      "Source": "files B3D45E33AD3BFCC5BC0DE4C4F3E21E90A24133871D0F107A7C896105FFA02817",
+      "Spawns": []
+    },
+    "bbe92f1529e4fa649a95cc0ff9308110": {
+      "Name": "Mistlands_RockSpire1",
+      "Source": "files 62A063D7CBBD88B2FFA1E0937E84602CA50C8F09862C66864F1416E2107D39DB",
+      "Spawns": [
+        {
+          "Prefab": "Seeker"
+        }
+      ]
+    },
+    "0dc0a24cf3fec9d418f56ae9e00d6113": {
+      "Name": "Mistlands_Giant1",
+      "Source": "files 7C45A8C7ADB909C64AE92684EB5F5A7C60BD4C2BAD027B41E81369365F8922BD",
+      "Spawns": [
+        {
+          "Prefab": "Tick"
+        }
+      ]
+    },
+    "064b43c4bfd88d84a991ccc502ffe8bc": {
+      "Name": "Mistlands_Giant2",
+      "Source": "files B831C0D3556D6A049D1966C65F649DF006214E2860B036856C5484E5794D2FEE",
+      "Spawns": []
+    },
+    "b46cfbfa13219f54ea2246f4076c0d78": {
+      "Name": "Mistlands_DvergrTownEntrance1",
+      "Source": "files AC9D9EADA7133AD8CB23A2D6CE7EA958DB7E35A285FBA33F8D1CD3C33C18F35F",
+      "Spawns": [
+        {
+          "Prefab": "Seeker"
+        }
+      ]
+    },
+    "cf7fdbc5b9fec884cb1246a4beaeed6e": {
+      "Name": "Mistlands_DvergrTownEntrance2",
+      "Source": "files A308458479A520ECEEE40870A5AED0124D86027DA5E961633324BBF619E10851",
+      "Spawns": [
+        {
+          "Prefab": "Seeker"
+        }
+      ]
+    },
+    "c91def09a4c69ed46aadf34d48f7ff03": {
+      "Name": "Mistlands_DvergrBossEntrance1",
+      "Source": "files 9B641943A03D50B0CFC5A6377F0EA7B3B7EFF8C95E9A40CF243E46997F1A636E",
+      "Spawns": [
+        {
+          "Prefab": "Seeker"
+        }
+      ]
+    },
+    "ceb5a7bd30240e6459e1d5165979bdab": {
+      "Name": "Mistlands_RoadPost1",
+      "Source": "files C96341228B13CEF11D72DF9E1BAEDA855BA00B84A4D5EF07F4F21B724EE2496F",
+      "Spawns": [
+        {
+          "Prefab": "DvergerMage"
+        },
+        {
+          "Prefab": "Dverger"
+        }
+      ]
+    },
+    "f9651ca5981e076458bf1a97a1275088": {
+      "Name": "Mistlands_StatueGroup1",
+      "Source": "files EAFB88CE5EB213DC11EDC1D834BE26653FB5CC5975E0E2088EC6AD1DEEB08B43",
+      "Spawns": []
+    },
+    "696a9dc1e3d5a634c9d3143aeea30ed6": {
+      "Name": "Mistlands_Statue1",
+      "Source": "files FFAFB260AC0AE28D501CD43FDD86C84488A0063BDD437A8CF8319C7CA23C7B44",
+      "Spawns": []
+    },
+    "c9fc2a3f99100af49b93b59382c09e42": {
+      "Name": "Mistlands_Statue2",
+      "Source": "files B9CF0E1C0E9D304141F0077A988DD9751BA6CF085F0AD026A025D26C728CD2D3",
+      "Spawns": []
+    },
+    "60986df73b9896242938393ab417bf2c": {
+      "Name": "Mistlands_Swords1",
+      "Source": "files 3B1CDA9CE2A0AF3EAD3116EA19E399540E75A8868AB88997118B76F285089A7B",
+      "Spawns": []
+    },
+    "815b921868fd16440bb5c6993a63b8d6": {
+      "Name": "Mistlands_Swords2",
+      "Source": "files 5F0018B25AB448782E288CE3A910C692E57B4CD6DCF575A52E391B02DDB7C230",
+      "Spawns": []
+    },
+    "85630274523140a4eb3eed8bf214a866": {
+      "Name": "Mistlands_Swords3",
+      "Source": "files 369075716237CE6959D609B3E6B4E84D7FC5CC4A98B0A01200E7F6C98C0366F0",
+      "Spawns": []
+    },
+    "bbd3bba341fa5d64e967e5693e709bf5": {
+      "Name": "Runestone_Mistlands",
+      "Source": "files 5ACD2415A83A705AAC13EDB930A0A132379DA7AE38F926F39A8E231BFFEE6494",
+      "Spawns": []
+    },
+    "a859725952215ba4bb2915451a24678d": {
+      "Name": "Hildir_cave",
+      "Source": "files 459CB198D8235463C48191288FB059592755848E202D7E904796DA97B93FDA30",
+      "Spawns": []
+    },
+    "9249a557aea93964abd4688780f5c386": {
+      "Name": "Hildir_camp",
+      "Source": "files 79FB6E3291E2C98E016C3DEC9F3E38CE98CDAFD75C64ED35BD2DA6F7138818D2",
+      "Spawns": []
+    },
+    "43c343e3473f40548ad698a09840210c": {
+      "Name": "Hildir_crypt",
+      "Source": "files E209F0E8C7379F6F40EF582CAF65EBFD1540A6E5339DE464817FD8DBCE0F00B0",
+      "Spawns": [
+        {
+          "Prefab": "Skeleton"
+        }
+      ]
+    },
+    "e2244e316d0fbf842a676c36732310d5": {
+      "Name": "Hildir_plainsfortress",
+      "Source": "files A78A939637F8BDE3DF8C9F723D88D6925188A567EBCBC3DBA143BD74797B2DE5",
+      "Spawns": []
+    },
+    "16c4cecbf305a264baacc434a3176e95": {
+      "Name": "FaderLocation",
+      "Source": "files 4B4D38D4FFBFBD1F82F251A47A787CA04C90EBF0731414A55BE30FDC500F1DBB",
+      "Spawns": [
+        {
+          "Prefab": "Fader"
+        }
+      ]
+    },
+    "c0603360ebd7cc240a02b4f0af690e04": {
+      "Name": "PlaceofMystery1",
+      "Source": "files ED278367146CAFD08F9A0BC00B58956E9EBA5ADFFC01FF114945138C376BBC57",
+      "Spawns": [
+        {
+          "Prefab": "Charred_Twitcher"
+        },
+        {
+          "Prefab": "Charred_Melee"
+        },
+        {
+          "Prefab": "Charred_Archer"
+        },
+        {
+          "Prefab": "Charred_Mage"
+        }
+      ]
+    },
+    "e61f76d6b137ba14696c7af74c665fe4": {
+      "Name": "PlaceofMystery2",
+      "Source": "files B8146FD7EFC714455418EFC5A4DB6000DFDEDD5A95D23B94E53E0973111B0CBE",
+      "Spawns": [
+        {
+          "Prefab": "Charred_Twitcher"
+        },
+        {
+          "Prefab": "Charred_Melee"
+        },
+        {
+          "Prefab": "Charred_Archer"
+        },
+        {
+          "Prefab": "Charred_Mage"
+        }
+      ]
+    },
+    "205ee1752beafcf48a68fc560e4b2e4b": {
+      "Name": "PlaceofMystery3",
+      "Source": "files B8A72F6DADE30A1B64F0FB0B4F5374CD55239D83237BB5DBFAD41A43BCA5D6AD",
+      "Spawns": [
+        {
+          "Prefab": "Charred_Melee_Dyrnwyn"
+        },
+        {
+          "Prefab": "Charred_Twitcher"
+        },
+        {
+          "Prefab": "Charred_Melee"
+        },
+        {
+          "Prefab": "Charred_Archer"
+        },
+        {
+          "Prefab": "Charred_Mage"
+        }
+      ]
+    },
+    "74625fed1b4f96740be053e3eeec2c3f": {
+      "Name": "CharredFortress",
+      "Source": "files 03F16AA3FA7EA08205579670564A6CFF0308A7F0560488F3DBBBFFF5024F4622",
+      "Spawns": [
+        {
+          "Prefab": "Charred_Mage"
+        },
+        {
+          "Prefab": "Charred_Archer"
+        },
+        {
+          "Prefab": "piece_Charred_Balista"
+        },
+        {
+          "Prefab": "Charred_Melee"
+        }
+      ]
+    },
+    "60585d54d9b7e454cb17776d51027ff4": {
+      "Name": "FortressRuins",
+      "Source": "files 816090AF47C7880E9024CF1D93A93729FCC16E962CCDC5403ADBA1039A3789BE",
+      "Spawns": []
+    },
+    "c4128977bf4c64f4b80855877406b264": {
+      "Name": "CharredRuins1",
+      "Source": "files DB2288F05AAB9D89F69198EB22623090146AD47D7B60DA3CF38255A52895F567",
+      "Spawns": []
+    },
+    "ad77f2b03e5824f4fb3d6678778a8a8b": {
+      "Name": "Runestone_Ashlands",
+      "Source": "files 054D980382E7293E939001E21DD9D42501AAFFE80CAA37F688B2968EE25B8C3D",
+      "Spawns": []
+    },
+    "4e53da1e9ccdb7a4e9e8a3a5550be350": {
+      "Name": "LeviathanLava",
+      "Source": "files 3F5B9DD816BEC4740A516913C910B8889A07528DD555D6A1B26856F7707D8510",
+      "Spawns": []
+    },
+    "0590e02b8a1af3e41a2d35a205bda1b1": {
+      "Name": "SulfurArch",
+      "Source": "files 272F9F60BE07A32C715AB4D94C097A914632152913C524A9EC5CAB275DAFBA75",
+      "Spawns": []
+    },
+    "516270bc2b314f44f8f4930cd4021144": {
+      "Name": "CharredStone_Spawner",
+      "Source": "files 018B31477DDC63900017C34A2A5B887782EB4ACC40AEA5E76DF10E9D31CBB632",
+      "Spawns": [
+        {
+          "Prefab": "Charred_Twitcher"
+        },
+        {
+          "Prefab": "Charred_Melee"
+        }
+      ]
+    },
+    "7433dc950b649124194e8c10b090b6ca": {
+      "Name": "VoltureNest",
+      "Source": "files A0E040631C2D6CA6F413F55A948D4CE80E34FD617EB9A3B462B9F60EF56FA11F",
+      "Spawns": [
+        {
+          "Prefab": "Volture"
+        }
+      ]
+    },
+    "05d1517caee70e5408adb41838a2dcff": {
+      "Name": "CharredTowerRuins1",
+      "Source": "files D563BA2D6A6ED35D31CAE99C157D48E37F08D8D4B1B4E8D2A2D0D7456E94148F",
+      "Spawns": []
+    },
+    "36f0cca07006af7478d4b4870b503a65": {
+      "Name": "CharredTowerRuins1_dvergr",
+      "Source": "files 1E8AE5D5961911E7C92EAD8E9A7E11B65306AAB7F675EE4A6EF921FD293E6C1F",
+      "Spawns": [
+        {
+          "Prefab": "DvergerAshlands"
+        }
+      ]
+    },
+    "e7a42e2899ce4284f8e56bc76b0291a0": {
+      "Name": "CharredTowerRuins2",
+      "Source": "files E0718451D0E53A98A12E72EBC863F7D8ED26D9F465329AD037909CB9AE2A0439",
+      "Spawns": []
+    },
+    "993f960c952d2d9449f51eb8340f952a": {
+      "Name": "CharredTowerRuins3",
+      "Source": "files 3917A70E012DDD0B139F2E4C74029B9AC192978B91BD93FAFCE924D46A8F5AA9",
+      "Spawns": [
+        {
+          "Prefab": "Charred_Twitcher"
+        },
+        {
+          "Prefab": "Charred_Melee"
+        }
+      ]
+    },
+    "c0a08d02fb5743d4a9282f739878939c": {
+      "Name": "AshlandRuins",
+      "Source": "files E1A66D265B26ECD48A2C1C30E3E42EA663B0AED49144765FC7404DDF9FA1068F",
+      "Spawns": []
+    },
+    "e660f4217cb5fdb418f65d16e4fc83ea": {
+      "Name": "MorgenHole1",
+      "Source": "files 6973AE21E5D1298B56EEBC60C20DD1C204F44F519AC98B7D5A1FA8C0DBA6B096",
+      "Spawns": [
+        {
+          "Prefab": "Morgen"
+        }
+      ]
+    },
+    "710dfa975af0c81459d18257fa204cca": {
+      "Name": "MorgenHole2",
+      "Source": "files 1015EC237DF90172AC5A734C9D90466FFDE083C48162E80C931935E76A39FC70",
+      "Spawns": [
+        {
+          "Prefab": "Morgen"
+        }
+      ]
+    },
+    "14da8e90b282b0648b03927c8374d04e": {
+      "Name": "MorgenHole3",
+      "Source": "files 5128165B7A847A920A10ECDCE2D999FC5192093C98163F80077676F349054F83",
+      "Spawns": [
+        {
+          "Prefab": "Morgen"
+        }
+      ]
+    },
+    "29fcbfe908ef1e14ea567a58098fc103": {
+      "Name": "CharredRuins2",
+      "Source": "files 57338339E7B34518F13320504B810719C3A6305F608A43A512453AB6CA3BC0F3",
+      "Spawns": []
+    },
+    "844740b2be9d6234990db55e8a091b0a": {
+      "Name": "CharredRuins3",
+      "Source": "files 79F34972B56A50A97E698C9D2DB36E7F295F9CCC3A8916BE36EAF08C57E0C848",
+      "Spawns": []
+    },
+    "3918f2c4d07c2404f94c76d06b9adddd": {
+      "Name": "CharredRuins4",
+      "Source": "files 6362A641BBED8E418EF881A06D787476C39D2FB4C1B774D5B0E0AE28ECAB7313",
+      "Spawns": []
+    },
+    "33d9ee727daa8894991ffd3385a5261a": {
+      "Name": "BogWitch_Camp",
+      "Source": "files F6FF9092AEAF56C8E65312515935F4415FB0F4C33FB8EEE16DC58ABCDE552F50",
+      "Spawns": [
+        {
+          "Prefab": "BogWitchKvastur"
+        }
+      ]
+    },
+    "2e59045a8e427debbbe65e21adb52dce": {
+      "Name": "DN_Bossroom",
+      "Source": "files 9364BA0AE30E11D02DD13F24F0FD9A1EC359FA0AA9134671524B8FFC487FEF68",
+      "Spawns": [
+        {
+          "Prefab": "FrozenKing"
+        },
+        {
+          "Prefab": "vfx_LastBossGate_destroyed"
+        }
+      ]
+    },
+    "85cfea4399f9b47339f5dda3b48bee1a": {
+      "Name": "TheHole01",
+      "Source": "files 6ADF02662936C310DC07C0B79F53C8FA82127353BD2769D39C8D053F604404D3",
+      "Spawns": [
+        {
+          "Prefab": "ShadowPerson"
+        }
+      ]
+    },
+    "cdf1e36a5d4c0994c8f7d8590c999b7b": {
+      "Name": "NorthVillage",
+      "Source": "files 533A858C5A824C97DF16AF66B7055E761280D45FF53C8FAA50F8EB9907048A42",
+      "Spawns": []
+    },
+    "0d1990dcf7e0f6abea7a16617c55f468": {
+      "Name": "MorkBorg",
+      "Source": "files A281D96333BEE5A43327D30BBBE66275AF1392E20488B39BA1347D27E4F9799D",
+      "Spawns": [
+        {
+          "Prefab": "BlobMork"
+        }
+      ]
+    },
+    "3fd70497a9011e74d86f539d39964713": {
+      "Name": "NorthMemorialPlace",
+      "Source": "files 9301B197EBFAB92A56963BE31C0FBEBB98C384F8B9CD556577196C5D61A06255",
+      "Spawns": [
+        {
+          "Prefab": "memorialsite_offering"
+        }
+      ]
+    },
+    "be8e4169c8e3df365b57282f11f05e47": {
+      "Name": "FrozenShip01_DN",
+      "Source": "files 596C4E982C5A88991833A5BC6F58580F9F693A9597E0D8B7F89A772A0D6279AD",
+      "Spawns": []
+    },
+    "f762ce573b34513cb818e8169a5df706": {
+      "Name": "FrozenShip02_DN",
+      "Source": "files 85008E93A81A5EC331D6A64158E21A0A7FC0743EC9C7D014874A047D52DFA24A",
+      "Spawns": []
+    },
+    "dc044b7d5c9f03671984d37eaf6aa231": {
+      "Name": "FrozenShip03_DN",
+      "Source": "files 84F5EEA313688EE5651EAB980D89C56F3D3520D25C29E3748759DD1552EBA01F",
+      "Spawns": []
+    },
+    "d087b7cd92256be4d93e0a738e4b5ce9": {
+      "Name": "IcePond1",
+      "Source": "files F35149B9BCD6F72326AD9D3D259496F806B7702100775D3A877E4CF8A8DAB578",
+      "Spawns": []
+    },
+    "f310f31e28f5017a29f96a2901d140f6": {
+      "Name": "DN_hut01",
+      "Source": "files A7F4C35F869151108F7F3A3705E2DC51F48F1465FB06980DC4D659969A93D3CD",
+      "Spawns": []
+    },
+    "1a11039e9aa95b82b936e25d4fabc779": {
+      "Name": "ShipSetting02",
+      "Source": "files DDA42C3306EFFA7B2742302FE4ACE5E10559C5514B3F56CA35519A84E9F1EB4D",
+      "Spawns": []
+    },
+    "1b14b8b8e45fb2ca3af245351d8d0a4e": {
+      "Name": "ShipSetting03",
+      "Source": "files 351C83A0C53695791303010E2C0D24036C25E5E710AE60B69640F5414F3BCF3E",
+      "Spawns": []
+    },
+    "0cff811fb1890a250821c524b24ab5c5": {
+      "Name": "LumberCamp",
+      "Source": "files 66F3132685374C90E8AF6A887949FE3ED0718A9621D17EF042538035C2893ADB",
+      "Spawns": []
+    },
+    "cfc0bb788d591dce6b7f8cfdc1239053": {
+      "Name": "ShipWreck01_DN",
+      "Source": "files ED4F191D1226A3060D0B215DAB36A00AC96A61C746EE503C4B87CE99E5EA3148",
+      "Spawns": []
+    },
+    "eaa155a3ac919c220a4f3dc176f80e50": {
+      "Name": "ShipWreck02_DN",
+      "Source": "files D387778EDA385BA341C9678DF18EF9DD73A3320509E1433CCB91AD68CDEEE68E",
+      "Spawns": []
+    },
+    "55a4086e0b9c201469dc6ffe2ebd9e69": {
+      "Name": "Runestone_DeepNorth",
+      "Source": "files 0AA0628B4148D61A37E685A624BCA64B03433E1B9B2B51B2FBD74A81A816975F",
+      "Spawns": []
+    },
+    "b371e4bec2dc9314082b02b59083e1a4": {
+      "Name": "DN_gammeltrollFrac01",
+      "Source": "files 7D6DA2E3998BA6F4775181B74434B474CAA7742A9E20F52B4DE205A8C160C236",
+      "Spawns": []
+    },
+    "0d238cf2f98abb04880a82f0e48d818d": {
+      "Name": "DN_gammeltrollFrac02",
+      "Source": "files A47461696FD0DD9BC8BAD16B51C3A5A933B5836B3BF1F30BA350056CC0F65757",
+      "Spawns": []
+    },
+    "d8ce8ce6f9184e04b879663ffa5fe033": {
+      "Name": "BearCave",
+      "Source": "files D9E672090ADB22725B58C562412376B4016C33C897DFA91ABAC2632DCB43F610",
+      "Spawns": [
+        {
+          "Prefab": "Bjorn_sleeping"
+        }
+      ]
+    },
+    "808fa56246d1c100b9915fdc81a4f957": {
+      "Name": "WoodVillage2",
+      "Source": "files F3D41516B6A1C393F37E693E0EA6B14C93DDF4B9FD886E4FD0557BF6F893FB0E",
+      "Spawns": []
+    },
+    "4a11a98d4202d93c9a4c96e5d61f5a62": {
+      "Name": "StoneTowerRuins07_sunk",
+      "Source": "files 91897ACE0F1E174304676C3944401B4891B215111D548B3C2D4D2D5CDE6CDDFB",
+      "Spawns": []
+    },
+    "e4216675748f211c09ee2a91e8b3eacf": {
+      "Name": "StoneTowerRuins08_sunk",
+      "Source": "files 6BE36C75F87ED909A49B85EB2DE65D006FE6D7A46B797934C9CEB0B8BA3C1F7D",
+      "Spawns": []
+    },
+    "a73a3f5a7226ec791ad03462f5a73952": {
+      "Name": "StoneTowerRuins09_sunk",
+      "Source": "files 7F386A384CF47EEDFCCBDF8A899129536A4D72BF194B5C6C104AB34C7E7BC0D2",
+      "Spawns": [
+        {
+          "Prefab": "Skeleton"
+        }
+      ]
+    },
+    "23d7a30ecaac46740b153cc28f9595f9": {
+      "Name": "StoneTowerRuins10_sunk",
+      "Source": "files 9AC6520153E0AE02C2D67B7D62214CC3C31D4927B0ECC9C78231E924A8BC9FB2",
+      "Spawns": [
+        {
+          "Prefab": "Skeleton"
+        }
+      ]
+    },
+    "52e4238506debefc48b6166ff0080235": {
+      "Name": "SwampHut1_1",
+      "Source": "files AADAAE2A59652675F0021209742F6F661CE91EC59F3812D1006A088B4CE84E82",
+      "Spawns": [
+        {
+          "Prefab": "Wraith"
+        }
+      ]
+    },
+    "ec5194e22ad5918018ee3054e44bb566": {
+      "Name": "SwampHut2_1",
+      "Source": "files 7EAEFCF919A3871DC1475E7836A662963FFBE964D2066FE0AE348760E764414E",
+      "Spawns": [
+        {
+          "Prefab": "Wraith"
+        }
+      ]
+    },
+    "2c446c27fed82a3f08936c3ebdd90d3a": {
+      "Name": "SwampHut3_1",
+      "Source": "files F3F1589B2458B1575FB431FDC929C87579CC60FC598411928A50F5278F83495B",
+      "Spawns": [
+        {
+          "Prefab": "Wraith"
+        }
+      ]
+    },
+    "5ce9e6794cf6469529794bfa4195ba4f": {
+      "Name": "StoneTowerRuins05_leet",
+      "Source": "files 30A42E5A084AE45B2835AF074ADB10564BF52B8E9580C6496EE8D2453B5F3DEC",
+      "Spawns": [
+        {
+          "Prefab": "Skeleton_Mountains"
+        },
+        {
+          "Prefab": "Skeleton"
+        }
+      ]
+    },
+    "181e4692be08435c28e87e8b0978d4f5": {
+      "Name": "GoblinCamp2_1",
+      "Source": "files 05B71C66045503B2A24AE65D94968BC4CE421FB824EB7E877FE36D0932327675",
+      "Spawns": []
+    },
+    "d207939335c1d6681805b10889ede750": {
+      "Name": "GoblinHut01",
+      "Source": "files F4B3FE726DADC89BAC3754B13E4553E3E8F37E0F2012498D7F24B58AA7C24829",
+      "Spawns": [
+        {
+          "Prefab": "Goblin"
+        }
+      ]
+    },
+    "a1036e4a31fcf6c28b059992a4521c24": {
+      "Name": "GoblinHut02",
+      "Source": "files 27C0939D14CBFD044FBF52E2689EBA8445D1F05E944E8C9F6DAB25110AF389A7",
+      "Spawns": [
+        {
+          "Prefab": "Goblin"
+        },
+        {
+          "Prefab": "GoblinBrute"
+        },
+        {
+          "Prefab": "GoblinShaman"
+        }
+      ]
+    },
+    "aad28154ef2f89a918869ba1dd4631fe": {
+      "Name": "GoblinHut03",
+      "Source": "files 374A2131F65EFE80644987895639E2459BEEA75A94C2791DD691B8A87EEBB9B1",
+      "Spawns": [
+        {
+          "Prefab": "Goblin"
+        },
+        {
+          "Prefab": "GoblinArcher"
+        },
+        {
+          "Prefab": "GoblinBrute"
+        },
+        {
+          "Prefab": "GoblinShaman"
+        }
+      ]
+    },
+    "938f2db7f5d95ce5f832becfabca1fec": {
+      "Name": "TarPit1_1",
+      "Source": "files 8781DB20E8D043B0CD201F5A7F24C8000724FBACCC83C1648C8FEAAFD938CEF7",
+      "Spawns": [
+        {
+          "Prefab": "BlobTar"
+        }
+      ]
+    },
+    "de2f6cb28e3de44d881e10ffd5f8d5e0": {
+      "Name": "TarPit2_1",
+      "Source": "files 7F2FE40DDAF29CC58E8C7AEAC677CCCCD98E0E5C9B11981B768911E8A86D68AA",
+      "Spawns": [
+        {
+          "Prefab": "BlobTar"
+        }
+      ]
+    },
+    "159ea4c3843998c168c9c3d8a128bde9": {
+      "Name": "TarPit3_1",
+      "Source": "files 2AC0570BC44DA24B78419F59A8079A3225BC06B274455CE6EFDBFF80026BEBCF",
+      "Spawns": [
+        {
+          "Prefab": "BlobTar"
+        }
+      ]
+    }
+  }
+}

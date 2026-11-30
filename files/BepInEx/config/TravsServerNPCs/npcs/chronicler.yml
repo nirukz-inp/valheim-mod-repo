@@ -1,0 +1,42 @@
+# Chronicler Halvard - records every boss defeated; sells writs. Prices live in settings.yml under writs:.
+id: chronicler
+name: Chronicler Halvard
+role: chronicler
+model: Player
+greeting: Every victory is written here. Missed one? We can see about that.
+look:
+  chest: ArmorRagsChest
+  legs: ArmorRagsLegs
+  cape: CapeDeerHide
+  hair: Hair2
+  beard: Beard8
+  hairColor: '#aaaaaa'
+behaviour:
+  mapPin: always
+dialogue:
+  start: hello
+  nodes:
+    hello:
+      text: "The chronicle of Greywater Hold. Every creature of power the Hold has brought down is written here, and who stood in the circle when it fell."
+      choices:
+        - text: "Who are you?"
+          next: who
+        - text: "What is a writ?"
+          next: writ
+        - text: "Open the chronicle."
+          action: openShop
+        - text: "Farewell."
+    who:
+      text: "Halvard. I wrote Bjorn's raids before the sea ended them, and I write the Hold's victories now. Gorm carves numbers on his stone. Numbers forget why. I don't."
+      choices:
+        - text: "Open the chronicle."
+          action: openShop
+        - text: "Back."
+          next: hello
+    writ:
+      text: "Some miss the night a beast falls. Work, sickness, a raven that dropped them late. A writ records that the Hold's victory is theirs too. The Allfather counts the deed; the writ counts the debt, and the debt is paid in coin. It is not sold before the Hold has earned it."
+      choices:
+        - text: "Open the chronicle."
+          action: openShop
+        - text: "Back."
+          next: hello

@@ -1,0 +1,60 @@
+# Seer Vigdis - blind since the grove burned. Sees people as threads.
+id: seer
+name: Seer Vigdis
+role: buffer
+model: PlayerFemale
+greeting: Come closer. I can hear what you're carrying.
+look:
+  chest: ArmorRagsChest
+  legs: ArmorRagsLegs
+  cape: CapeWolf
+  hair: Hair15
+  hairColor: '#eeeeee'
+behaviour:
+  greetRange: 4
+  idleSound: sfx_haldor_laugh
+  idleSoundEverySeconds: 0
+dialogue:
+  start: hello
+  nodes:
+    hello:
+      text: "A new thread in the weave. Frayed at one end. They all are, when they come off the ravens. Sit. I have blessings, and I have questions."
+      choices:
+        - text: "Who are you?"
+          next: who
+        - text: "Runa said you'd want to see me."
+          requires: { inFaction: wardens }
+          next: warden
+        - text: "What do you see?"
+          next: see
+        - text: "I'll take a blessing."
+          action: openShop
+        - text: "Farewell."
+    who:
+      text: "Vigdis. I had eyes until the grove burned; the smoke took them and gave me something else in trade. Runa and I were girls together on the Skarn's home shore. I knew her husband would not come back. I did not say so. I have been paying for that since."
+      choices:
+        - text: "I'll take a blessing."
+          action: openShop
+        - text: "Back."
+          next: hello
+    see:
+      text: "I see the ferryman, and I see that he is not entirely here. I see Bjorn pretending he isn't counting the days until he sails. I see you deciding whether to believe me. Decide quickly; blessings fade."
+      choices:
+        - text: "I'll take a blessing."
+          action: openShop
+        - text: "Back."
+          next: hello
+    warden:
+      text: "Then hold still. The grove remembers its friends, and so do I. Take the Warden's Blade when you need it; it's cheaper for your kind."
+      actions: [ { buff: { name: seers_sight, seconds: 600 } } ]
+      choices:
+        - text: "I'll take a blessing."
+          action: openShop
+        - text: "Thank you."
+buffs:
+  # buff = an id from buffs.yml, or a vanilla status effect name (Rested, Resting ...)
+  - { buff: swift_feet, price: 30, seconds: 900 }
+  - { buff: ox_back, price: 40, seconds: 1200 }
+  - { buff: hearth_warmth, price: 25, seconds: 600 }
+  - { buff: seers_sight, price: 35, seconds: 900 }
+  - { buff: warden_blade, price: 80, seconds: 600, requires: defeated_bonemass }

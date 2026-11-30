@@ -11,24 +11,46 @@
           "THSwordWood",
           "SwordWood"
         ],
-        "defeated_eikthyr": [],
+        "defeated_eikthyr": [
+          "pov_companion_whistle",
+          "SwordFlint_TW"
+        ],
         "defeated_gdking": [
+          "BastardFlint_TW",
+          "SwordBone_TW",
+          "BastardBone_TW",
+          "ClaymoreBone_TW",
+          "ClaymoreBronze_TW",
           "SwordBronze"
         ],
         "defeated_bonemass": [
+          "ClaymoreChitin_TW",
+          "ClaymoreIron_TW",
+          "BastardChitin_TW",
+          "SwordChitin_TW",
           "SwordIron"
         ],
         "defeated_dragon": [
+          "ClaymoreSilver_TW",
+          "BastardSilver_TW",
           "SwordSilver"
         ],
         "defeated_goblinking": [
+          "SwordScimitar_TW",
+          "ClaymoreBlackmetal_TW",
+          "BastardBlackmetal_TW",
+          "DualSwordScimitar_TW",
           "SwordBlackmetal"
         ],
         "defeated_queen": [
+          "ClaymoreDvergr_TW",
+          "BastardDvergr_TW",
+          "BladeYagluth_TW",
           "THSwordKrom",
           "SwordMistwalker"
         ],
         "defeated_fader": [
+          "BastardFlametal_TW",
           "SwordNiedhoggNature",
           "SwordNiedhogg",
           "THSwordSlayer",
@@ -60,23 +82,34 @@
           "AxeWood"
         ],
         "defeated_eikthyr": [
+          "ThrowAxeFlint_TW",
           "AxeFlint",
           "AxeStone"
         ],
         "defeated_gdking": [
+          "ThrowAxeBronze_TW",
           "AxeBronze"
         ],
         "defeated_bonemass": [
+          "ThrowAxeIron_TW",
           "AxeIron"
         ],
-        "defeated_dragon": [],
+        "defeated_dragon": [
+          "ThrowAxeSilver_TW",
+          "AxeSilver_TW"
+        ],
         "defeated_goblinking": [
+          "ThrowAxeBlackmetal_TW",
           "AxeBlackMetal"
         ],
         "defeated_queen": [
+          "ThrowAxeDvergr_TW",
+          "AxeDvergr_TW",
           "AxeJotunBane"
         ],
-        "defeated_fader": [],
+        "defeated_fader": [
+          "AxeFlametal_TW"
+        ],
         "defeated_frozenking_p3": [
           "AxeGold",
           "AxeGold_BloodLightning",
@@ -95,22 +128,35 @@
           "BattleaxeWood"
         ],
         "defeated_eikthyr": [
+          "BattleaxeFlint_TW",
           "AxeEarly"
         ],
-        "defeated_gdking": [],
+        "defeated_gdking": [
+          "BattleaxeBronze_TW"
+        ],
         "defeated_bonemass": [
+          "BattleaxeIron_TW",
+          "DualAxeDemonic_TW",
+          "DualScytheBloodthirst_TW",
           "Battleaxe"
         ],
         "defeated_dragon": [
+          "BattleaxeCrystal_TW",
+          "BattleaxeSilver_TW",
           "BattleaxeCrystal"
         ],
         "defeated_goblinking": [
+          "BattleaxeBlackmetal_TW",
+          "BattleaxeCrystalEmerald_TW",
           "BattleaxeBlackmetal"
         ],
         "defeated_queen": [
+          "BattleaxeCrystalAmethyst_TW",
+          "BattleaxeDvergr_TW",
           "BattleaxeSkullSplittur"
         ],
         "defeated_fader": [
+          "BattleaxeFlametal_TW",
           "AxeBerzerkrNature",
           "AxeBerzerkr",
           "AxeBerzerkrBlood",
@@ -139,22 +185,33 @@
           "KnifeFlint"
         ],
         "defeated_gdking": [
+          "DualKnifeBone_TW",
+          "KnifeBronze_TW",
+          "KnifeViper_TW",
           "KnifeButcher",
           "KnifeCopper"
         ],
         "defeated_bonemass": [
+          "DualKnifeChitin_TW",
+          "KnifeIron_TW",
+          "KnifeWrench_TW",
+          "DualKnifeIron_TW",
           "KnifeChitin"
         ],
         "defeated_dragon": [
+          "DualKnifeSilver_TW",
           "KnifeSilver"
         ],
         "defeated_goblinking": [
+          "DualKnifeBM_TW",
           "KnifeBlackMetal"
         ],
         "defeated_queen": [
           "KnifeSkollAndHati"
         ],
-        "defeated_fader": [],
+        "defeated_fader": [
+          "DualKnifeFlametal_TW"
+        ],
         "defeated_frozenking_p3": [
           "KnifeGold",
           "KnifeGold_BloodLightning",
@@ -170,19 +227,32 @@
       "IgnoredItems": [],
       "ItemsByBoss": {
         "none": [],
-        "defeated_eikthyr": [],
+        "defeated_eikthyr": [
+          "FistFlint_TW"
+        ],
         "defeated_gdking": [
+          "FistBronze_TW",
           "FistBjornClaw"
         ],
-        "defeated_bonemass": [],
+        "defeated_bonemass": [
+          "FistChitin_TW",
+          "FistIron_TW"
+        ],
         "defeated_dragon": [
+          "FistSilver_TW",
           "FistFenrirClaw"
         ],
         "defeated_goblinking": [
+          "FistBlackmetal_TW",
           "FistBjornUndeadClaw"
         ],
-        "defeated_queen": [],
-        "defeated_fader": [],
+        "defeated_queen": [
+          "FistDvergr_TW",
+          "FistQueen_TW"
+        ],
+        "defeated_fader": [
+          "FistFlametal_TW"
+        ],
         "defeated_frozenking_p3": [
           "FistGold_BloodLightning",
           "FistGold",
@@ -198,12 +268,29 @@
       "IgnoredItems": [],
       "ItemsByBoss": {
         "none": [],
-        "defeated_eikthyr": [],
-        "defeated_gdking": [],
-        "defeated_bonemass": [],
-        "defeated_dragon": [],
-        "defeated_goblinking": [],
+        "defeated_eikthyr": [
+          "PT_StaffBoneCall",
+          "PT_StaffKindling",
+          "PT_StaffBloodSeal"
+        ],
+        "defeated_gdking": [
+          "PT_StaffGraveCall",
+          "PT_StaffRime",
+          "PT_StaffCinder"
+        ],
+        "defeated_bonemass": [
+          "PT_StaffBarrowCall",
+          "PT_StaffRot"
+        ],
+        "defeated_dragon": [
+          "PT_StaffFrostboneCall"
+        ],
+        "defeated_goblinking": [
+          "PT_StaffWarboneCall",
+          "PT_StaffStorm"
+        ],
         "defeated_queen": [
+          "pov_staff_link_runic",
           "StaffIceShards",
           "StaffSkeleton",
           "StaffShield",
@@ -234,12 +321,17 @@
           "MaceWood"
         ],
         "defeated_eikthyr": [
+          "PT_SceptrePious",
+          "MaceFlint_TW",
           "Club"
         ],
         "defeated_gdking": [
+          "CudgelBronze_TW",
           "MaceBronze"
         ],
         "defeated_bonemass": [
+          "MaceChitin_TW",
+          "CudgelIron_TW",
           "MaceIron"
         ],
         "defeated_dragon": [
@@ -248,7 +340,9 @@
         "defeated_goblinking": [
           "MaceNeedle"
         ],
-        "defeated_queen": [],
+        "defeated_queen": [
+          "MaceDvergr_TW"
+        ],
         "defeated_fader": [
           "MaceEldnerBlood",
           "MaceEldner",
@@ -275,16 +369,34 @@
         "defeated_eikthyr": [
           "SledgeStagbreaker"
         ],
-        "defeated_gdking": [],
+        "defeated_gdking": [
+          "SledgeStagbreaker_TW",
+          "SledgeBronze_TW",
+          "BattlehammerTrollbone_TW"
+        ],
         "defeated_bonemass": [
+          "BattlehammerIron_TW",
+          "SledgeIron_TW",
+          "SledgeBonemass_TW",
+          "BattlehammerElder_TW",
           "SledgeIron"
         ],
-        "defeated_dragon": [],
-        "defeated_goblinking": [],
+        "defeated_dragon": [
+          "SledgeSilver_TW",
+          "BattlehammerSilver_TW"
+        ],
+        "defeated_goblinking": [
+          "SledgeBlackmetal_TW",
+          "BattlehammerBlackmetal_TW"
+        ],
         "defeated_queen": [
+          "SledgeDemolisher_TW",
+          "BattlehammerDvergr_TW",
           "SledgeDemolisher"
         ],
-        "defeated_fader": [],
+        "defeated_fader": [
+          "SledgeFlametal_TW"
+        ],
         "defeated_frozenking_p3": [
           "SledgeGold_BloodLightning",
           "SledgeGold",
@@ -302,20 +414,27 @@
         "none": [
           "AtgeirWood"
         ],
-        "defeated_eikthyr": [],
+        "defeated_eikthyr": [
+          "AtgeirFlint_TW"
+        ],
         "defeated_gdking": [
           "AtgeirBronze"
         ],
         "defeated_bonemass": [
+          "ScytheVampiric_TW",
           "AtgeirIron"
         ],
         "defeated_dragon": [
+          "AtgeirSilver_TW",
           "Scythe"
         ],
         "defeated_goblinking": [
+          "LanceBlackmetal_TW",
+          "TridentBlackmetal_TW",
           "AtgeirBlackmetal"
         ],
         "defeated_queen": [
+          "LanceDvergr_TW",
           "AtgeirHimminAfl"
         ],
         "defeated_fader": [
@@ -342,20 +461,29 @@
           "SpearFlint"
         ],
         "defeated_gdking": [
+          "WarpikeBone_TW",
           "SpearBronze"
         ],
         "defeated_bonemass": [
+          "WarpikeChitin_TW",
+          "WarpikeElder_TW",
           "SpearChitin",
           "SpearElderbark"
         ],
         "defeated_dragon": [
+          "WarpikeObsidian_TW",
           "SpearWolfFang"
         ],
-        "defeated_goblinking": [],
+        "defeated_goblinking": [
+          "WarpikeBlackmetal_TW",
+          "SpearBlackmetal_TW"
+        ],
         "defeated_queen": [
+          "WarpikeDvergr_TW",
           "SpearCarapace"
         ],
         "defeated_fader": [
+          "WarpikeFlametal_TW",
           "SpearSplitner",
           "SpearSplitner_Lightning",
           "SpearSplitner_Nature",
@@ -385,12 +513,16 @@
         "defeated_bonemass": [
           "PickaxeIron"
         ],
-        "defeated_dragon": [],
+        "defeated_dragon": [
+          "PickaxeSilver_TW"
+        ],
         "defeated_goblinking": [
           "PickaxeBlackMetal"
         ],
         "defeated_queen": [],
-        "defeated_fader": []
+        "defeated_fader": [
+          "PickaxeFader_TW"
+        ]
       }
     },
     {
@@ -402,19 +534,32 @@
       "ItemsByBoss": {
         "none": [],
         "defeated_eikthyr": [
+          "CrossbowWood_TW",
           "Bow"
         ],
         "defeated_gdking": [
+          "BowTrollBone_TW",
+          "CrossbowBronze_TW",
+          "CrossbowEikthyr_TW",
           "BowFineWood"
         ],
         "defeated_bonemass": [
+          "CrossbowChitin_TW",
+          "CrossbowIron_TW",
           "BowHuntsman"
         ],
         "defeated_dragon": [
+          "GreatbowModer_TW",
+          "CrossbowSilver_TW",
           "BowDraugrFang"
         ],
-        "defeated_goblinking": [],
+        "defeated_goblinking": [
+          "BowBlackmetal_TW",
+          "GreatbowBlackmetal_TW",
+          "CrossbowBlackmetal_TW"
+        ],
         "defeated_queen": [
+          "GreatbowDvergr_TW",
           "CrossbowArbalest",
           "BowSpineSnap"
         ],
@@ -451,10 +596,15 @@
           "ShieldBronzeBuckler"
         ],
         "defeated_bonemass": [
+          "ShieldChitinBuckler_TW",
           "ShieldIronBuckler"
         ],
-        "defeated_dragon": [],
-        "defeated_goblinking": [],
+        "defeated_dragon": [
+          "ShieldSilverBuckler_TW"
+        ],
+        "defeated_goblinking": [
+          "ShieldBlackmetalBuckler_TW"
+        ],
         "defeated_queen": [
           "ShieldCarapaceBuckler"
         ],
@@ -475,8 +625,11 @@
         "defeated_eikthyr": [
           "ShieldWood"
         ],
-        "defeated_gdking": [],
+        "defeated_gdking": [
+          "ShieldBronzeBanded_TW"
+        ],
         "defeated_bonemass": [
+          "ShieldChitin_TW",
           "ShieldRoots",
           "ShieldBanded"
         ],
@@ -509,9 +662,11 @@
           "ShieldWoodTower"
         ],
         "defeated_gdking": [
+          "ShieldBronzeTower_TW",
           "ShieldBoneTower"
         ],
         "defeated_bonemass": [
+          "ShieldChitinTower_TW",
           "ShieldIronTower",
           "ShieldSerpentscale"
         ],
@@ -519,7 +674,9 @@
         "defeated_goblinking": [
           "ShieldBlackmetalTower"
         ],
-        "defeated_queen": [],
+        "defeated_queen": [
+          "ShieldCarapaceTower_TW"
+        ],
         "defeated_fader": [
           "ShieldFlametalTower"
         ],
@@ -539,31 +696,103 @@
           "ArmorRagsChest"
         ],
         "defeated_eikthyr": [
+          "neckchest",
+          "chiefchest",
+          "ArmorLeatherChest_TW",
           "ArmorLeatherChest"
         ],
         "defeated_gdking": [
+          "trollchest",
+          "heavybronzechest",
+          "ancientchest",
+          "ArmorVigorousChest_TW",
+          "ArmorRogueChest_TW",
+          "ArmorRazorbackChest_TW",
+          "ArmorHunterChest_TW",
           "ArmorTrollLeatherChest",
           "ArmorBronzeChest",
           "ArmorBerserkerChest"
         ],
         "defeated_bonemass": [
+          "knightchest",
+          "swampchest",
+          "ss_lightwraith",
+          "bonetitanchest",
+          "ArmorHunterChestIron_TW",
+          "ArmorRogueIronChest_TW",
+          "ArmorWarriorChest_TW",
+          "ArmorVigorousIronChest_TW",
           "ArmorIronChest",
           "ArmorRootChest"
         ],
         "defeated_dragon": [
+          "ancientironchest",
+          "heavywolfchest",
+          "skogchest",
+          "ArmorFenrirChest_TW",
+          "ArmorVigorousSilverChest_TW",
+          "ArmorRogueSilverChest_TW",
+          "ArmorVidarChest_TW",
+          "ArmorWarriorSilverChest_TW",
+          "ArmorHunterChestSilver_TW",
           "ArmorFenringChest",
           "ArmorWolfChest"
         ],
         "defeated_goblinking": [
+          "norahchest",
+          "svenchest",
+          "bpchest",
+          "bearchest",
+          "loxhuntchest",
+          "ss_barbchest",
+          "ArmorVigorousBMChest_TW",
+          "ArmorWarriorBMChest_TW",
+          "ArmorBoldChest_TW",
+          "ArmorFenrirBMChest_TW",
+          "ArmorHunterChestBM_TW",
+          "ArmorVidarBMChest_TW",
+          "ArmorRogueBMChest_TW",
           "ArmorLoxChest",
           "ArmorPaddedCuirass",
           "ArmorBerserkerUndeadChest"
         ],
         "defeated_queen": [
+          "obswolfchest",
+          "heavycarchest",
+          "frostmagechest",
+          "druidchest",
+          "runeknightchest",
+          "bearchest2",
+          "samuraichest",
+          "valkchest",
+          "ArmorVidarCarapaceChest_TW",
+          "ArmorLegionChest_TW",
+          "ArmorRogueCarapaceChest_TW",
+          "ArmorBoldCarapaceChest_TW",
+          "ArmorHunterChestCarapace_TW",
+          "ArmorVigorousCarapaceChest_TW",
+          "ArmorWarriorCarapaceChest_TW",
+          "ArmorFenrirCarapaceChest_TW",
           "ArmorMageChest",
           "ArmorCarapaceChest"
         ],
         "defeated_fader": [
+          "warlordchest",
+          "ss_wraithchest",
+          "stjudechest",
+          "heavybearchest",
+          "lagichest",
+          "ss_korokchest",
+          "ss_dragonlordchest",
+          "trueskogchest",
+          "sven2chest",
+          "ss_frodechest",
+          "ss_storrchest",
+          "wschest",
+          "ArmorWarriorFlametalChest_TW",
+          "ArmorVidarFlametalChest_TW",
+          "ArmorBoldFlametalChest_TW",
+          "ArmorLegionFlametalChest_TW",
           "ArmorMageChest_Ashlands",
           "ArmorAshlandsMediumChest",
           "ArmorFlametalChest"
@@ -586,31 +815,102 @@
           "ArmorRagsLegs"
         ],
         "defeated_eikthyr": [
+          "necklegs",
+          "chieflegs",
+          "ArmorLeatherLegs_TW",
           "ArmorLeatherLegs"
         ],
         "defeated_gdking": [
+          "trolllegs",
+          "heavybronzelegs",
+          "ancientlegs",
+          "ss_lightwraith_legs",
+          "ArmorVigorousLegs_TW",
+          "ArmorHunterLegs_TW",
+          "ArmorRazorbackLegs_TW",
+          "ArmorRogueLegs_TW",
           "ArmorTrollLeatherLegs",
           "ArmorBerserkerLegs",
           "ArmorBronzeLegs"
         ],
         "defeated_bonemass": [
+          "knightlegs",
+          "swamplegs",
+          "bonetitanlegs",
+          "ArmorRogueIronLegs_TW",
+          "ArmorHunterLegsIron_TW",
+          "ArmorWarriorLegs_TW",
+          "ArmorVigorousIronLegs_TW",
           "ArmorIronLegs",
           "ArmorRootLegs"
         ],
         "defeated_dragon": [
+          "ancientironlegs",
+          "heavywolflegs",
+          "skoglegs",
+          "ArmorVidarLegs_TW",
+          "ArmorVigorousSilverLegs_TW",
+          "ArmorRogueSilverLegs_TW",
+          "ArmorWarriorSilverLegs_TW",
+          "ArmorHunterLegsSilver_TW",
+          "ArmorFenrirLegs_TW",
           "ArmorFenringLegs",
           "ArmorWolfLegs"
         ],
         "defeated_goblinking": [
+          "norahlegs",
+          "svenlegs",
+          "bplegs",
+          "bearlegs",
+          "loxhuntlegs",
+          "ss_barblegs",
+          "ArmorRogueBMLegs_TW",
+          "ArmorHunterLegsBM_TW",
+          "ArmorFenrirBMLegs_TW",
+          "ArmorWarriorBMLegs_TW",
+          "ArmorBoldLegs_TW",
+          "ArmorVidarBMLegs_TW",
+          "ArmorVigorousBMLegs_TW",
           "ArmorBerserkerUndeadLegs",
           "ArmorPaddedGreaves",
           "ArmorLoxLegs"
         ],
         "defeated_queen": [
+          "obswolflegs",
+          "heavycarlegs",
+          "frostmagelegs",
+          "druidlegs",
+          "runeknightlegs",
+          "bearlegs2",
+          "samurailegs",
+          "valklegs",
+          "ArmorVidarCarapaceLegs_TW",
+          "ArmorVigorousCarapaceLegs_TW",
+          "ArmorHunterLegsCarapace_TW",
+          "ArmorFenrirCarapaceLegs_TW",
+          "ArmorBoldCarapaceLegs_TW",
+          "ArmorWarriorCarapaceLegs_TW",
+          "ArmorRogueCarapaceLegs_TW",
+          "ArmorLegionLegs_TW",
           "ArmorMageLegs",
           "ArmorCarapaceLegs"
         ],
         "defeated_fader": [
+          "warlordlegs",
+          "ss_wraithlegs",
+          "stjudelegs",
+          "heavybearlegs",
+          "ss_koroklegs",
+          "ss_dragonlordlegs",
+          "trueskoglegs",
+          "sven2legs",
+          "ss_frodelegs",
+          "ss_storrlegs",
+          "wslegs",
+          "ArmorWarriorFlametalLegs_TW",
+          "ArmorVidarFlametalLegs_TW",
+          "ArmorBoldFlametalLegs_TW",
+          "ArmorLegionFlametalLegs_TW",
           "ArmorFlametalLegs",
           "ArmorAshlandsMediumlegs",
           "ArmorMageLegs_Ashlands"
@@ -633,32 +933,107 @@
       "ItemsByBoss": {
         "none": [],
         "defeated_eikthyr": [
+          "neckhelm",
+          "chiefhelmboar",
+          "chiefhelmdeer",
+          "HelmetLeather_TW",
           "HelmetLeather"
         ],
         "defeated_gdking": [
+          "bronzetrollhelm",
+          "heavybronzehelm",
+          "ancienthelm",
+          "trollhelm",
+          "HelmetRogue_TW",
+          "HelmetHunter_TW",
+          "HelmetVigorous_TW",
           "HelmetBronze",
           "HelmetCelebration",
           "HelmetTrollLeather",
           "HelmetBerserkerHood"
         ],
         "defeated_bonemass": [
+          "knighthelm",
+          "swamphelm",
+          "ss_lightwraithhelm",
+          "bonetitanhelm",
+          "HelmetRogueIron_TW",
+          "HelmetWarrior_TW",
+          "HelmetVigorousIron_TW",
+          "HelmetHunterIron_TW",
           "HelmetIron",
           "HelmetRoot"
         ],
         "defeated_dragon": [
+          "ancientironhelm",
+          "heavywolfhelm",
+          "skoghelm",
+          "sven",
+          "HelmetFenrir_TW",
+          "HelmetWarriorSilver_TW",
+          "HelmetVigorousSilver_TW",
+          "HelmetRogueSilver_TW",
+          "HelmetVidar_TW",
+          "HelmetHunterSilver_TW",
           "HelmetDrake",
           "HelmetFenring"
         ],
         "defeated_goblinking": [
+          "norahhelm",
+          "norahhelmalt",
+          "bphelm",
+          "bearhelm",
+          "loxhunthelm",
+          "ss_barbhelm",
+          "HelmetRogueBM_TW",
+          "HelmetFenrirBM_TW",
+          "HelmetVidarBM_TW",
+          "HelmetWarriorBM_TW",
+          "HelmetBold_TW",
+          "HelmetVigorousBM_TW",
+          "HelmetHunterBM_TW",
           "HelmetLox",
           "HelmetBerserkerUndead",
           "HelmetPadded"
         ],
         "defeated_queen": [
+          "obswolfhelm",
+          "heavycarhelm",
+          "frostmagehelm",
+          "druidhelm",
+          "runeknighthelm",
+          "bearhelm2",
+          "samuraihelm",
+          "valkhelm",
+          "HelmetVigorousCarapace_TW",
+          "HelmetVidarCarapace_TW",
+          "HelmetRogueCarapace_TW",
+          "HelmetBoldCarapace_TW",
+          "HelmetLegion_TW",
+          "HelmetFenrirCarapace_TW",
+          "HelmetHunterCarapace_TW",
+          "HelmetWarriorCarapace_TW",
           "HelmetMage",
           "HelmetCarapace"
         ],
         "defeated_fader": [
+          "warlordhelm",
+          "ss_wraithhelm",
+          "stjudehelm",
+          "heavybearhelm",
+          "lagihelmalt",
+          "ss_korokhelm",
+          "ss_dragonlordhelm",
+          "trueskoghelm",
+          "sven2",
+          "sven3",
+          "ss_frodehelm",
+          "ss_storrhelm",
+          "wshelm",
+          "HelmetBoldFlametal_TW",
+          "HelmetVidarFlametal_TW",
+          "HelmetLegionFlametal_TW",
+          "HelmetWarriorFlametal_TW",
           "HelmetFlametal",
           "HelmetAshlandsMediumHood",
           "HelmetMage_Ashlands"
@@ -679,27 +1054,44 @@
       "ItemsByBoss": {
         "none": [],
         "defeated_eikthyr": [
+          "BackpackMeadows",
           "CapeDeerHide"
         ],
         "defeated_gdking": [
+          "ss_cape_lightwraith",
+          "ss_cape_boar",
+          "CapeTrollBlack_TW",
+          "BackpackBlackForest",
           "CapeTrollHide"
         ],
-        "defeated_bonemass": [],
+        "defeated_bonemass": [
+          "CapeRotten_TW",
+          "BackpackSwamp"
+        ],
         "defeated_dragon": [
+          "BackpackMountains",
           "CapeWolf"
         ],
         "defeated_goblinking": [
+          "BackpackPlains",
           "CapeLox",
           "CapeLinen"
         ],
         "defeated_queen": [
+          "ss_serpentcape",
+          "ss_cape_bear",
+          "BackpackMistlands",
           "CapeFeather"
         ],
         "defeated_fader": [
+          "ss_ashcape",
+          "ss_storrcape",
+          "BackpackAshlands",
           "CapeAsksvin",
           "CapeAsh"
         ],
         "defeated_frozenking_p3": [
+          "BackpackDeepNorth",
           "CapeDeepNorth",
           "CapeDeepNorthMage"
         ]
@@ -737,6 +1129,7 @@
           "Hammer"
         ],
         "defeated_gdking": [
+          "PT_SiegeHammer",
           "FishingRod",
           "Cultivator"
         ],
@@ -757,20 +1150,46 @@
       "IgnoredItems": [],
       "ItemsByBoss": {
         "none": [],
-        "defeated_eikthyr": [],
+        "defeated_eikthyr": [
+          "PoV_QuiverLeather",
+          "PT_BeltMeadows"
+        ],
         "defeated_gdking": [
+          "PT_Ring_Lightning",
+          "PoV_QuiverTroll",
+          "PT_BeltBlackForest",
           "GoldRubyRing",
           "LeatherBelt"
         ],
-        "defeated_bonemass": [],
+        "defeated_bonemass": [
+          "PT_Ring_Poison",
+          "PT_Ring_Physical",
+          "PT_BeltOcean",
+          "PT_BeltSwamp"
+        ],
         "defeated_dragon": [
+          "PT_Ring_Frost",
+          "PoV_QuiverSilver",
+          "PT_BeltMountains",
           "SilverRing"
         ],
-        "defeated_goblinking": [],
+        "defeated_goblinking": [
+          "PT_Ring_Fire",
+          "PT_BeltPlains"
+        ],
         "defeated_queen": [
+          "PoV_QuiverMist",
+          "PT_BeltMistlands",
+          "BeltYmir_TW",
           "Demister"
         ],
-        "defeated_fader": []
+        "defeated_fader": [
+          "PoV_QuiverAsh",
+          "PT_BeltAshlands"
+        ],
+        "defeated_frozenking_p3": [
+          "PT_BeltDeepNorth"
+        ]
       }
     },
     {

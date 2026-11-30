@@ -1,0 +1,68 @@
+# Brokk the Smith - learned his craft from a dvergr he freed. Won't work swamp iron until Bonemass falls.
+id: blacksmith
+name: Brokk the Smith
+role: trader
+model: Player
+greeting: Steel for coin, friend. Mind the sparks.
+look:
+  helmet: HelmetBronze
+  chest: ArmorBronzeChest
+  legs: ArmorBronzeLegs
+  rightHand: Hammer
+  hair: Hair3
+  beard: Beard5
+  hairColor: '#4a2a12'
+  skinColor: '#d8b49a'
+  scale: 1.05
+behaviour:
+  greetAnimation: emote_wave
+  goodbyeAnimation: emote_wave
+  interactAnimation: emote_thumbsup
+  craftingPose: 2
+  mapPin: discovered
+dialogue:
+  start: hello
+  nodes:
+    hello:
+      text: "Brokk's forge. Bronze today, iron when the swamp allows it. What do you need?"
+      choices:
+        - text: "Who are you?"
+          next: who
+        - text: "Why no iron?"
+          requires: { notHasKey: defeated_bonemass }
+          next: iron
+        - text: "The swamp is quiet now."
+          requires: { hasKey: defeated_bonemass }
+          next: ironok
+        - text: "Let's trade."
+          action: openShop
+        - text: "Farewell."
+    who:
+      text: "I was a farmhand with soft hands until I cut a dvergr out of a Fuling cage. He taught me the forge for a year and vanished the way they do. Torsten says a dvergr's secrets are wasted on me. Torsten buys my rivets."
+      choices:
+        - text: "Let's trade."
+          action: openShop
+        - text: "Back."
+          next: hello
+    iron:
+      text: "Swamp iron comes out of the crypts under Bonemass's nose, and what comes out of there carries the rot with it. Bring the Hold his head and I'll stock iron the same day. Until then, bronze."
+      choices:
+        - text: "Let's trade."
+          action: openShop
+        - text: "Back."
+          next: hello
+    ironok:
+      text: "Aye, I felt it in the bellows the night he fell. Iron's on the table now. Freya brought me a fresh hide for the bellows to celebrate, and I've never seen her celebrate anything."
+      choices:
+        - text: "Let's trade."
+          action: openShop
+        - text: "Back."
+          next: hello
+stock:
+  - { item: Wood, amount: 50, sell: 25, buy: 10 }
+  - { item: Stone, amount: 50, sell: 25, buy: 10 }
+  - { item: Resin, amount: 20, sell: 30 }
+  - { item: Coal, amount: 20, sell: 40, buy: 15 }
+  - { item: Bronze, amount: 5, sell: 150, buy: 60, requires: defeated_gdking }
+  - { item: Iron, amount: 5, sell: 250, buy: 100, stock: 50, restockHours: 24, requires: defeated_bonemass }
+  - { item: SwordIron, sell: 900, requires: defeated_bonemass, dailyLimit: 1 }

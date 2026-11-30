@@ -1,0 +1,36 @@
+# Map zones with their own rules. Add one from in-game with:  tsn zone <id> <radius>
+# shape: circle (x, z, radius) or rect (x, z, width, depth). Higher priority wins where zones overlap.
+- id: greywater_hold
+  name: Greywater Hold
+  shape: circle
+  x: 0
+  z: 0
+  radius: 80
+  priority: 1
+  showOnMap: true
+  enterMessage: Greywater Hold. Keep the peace inside the palisade.
+  exitMessage: You leave the palisade behind.
+  noPvp: true
+  noBuild: false
+  noSpawn: true
+  keepInventoryOnDeath: true
+  noSkillLossOnDeath: true
+- id: arena
+  name: The Thingstead
+  shape: rect
+  x: 300
+  z: 300
+  width: 60
+  depth: 60
+  priority: 2
+  forcePvp: true
+  noBuild: true
+  damageMultiplier: 1.0
+- id: hunting_grounds
+  name: Freya's Hunting Grounds
+  shape: circle
+  x: -500
+  z: 400
+  radius: 150
+  dropMultiplier: 2.0
+  skillGainMultiplier: 1.5

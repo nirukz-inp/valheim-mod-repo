@@ -2038,6 +2038,150 @@
             0.0,
             0.0
           ]
+        },
+        {
+          "Item": "pov_companion_whistle",
+          "Weight": 1.0,
+          "Rarity": [
+            94.0,
+            3.0,
+            2.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "SwordFlint_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            94.0,
+            3.0,
+            2.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ThrowAxeFlint_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            94.0,
+            3.0,
+            2.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BattleaxeFlint_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            94.0,
+            3.0,
+            2.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "FistFlint_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            94.0,
+            3.0,
+            2.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "PT_StaffBoneCall",
+          "Weight": 1.0,
+          "Rarity": [
+            94.0,
+            3.0,
+            2.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "PT_StaffKindling",
+          "Weight": 1.0,
+          "Rarity": [
+            94.0,
+            3.0,
+            2.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "PT_StaffBloodSeal",
+          "Weight": 1.0,
+          "Rarity": [
+            94.0,
+            3.0,
+            2.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "PT_SceptrePious",
+          "Weight": 1.0,
+          "Rarity": [
+            94.0,
+            3.0,
+            2.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "MaceFlint_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            94.0,
+            3.0,
+            2.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "AtgeirFlint_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            94.0,
+            3.0,
+            2.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "CrossbowWood_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            94.0,
+            3.0,
+            2.0,
+            1.0,
+            0.0,
+            0.0
+          ]
         }
       ]
     },
@@ -2085,6 +2229,138 @@
             3.0,
             2.0,
             1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "neckchest",
+          "Weight": 1.0,
+          "Rarity": [
+            94.0,
+            3.0,
+            2.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "chiefchest",
+          "Weight": 1.0,
+          "Rarity": [
+            94.0,
+            3.0,
+            2.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorLeatherChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            94.0,
+            3.0,
+            2.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "necklegs",
+          "Weight": 1.0,
+          "Rarity": [
+            94.0,
+            3.0,
+            2.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "chieflegs",
+          "Weight": 1.0,
+          "Rarity": [
+            94.0,
+            3.0,
+            2.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorLeatherLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            94.0,
+            3.0,
+            2.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "neckhelm",
+          "Weight": 1.0,
+          "Rarity": [
+            94.0,
+            3.0,
+            2.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "chiefhelmboar",
+          "Weight": 1.0,
+          "Rarity": [
+            94.0,
+            3.0,
+            2.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "chiefhelmdeer",
+          "Weight": 1.0,
+          "Rarity": [
+            94.0,
+            3.0,
+            2.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetLeather_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            94.0,
+            3.0,
+            2.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BackpackMeadows",
+          "Weight": 1.0,
+          "Rarity": [
+            94.0,
+            3.0,
+            2.0,
+            1.0,
+            0.0,
             0.0
           ]
         }
@@ -2342,6 +2618,270 @@
             0.0,
             0.0
           ]
+        },
+        {
+          "Item": "BastardFlint_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "SwordBone_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BastardBone_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ClaymoreBone_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ClaymoreBronze_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ThrowAxeBronze_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BattleaxeBronze_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "DualKnifeBone_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "KnifeBronze_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "KnifeViper_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "FistBronze_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "PT_StaffGraveCall",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "PT_StaffRime",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "PT_StaffCinder",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "CudgelBronze_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "SledgeStagbreaker_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "SledgeBronze_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BattlehammerTrollbone_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "WarpikeBone_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BowTrollBone_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "CrossbowBronze_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "CrossbowEikthyr_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
         }
       ]
     },
@@ -2469,6 +3009,318 @@
             0.0,
             0.0
           ]
+        },
+        {
+          "Item": "trollchest",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "heavybronzechest",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ancientchest",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorVigorousChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorRogueChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorRazorbackChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorHunterChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "trolllegs",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "heavybronzelegs",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ancientlegs",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ss_lightwraith_legs",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorVigorousLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorHunterLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorRazorbackLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorRogueLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "bronzetrollhelm",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "heavybronzehelm",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ancienthelm",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "trollhelm",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetRogue_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetHunter_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetVigorous_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ss_cape_lightwraith",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ss_cape_boar",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "CapeTrollBlack_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BackpackBlackForest",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
         }
       ]
     },
@@ -2488,6 +3340,30 @@
         },
         {
           "Item": "ShieldBoneTower",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ShieldBronzeBanded_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ShieldBronzeTower_TW",
           "Weight": 1.0,
           "Rarity": [
             80.0,
@@ -2527,6 +3403,18 @@
         },
         {
           "Item": "FishingRod",
+          "Weight": 1.0,
+          "Rarity": [
+            80.0,
+            14.0,
+            4.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "PT_SiegeHammer",
           "Weight": 1.0,
           "Rarity": [
             80.0,
@@ -2721,6 +3609,330 @@
             1.0,
             0.0
           ]
+        },
+        {
+          "Item": "ClaymoreChitin_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ClaymoreIron_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BastardChitin_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "SwordChitin_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ThrowAxeIron_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BattleaxeIron_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "DualAxeDemonic_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "DualScytheBloodthirst_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "DualKnifeChitin_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "KnifeIron_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "KnifeWrench_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "DualKnifeIron_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "FistChitin_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "FistIron_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "PT_StaffBarrowCall",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "PT_StaffRot",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "MaceChitin_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "CudgelIron_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BattlehammerIron_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "SledgeIron_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "SledgeBonemass_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BattlehammerElder_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ScytheVampiric_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "WarpikeChitin_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "WarpikeElder_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "CrossbowChitin_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "CrossbowIron_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
         }
       ]
     },
@@ -2792,6 +4004,306 @@
             3.0,
             1.0
           ]
+        },
+        {
+          "Item": "knightchest",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "swampchest",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ss_lightwraith",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "bonetitanchest",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorHunterChestIron_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorRogueIronChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorWarriorChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorVigorousIronChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "knightlegs",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "swamplegs",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "bonetitanlegs",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorRogueIronLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorHunterLegsIron_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorWarriorLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorVigorousIronLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "knighthelm",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "swamphelm",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ss_lightwraithhelm",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "bonetitanhelm",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetRogueIron_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetWarrior_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetVigorousIron_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetHunterIron_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "CapeRotten_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BackpackSwamp",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
         }
       ]
     },
@@ -2846,6 +4358,42 @@
         },
         {
           "Item": "ShieldSerpentscale",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ShieldChitinBuckler_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ShieldChitin_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            38.0,
+            50.0,
+            8.0,
+            3.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ShieldChitinTower_TW",
           "Weight": 1.0,
           "Rarity": [
             38.0,
@@ -3023,6 +4571,186 @@
             3.0,
             0.0
           ]
+        },
+        {
+          "Item": "ClaymoreSilver_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BastardSilver_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ThrowAxeSilver_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "AxeSilver_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BattleaxeCrystal_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BattleaxeSilver_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "DualKnifeSilver_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "FistSilver_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "PT_StaffFrostboneCall",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "SledgeSilver_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BattlehammerSilver_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "AtgeirSilver_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "WarpikeObsidian_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "GreatbowModer_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "CrossbowSilver_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
         }
       ]
     },
@@ -3105,6 +4833,354 @@
             17.0,
             3.0
           ]
+        },
+        {
+          "Item": "ancientironchest",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "heavywolfchest",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "skogchest",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorFenrirChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorVigorousSilverChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorRogueSilverChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorVidarChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorWarriorSilverChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorHunterChestSilver_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ancientironlegs",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "heavywolflegs",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "skoglegs",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorVidarLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorVigorousSilverLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorRogueSilverLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorWarriorSilverLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorHunterLegsSilver_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorFenrirLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ancientironhelm",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "heavywolfhelm",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "skoghelm",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "sven",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetFenrir_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetWarriorSilver_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetVigorousSilver_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetRogueSilver_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetVidar_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetHunterSilver_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BackpackMountains",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
+          ]
         }
       ]
     },
@@ -3131,6 +5207,18 @@
             50.0,
             17.0,
             3.0
+          ]
+        },
+        {
+          "Item": "ShieldSilverBuckler_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            5.0,
+            35.0,
+            50.0,
+            17.0,
+            3.0,
+            0.0
           ]
         }
       ]
@@ -3258,6 +5346,246 @@
         },
         {
           "Item": "BattleaxeBlackmetal",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "SwordScimitar_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ClaymoreBlackmetal_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BastardBlackmetal_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "DualSwordScimitar_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ThrowAxeBlackmetal_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BattleaxeBlackmetal_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BattleaxeCrystalEmerald_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "DualKnifeBM_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "FistBlackmetal_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "PT_StaffWarboneCall",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "PT_StaffStorm",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "SledgeBlackmetal_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BattlehammerBlackmetal_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "LanceBlackmetal_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "TridentBlackmetal_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "WarpikeBlackmetal_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "SpearBlackmetal_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BowBlackmetal_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "GreatbowBlackmetal_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "CrossbowBlackmetal_TW",
           "Weight": 1.0,
           "Rarity": [
             0.0,
@@ -3396,6 +5724,486 @@
             5.0,
             0.0
           ]
+        },
+        {
+          "Item": "norahchest",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "svenchest",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "bpchest",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "bearchest",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "loxhuntchest",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ss_barbchest",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorVigorousBMChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorWarriorBMChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorBoldChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorFenrirBMChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorHunterChestBM_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorVidarBMChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorRogueBMChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "norahlegs",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "svenlegs",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "bplegs",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "bearlegs",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "loxhuntlegs",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ss_barblegs",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorRogueBMLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorHunterLegsBM_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorFenrirBMLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorWarriorBMLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorBoldLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorVidarBMLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorVigorousBMLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "norahhelm",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "norahhelmalt",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "bphelm",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "bearhelm",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "loxhunthelm",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ss_barbhelm",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetRogueBM_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetFenrirBM_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetVidarBM_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetWarriorBM_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetBold_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetVigorousBM_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetHunterBM_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BackpackPlains",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
+          ]
         }
       ]
     },
@@ -3422,6 +6230,18 @@
             60.0,
             20.0,
             5.0
+          ]
+        },
+        {
+          "Item": "ShieldBlackmetalBuckler_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            15.0,
+            60.0,
+            20.0,
+            5.0,
+            0.0
           ]
         }
       ]
@@ -3635,6 +6455,198 @@
             10.0,
             0.0
           ]
+        },
+        {
+          "Item": "ClaymoreDvergr_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BastardDvergr_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BladeYagluth_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ThrowAxeDvergr_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "AxeDvergr_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BattleaxeCrystalAmethyst_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BattleaxeDvergr_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "FistDvergr_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "FistQueen_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "pov_staff_link_runic",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "MaceDvergr_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "SledgeDemolisher_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BattlehammerDvergr_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "LanceDvergr_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "WarpikeDvergr_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "GreatbowDvergr_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
         }
       ]
     },
@@ -3717,6 +6729,618 @@
             30.0,
             10.0
           ]
+        },
+        {
+          "Item": "obswolfchest",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "heavycarchest",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "frostmagechest",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "druidchest",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "runeknightchest",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "bearchest2",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "samuraichest",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "valkchest",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorVidarCarapaceChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorLegionChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorRogueCarapaceChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorBoldCarapaceChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorHunterChestCarapace_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorVigorousCarapaceChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorWarriorCarapaceChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorFenrirCarapaceChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "obswolflegs",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "heavycarlegs",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "frostmagelegs",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "druidlegs",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "runeknightlegs",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "bearlegs2",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "samurailegs",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "valklegs",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorVidarCarapaceLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorVigorousCarapaceLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorHunterLegsCarapace_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorFenrirCarapaceLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorBoldCarapaceLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorWarriorCarapaceLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorRogueCarapaceLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ArmorLegionLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "obswolfhelm",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "heavycarhelm",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "frostmagehelm",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "druidhelm",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "runeknighthelm",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "bearhelm2",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "samuraihelm",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "valkhelm",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetVigorousCarapace_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetVidarCarapace_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetRogueCarapace_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetBoldCarapace_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetLegion_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetFenrirCarapace_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetHunterCarapace_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "HelmetWarriorCarapace_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ss_serpentcape",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "ss_cape_bear",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "Item": "BackpackMistlands",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
+          ]
         }
       ]
     },
@@ -3743,6 +7367,18 @@
             50.0,
             30.0,
             10.0
+          ]
+        },
+        {
+          "Item": "ShieldCarapaceTower_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            10.0,
+            50.0,
+            30.0,
+            10.0,
+            0.0
           ]
         }
       ]
@@ -4263,6 +7899,90 @@
             15.0,
             5.0
           ]
+        },
+        {
+          "Item": "BastardFlametal_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "AxeFlametal_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "BattleaxeFlametal_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "DualKnifeFlametal_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "FistFlametal_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "SledgeFlametal_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "WarpikeFlametal_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
         }
       ]
     },
@@ -4391,6 +8111,618 @@
         },
         {
           "Item": "CapeAsksvin",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "warlordchest",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "ss_wraithchest",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "stjudechest",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "heavybearchest",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "lagichest",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "ss_korokchest",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "ss_dragonlordchest",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "trueskogchest",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "sven2chest",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "ss_frodechest",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "ss_storrchest",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "wschest",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "ArmorWarriorFlametalChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "ArmorVidarFlametalChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "ArmorBoldFlametalChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "ArmorLegionFlametalChest_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "warlordlegs",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "ss_wraithlegs",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "stjudelegs",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "heavybearlegs",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "ss_koroklegs",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "ss_dragonlordlegs",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "trueskoglegs",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "sven2legs",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "ss_frodelegs",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "ss_storrlegs",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "wslegs",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "ArmorWarriorFlametalLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "ArmorVidarFlametalLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "ArmorBoldFlametalLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "ArmorLegionFlametalLegs_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "warlordhelm",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "ss_wraithhelm",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "stjudehelm",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "heavybearhelm",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "lagihelmalt",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "ss_korokhelm",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "ss_dragonlordhelm",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "trueskoghelm",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "sven2",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "sven3",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "ss_frodehelm",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "ss_storrhelm",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "wshelm",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "HelmetBoldFlametal_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "HelmetVidarFlametal_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "HelmetLegionFlametal_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "HelmetWarriorFlametal_TW",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "ss_ashcape",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "ss_storrcape",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            5.0,
+            33.0,
+            42.0,
+            15.0,
+            5.0
+          ]
+        },
+        {
+          "Item": "BackpackAshlands",
           "Weight": 1.0,
           "Rarity": [
             0.0,
@@ -5096,6 +9428,18 @@
         },
         {
           "Item": "CapeDeepNorthMage",
+          "Weight": 1.0,
+          "Rarity": [
+            0.0,
+            0.0,
+            20.0,
+            40.0,
+            30.0,
+            10.0
+          ]
+        },
+        {
+          "Item": "BackpackDeepNorth",
           "Weight": 1.0,
           "Rarity": [
             0.0,
@@ -8948,6 +13292,371 @@
           ]
         }
       ]
+    },
+    {
+      "Object": "BossAsmodeus_TW",
+      "RefObject": "Tier2Mob",
+      "Modifiers": {
+        "DropRate": 10.0,
+        "BonusDrops": 1.0,
+        "RarityShift": 0.2
+      },
+      "Auto": true
+    },
+    {
+      "Object": "BossSvalt_TW",
+      "RefObject": "Tier3EliteMob",
+      "Modifiers": {
+        "DropRate": 10.0,
+        "BonusDrops": 1.0,
+        "RarityShift": 0.2
+      },
+      "Auto": true
+    },
+    {
+      "Object": "BossVrykolathas_TW",
+      "RefObject": "Tier4EliteMob",
+      "Modifiers": {
+        "DropRate": 10.0,
+        "BonusDrops": 1.0,
+        "RarityShift": 0.2
+      },
+      "Auto": true
+    },
+    {
+      "Object": "Crawler_TW",
+      "RefObject": "Tier4Mob",
+      "Auto": true
+    },
+    {
+      "Object": "Deer",
+      "RefObject": "Tier0Mob",
+      "Auto": true
+    },
+    {
+      "Object": "Fox_TW",
+      "RefObject": "Tier1Mob",
+      "Auto": true
+    },
+    {
+      "Object": "GDAncientShaman_TW",
+      "RefObject": "Tier2Mob",
+      "Auto": true
+    },
+    {
+      "Object": "GrizzlyBear_TW",
+      "RefObject": "Tier5EliteMob",
+      "Auto": true
+    },
+    {
+      "Object": "Hare",
+      "RefObject": "Tier6Mob",
+      "Auto": true
+    },
+    {
+      "Object": "HelWraith_TW",
+      "RefObject": "Tier3Mob",
+      "Auto": true
+    },
+    {
+      "Object": "ObsidianGolem_TW",
+      "RefObject": "Tier5EliteMob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_BlightHare",
+      "RefObject": "Tier6Mob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_EssenceRime_Ally",
+      "RefObject": "Tier5EliteMob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_EssenceTar_Ally",
+      "RefObject": "Tier4EliteMob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Morgrim",
+      "RefObject": "Tier3EliteMob",
+      "Modifiers": {
+        "DropRate": 10.0,
+        "BonusDrops": 1.0,
+        "RarityShift": 0.2
+      },
+      "Auto": true
+    },
+    {
+      "Object": "PT_Rungard",
+      "RefObject": "Tier3EliteMob",
+      "Modifiers": {
+        "DropRate": 10.0,
+        "BonusDrops": 1.0,
+        "RarityShift": 0.2
+      },
+      "Auto": true
+    },
+    {
+      "Object": "PT_RunicGreydwarf",
+      "RefObject": "Tier2Mob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_RunicGreydwarfNormal",
+      "RefObject": "Tier1Mob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_RunicGreydwarfShaman",
+      "RefObject": "Tier2Mob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_RunicGreyling",
+      "RefObject": "Tier1Mob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_Abomination",
+      "RefObject": "Tier4EliteMob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_Barka",
+      "RefObject": "Tier9EliteMob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_Blob",
+      "RefObject": "Tier3Mob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_Boar",
+      "RefObject": "Tier0Mob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_Charred_Archer",
+      "RefObject": "Tier7Mob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_Charred_Mage",
+      "RefObject": "Tier8Mob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_Charred_Melee",
+      "RefObject": "Tier8Mob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_Charred_Twitcher",
+      "RefObject": "Tier7Mob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_Draugr",
+      "RefObject": "Tier3Mob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_Draugr_Elite",
+      "RefObject": "Tier4Mob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_Elaking",
+      "RefObject": "Tier8Mob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_Fenring",
+      "RefObject": "Tier5EliteMob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_FrostTroll",
+      "RefObject": "Tier9EliteMob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_Gjall",
+      "RefObject": "Tier7EliteMob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_Goblin",
+      "RefObject": "Tier5Mob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_GoblinBrute",
+      "RefObject": "Tier6EliteMob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_GoblinShaman",
+      "RefObject": "Tier5Mob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_Greydwarf_Frozen",
+      "RefObject": "Tier8Mob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_Greydwarf_Shaman_Frozen",
+      "RefObject": "Tier8Mob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_JotunWarrior",
+      "RefObject": "Tier9EliteMob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_JotunWitch",
+      "RefObject": "Tier9Mob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_Morgen",
+      "RefObject": "Tier8EliteMob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_Neck",
+      "RefObject": "Tier1Mob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_Seeker",
+      "RefObject": "Tier7Mob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_SeekerBrute",
+      "RefObject": "Tier7EliteMob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_Skeleton_DeepNorth",
+      "RefObject": "Tier8Mob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_StoneGolem",
+      "RefObject": "Tier3EliteMob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_Tick",
+      "RefObject": "Tier6Mob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_Ulv",
+      "RefObject": "Tier4Mob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_Wolf",
+      "RefObject": "Tier4Mob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_Wraith",
+      "RefObject": "Tier3Mob",
+      "Auto": true
+    },
+    {
+      "Object": "PT_Runic_Writhan",
+      "RefObject": "Tier4EliteMob",
+      "Auto": true
+    },
+    {
+      "Object": "PoV_HallsBoss_Brenna",
+      "RefObject": "Tier4EliteMob",
+      "Modifiers": {
+        "DropRate": 10.0,
+        "BonusDrops": 1.0,
+        "RarityShift": 0.2
+      },
+      "Auto": true
+    },
+    {
+      "Object": "PoV_HallsBoss_Geirrhafa",
+      "RefObject": "Tier5EliteMob",
+      "Modifiers": {
+        "DropRate": 10.0,
+        "BonusDrops": 1.0,
+        "RarityShift": 0.2
+      },
+      "Auto": true
+    },
+    {
+      "Object": "PoV_HallsBoss_Reto",
+      "RefObject": "Tier8EliteMob",
+      "Modifiers": {
+        "DropRate": 10.0,
+        "BonusDrops": 1.0,
+        "RarityShift": 0.2
+      },
+      "Auto": true
+    },
+    {
+      "Object": "PoV_HallsBoss_Thungr",
+      "RefObject": "Tier6EliteMob",
+      "Modifiers": {
+        "DropRate": 10.0,
+        "BonusDrops": 1.0,
+        "RarityShift": 0.2
+      },
+      "Auto": true
+    },
+    {
+      "Object": "PoV_HallsBoss_Zil",
+      "RefObject": "Tier6EliteMob",
+      "Modifiers": {
+        "DropRate": 10.0,
+        "BonusDrops": 1.0,
+        "RarityShift": 0.2
+      },
+      "Auto": true
+    },
+    {
+      "Object": "Prowler_TW",
+      "RefObject": "Tier6Mob",
+      "Auto": true
+    },
+    {
+      "Object": "Razorback_TW",
+      "RefObject": "Tier2Mob",
+      "Auto": true
+    },
+    {
+      "Object": "RottingElk_TW",
+      "RefObject": "Tier3Mob",
+      "Auto": true
+    },
+    {
+      "Object": "Seal",
+      "RefObject": "Tier8Mob",
+      "Auto": true
+    },
+    {
+      "Object": "Seal_Pup",
+      "RefObject": "Tier8Mob",
+      "Auto": true
+    },
+    {
+      "Object": "Shark_TW",
+      "RefObject": "Tier5Mob",
+      "Auto": true
     }
   ],
   "RestrictedItems": [

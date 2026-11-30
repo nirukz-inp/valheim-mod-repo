@@ -1,8 +1,8 @@
 {
-  "serverName": "Goodday Valheim Reborn",
+  "serverName": "Viking Friends",
   "announcement": "ยินดีต้อนรับ!\nคืนนี้ 20:00 เริ่มลุยบอส Moder\nม็อดอัปเดตเป็นเวอร์ชัน 1.0.0 แล้ว กดอัปเดตให้ครบก่อนเข้าเกม",
-  "joinCode": "941 945",
-  "serverAddress": "183.89.83.219:2456",
+  "joinCode": "123 456",
+  "serverAddress": "",
   "useDirectConnect": false,
   "updatedAt": "2026-11-30 20:00"
 }

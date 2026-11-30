@@ -1,0 +1,272 @@
+﻿mpasn_searchbyname: Buscar por nome...
+mpasn_None: Nenhum
+mpasn_Banker: Banqueiro
+mpasn_Trader: Negociador
+mpasn_Gambler: Jogador
+mpasn_Marketplace: Mercado
+mpasn_Teleporter: Teleportador
+mpasn_Buffer: Encantador
+mpasn_Info: Informação
+mpasn_Quests: Missões
+mpasn_Feedback: Feedback
+mpasn_Transmog: Transmogrificação
+mpasn_sell: Vender
+mpasn_buy: Comprar
+mpasn_profile: Perfil
+mpasn_gold: Ouro
+mpasn_added: Adicionado $1 $2
+mpasn_spawned: Gerado
+mpasn_itemname: Nome do item
+mpasn_count: Quantidade
+mpasn_price: Preço
+mpasn_opennpcui: Abrir interface do NPC
+mpasn_openmarketplace: Abrir Mercado
+mpasn_changenpctype: Mudar tipo de NPC
+mpasn_changenpcprofile: Mudar perfil do NPC (máximo de 30 símbolos)
+mpasn_overridenpcname: Sobrescrever nome do NPC
+mpasn_snaptogroundandrotate: Alinhar com o chão e girar
+mpasn_apply: Aplicar
+mpasn_income: Receber renda
+mpasn_quantity: Quantidade
+mpasn_youareblocked: Você está bloqueado
+mpasn_limitmarket: Limitar máximo de slots no mercado
+mpasn_error: Erro
+mpasn_youget: Você recebe
+mpasn_youneed: Você precisa
+mpasn_quality: Qualidade
+mpasn_rarity: Raridade
+mpasn_mysales: Mostrar minhas vendas
+mpasn_allowed: Permitido
+mpasn_banned: Banido
+mpasn_slotlimit: Limite de slot
+mpasn_itemnamemarket: Nome do item
+mpasn_sellernamemarket: Vendedor
+mpasn_sellmarketplace: Vender
+mpasn_buymarketplace: Comprar
+mpasn_goldmarketplace: Ouro
+mpasn_pricemarketplace: Preço
+mpasn_quantitymarketplace: Quantidade
+mpasn_sellasanon: Vender como anônimo
+mpasn_cancel: Cancelar
+mpasn_all: Todos
+mpasn_weapons: Armas
+mpasn_armor: Armaduras
+mpasn_consumable: Consumíveis
+mpasn_tools: Ferramentas
+mpasn_resources: Recursos
+mpasn_withdraw: Retirar
+mpasn_deposit: Depositar
+mpasn_enterquantity: Digite a quantidade...
+mpasn_bankquantity: No banco
+mpasn_cooldown: Tempo de espera
+mpasn_daysleft: Dias restantes
+mpasn_complete: Concluir
+mpasn_cancelquest: Cancelar
+mpasn_takequest: Aceitar missão
+mpasn_Pet: Mascote
+mpasn_Item: Item
+mpasn_Skill: Nível de habilidade
+mpasn_Skill_EXP: Experiência em habilidade
+mpasn_Kill: Matar
+mpasn_Talk: Conversar com
+mpasn_Harvest: Coletar
+mpasn_Craft: Fabricar
+mpasn_Collect: Coletar
+mpasn_Build: Construir
+mpasn_notenoughskilllevel: Você não tem habilidade suficiente
+mpasn_needtofinishquest: Você precisa terminar a missão
+mpasn_needglobalkey: Precisa de chave global
+mpasn_target: Alvo
+mpasn_reward: Recompensa
+mpasn_youfinishedquest: Você terminou a missão
+mpasn_EpicMMO_EXP: <color=yellow>EpicMMO</color> EXP
+mpasn_needepicmmolevel: Você precisa <color=yellow>EpicMMO</color> level
+mpasn_inventory: Inventário
+mpasn_duration: Duração
+mpasn_bufferbuy: Comprar
+mpasn_modifyattack: Modificar ataque
+mpasn_healthregenmodifier: Modificador de regeneração de vida
+mpasn_staminaregenmodifier: Modificador de regeneração de stamina
+mpasn_modifyraisingskills: Modificar habilidades de aumento
+mpasn_movementspeedmodifier: Modificador de velocidade de movimento
+mpasn_noisemodifier: Modificador de ruído
+mpasn_maxcarryweight: Peso máximo carregado
+mpasn_stealthbonus: Bônus de furtividade
+mpasn_runstaminadrain: Drenagem de stamina em corrida
+mpasn_damagereduction: Redução de dano
+mpasn_needhasitem: Você precisa do item
+mpasn_opennnpcui: Interface do NPC
+mpasn_fashionmenu: Menu de moda
+mpasn_removenpc: Remover NPC
+mpasn_interact: Interagir
+mpasn_expired: EXPIRADO
+mpasn_taxes: Impostos
+mpasn_overridenpcmodel: Substituir Modelo NPC
+mpasn_setpatroldata: Definir Dados de Patrulha (X0, Z0, X1, Z1 e assim por diante)
+mpasn_leftitem: Item da Mão Esquerda
+mpasn_rightitem: Item da Mão Direita
+mpasn_helmetitem: Item do Capacete
+mpasn_chestitem: Item do Peitoral
+mpasn_legsitem: Item das Pernas
+mpasn_capeitem: Item da Capa
+mpasn_leftbackitem: Item das Costas Esquerda
+mpasn_rightbackitem: Item das Costas Direita
+mpasn_hairitem: Cabelo (índice)
+mpasn_haircolor: Cor do Cabelo (#hex)
+mpasn_skincolor: Cor da Pele (#hex)
+mpasn_modelscale: Escala do Modelo
+mpasn_interactanimation: Animação de Interagir
+mpasn_greetanimation: Animação de Saudação
+mpasn_byeanimation: Animação de Despedida
+mpasn_greettext: Texto de Saudação
+mpasn_byetext: Texto de Despedida
+mpasn_craftinganimation: Animação de Criação (índice)
+mpasn_bearditem: Barba (índice)
+mpasn_beardcolor: Cor da Barba (#hex)
+mpasn_interactsound: Som de Interagir
+mpasn_textfont: Fonte do texto
+mpasn_textsize: Tamanho do texto
+mpasn_textheight: Altura do texto
+
+mpasn_noitems: Sem Itens
+mpasn_enabledebugmode: Ative o <color=cyan>Modo de Depuração</color> primeiro
+mpasn_teleportwithore: IMPOSSÍVEL TELEPORTAR COM QUALQUER MINÉRIO
+mpasn_cantteleport: Não é possível teleportar
+mpasn_nobuilddamage: Não é possível danificar construções
+mpasn_pushaway: Empurrar para longe
+mpasn_cantbuild: Não é possível construir
+mpasn_cantusepickaxe: Não é possível usar picareta
+mpasn_nointeractions: Não é possível interações
+mpasn_cantattack: Não é possível atacar
+mpasn_pvponly: Apenas PvP
+mpasn_pveonly: Apenas PvE
+mpasn_periodichealALL: Cura Periódica (Todos)
+mpasn_periodicheal: Cura Periódica
+mpasn_periodicdamage: Dano Periódico
+mpasn_increasedamagePlayer: Aumento de Dano (Jogador)
+mpasn_increasedamageMonsters: Aumento de Dano (Monstros)
+mpasn_nomonsters: Sem Monstros
+mpasn_movementspeedmultiplier: Multiplicador de Velocidade de Movimento
+mpasn_nodeathpenalty: Sem Penalidade de Habilidade de Morte
+mpasn_noportals: Não é possível usar portais
+mpasn_infinitefuel: Combustível infinito
+mpasn_nointeractitems: Nenhum item interativo
+mpasn_nointeractcraftingstations: Nenhuma estação de criação interativa
+mpasn_nointeractitemstands: Nenhum suporte de item interativo
+mpasn_nointeractchests: Nenhum baú interativo
+mpasn_nointeractdoors: Nenhuma porta interativa
+mpasn_nostructuresupport: Sem suporte estrutural
+mpasn_nointeractportals: Nenhum portal interativo
+mpasn_noitemloss: Sem perda de itens na morte
+mpasn_npcloader: Carregador de NPC
+mpasn_save: Salvar
+mpasn_gamblebutton: APOSTAR
+mpasn_gambleryouhaveachance: Você tem chance de conseguir
+mpasn_itemsperroll: Itens por rodada
+mpasn_questfinished: Não é possível pegar porque você já concluiu a missão
+mpasn_questtaken: Não é possível pegar porque você já pegou a missão
+mpasn_transmog_onehandedweapon: Armas de uma mão
+mpasn_transmog_twohandedweapon: Armas de duas mãos
+mpasn_transmog_bow: Arcos
+mpasn_transmog_shield: Escudos
+mpasn_transmog_any: Qualquer
+mpasn_transmog_helmet: Capacetes
+mpasn_transmog_chest: Peitorais
+mpasn_transmog_legs: Pernas
+mpasn_transmog_shoulder: Capas
+mpasn_transmog_tool: Ferramentas
+mpasn_transmog_utility: Utilidades
+mpasn_transmog_price: Preço
+
+mpasn_transmog_transmogrifiedinfo: Transmutado em
+mpasn_tooltip_pet: Se possível, a criatura surgirá domesticada.
+mpasn_tooltip_epicmmo: Adicionado <color=yellow>EpicMMO</color> em experiência
+mpasn_tooltip_addskilllevel: Adiciona nível de habilidade
+mpasn_tooltip_addskillexp: Adiciona experiência de habilidade
+mpasn_questjournal: Diário de missões
+mpasn_infiniteeitr: Eitr infinito
+mpasn_infinitestamina: Stamina infinita
+mpasn_nomistlandsmist: Sem névoa em Mistlands
+mpasn_transmog_twohandedweaponleft: Armas de duas mãos (mão esquerda)
+mpasn_transmog_eff0: Sem efeito
+mpasn_transmog_eff21: Qualquer efeito
+mpasn_needmhlevel: Necessário nível de <color=cyan>Magic</color><color=yellow>Heim</color>
+mpasn_MH_EXP: Experiência de <color=cyan>Magic</color><color=yellow>Heim</color>
+mpasn_tooltip_mh: Adiciona experiência de <color=cyan>Magic</color><color=yellow>Heim</color>
+kg_banker_putall: Depositar tudo
+mpasn_periodicanimation: Animação periódica
+mpasn_periodicanimationtime: Tempo de animação periódica
+mpasn_currency: Moeda
+
+mpasn_messages: Mensagens
+mpasn_periodicsound: Som periódico
+mpasn_periodicsoundtime: Tempo de som periódico
+mpasn_setnpcdialogue: Anexar diálogo de NPC
+mpasn_needhasbuff: Necessita de Buff
+mpasn_nocreaturedrops: Sem queda de criaturas
+mpasn_questtimelimit: Limite de tempo
+mpasn_questtimelimitfail: Tempo expirado 
+mpasn_queststillnotfinished: Progresso da missão não concluido
+mpasn_questalreadyfinished: Progresso da missão concluido
+mpasn_questnottaken: Missão não aceita
+mpasn_toomuchskilllevel: Nível de habilidade muito alto
+mpasn_notneedglobalkey: Chave global ativa
+mpasn_notneedhasbuff: Buff está ativo
+
+mpasn_neednothasitem: Você possui o item
+mpasn_zoneloading: Carregando área...
+mpasn_JC_Item: Item de joalheria
+mpasn_JC_RandomItem: Item de joalheria aleatório
+mpasn_Cozyheim_EXP: Experiência de <color=yellow>Cozyheim</color> 
+mpasn_tooltip_cozyheim: Adiciona experiência de <color=yellow>Cozyheim</color> 
+mpasn_needcozyheimlevel: Precisa de nivel de <color=yellow>Cozyheim</color>
+mpasn_toomuchepicmmolevel: Nivel de <color=yellow>EpicMMO</color> muito alto
+mpasn_toomuchcozyheimlevel: Nivel de <color=yellow>Cozyheim</color> muito alto
+mpasn_needtitle: Necessita de título
+mpasn_dontneedtitle: Você possui o título                                                          
+mpasn_Leaderboard: Placar de líderes
+mpasn_Leaderboard_PlayerName: Nome do Jogador
+mpasn_Leaderboard_AchScore: "Conquistas\npontuação"
+mpasn_Leaderboard_CreaturesKilled: "Criaturas\nMortas"
+mpasn_Leaderboard_PlayersKilled: "Jogadores\nMortos"
+mpasn_Leaderboard_StructuresBuilt: "Estruturas\nConstruidas"
+mpasn_Leaderboard_Harvested: "Plantas\nColhidas"
+mpasn_Leaderboard_ItemsCrafted: "Itens\nFeitos"
+mpasn_Leaderboard_AmountOfDeath: "Registro\nde mortes"
+mpasn_Leaderboard_MapExplored: "Mapa\nExplorado"
+mpasn_LeaderboardAchievements: "'s\nConquistas" 
+mpasn_needtitlescore: Precisa de pontuação de conquista
+mpasn_dontneedtitlescore: Você tem pontuação de conquista
+mpasn_addedtobank: Adicionado ao banco
+mpasn_needcustomvalue: Precisa de valor personalizado
+mpasn_dontneedcustomvalue: Valor Personalizado Excessivo
+mpasn_CustomValue: Valor Personalizado
+mpasn_SetCustomValue: Definir Valor Personalizado
+mpasn_AddCustomValue: Adicionar Valor Personalizado
+mpasn_savenpc: Salvar NPC
+mpasn_transmog_clear: Limpar
+mpasn_trader_sendtobank: "Enviar ao banco\n<color=green>Ligado</color>"
+mpasn_trader_sendtobankoff: "Enviar ao banco\n<color=red>Desligado</color>"
+mpasn_dropmultiplier: Taxas de queda de saque personalizado
+mpasn_needmodinstalled: Necessita de Mod Instalado
+mpasn_dontneedmodinstalled: Mod Instalado
+
+mpasn_needIronGateStatMore: Precisa de mais estatísticas do Iron Gate
+mpasn_needIronGateStatLess: Precisa de menos estatísticas do Iron Gate
+mpasn_npcispinned: Mostrar no mapa
+mpasn_lootbox: Caixa de saque
+mpasn_noguild: Você precisa estar na guilda
+mpasn_hasguild: Você não pode estar na guilda
+mpasn_needguildlevelmore: Precisa de nível de guilda maior ou igual a
+mpasn_needguildlevelless: Precisa de nível de guilda menor que
+mpasn_needguildname: Precisa de guilda
+mpasn_dontneedguildname: Não posso ter guilda
+mpasn_needguildachievement: Precisa de conquista da guilda
+mpasn_dontneedguildachievement: Não é possível ter conquistas de guilda
+mpasn_GuildAddLevel: Adicionar nível de guilda
+mpasn_Dialogues: Diálogos
+mpasn_onlyforguildterritory: Território da Guilda
+mpasn_nothinglootbox: Nada
+mpasn_lootboxone: <color=orange>Clique com o botão direito para abrir e obter <b><color=green>um item aleatório</color></b> da lista:</color>
+mpasn_lootboxall: <color=orange>Clique com o botão direito para abrir e obter <b><color=green>each</color></b> item da lista:</color>
+mpasn_lootboxallwithchance: <color=orange>Clique com o botão direito para abrir e obter <b><color=green>cada um (com chance)</color></b> item da lista:</color>                           

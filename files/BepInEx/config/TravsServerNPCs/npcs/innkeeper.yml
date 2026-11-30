@@ -1,0 +1,45 @@
+# Innkeeper Gudrun - warmest hearth, sharpest tongue. Sven's ex.
+id: innkeeper
+name: Innkeeper Gudrun
+role: buffer
+model: PlayerFemale
+greeting: Sit, eat, and leave the cold at the door.
+look:
+  chest: ArmorRagsChest
+  legs: ArmorRagsLegs
+  hair: Hair8
+  hairColor: '#4a2a1a'
+behaviour:
+  greetAnimation: emote_wave
+  craftingPose: 3
+dialogue:
+  start: hello
+  nodes:
+    hello:
+      text: "The Drowned Oar. Only inn for a hundred miles, which is the only reason anyone drinks here. What'll it be?"
+      choices:
+        - text: "Who are you?"
+          next: who
+        - text: "Sven says the cup's still warm."
+          next: sven
+        - text: "Food and rest."
+          action: openShop
+        - text: "Farewell."
+    who:
+      text: "Gudrun. I built this hall with my own hands and lost it at dice for exactly one night. Einar sings about it. Einar sings about everything, which is why he drinks free and sleeps in the stable."
+      choices:
+        - text: "Food and rest."
+          action: openShop
+        - text: "Back."
+          next: hello
+    sven:
+      text: "Then the cup can stay warm. Tell him the door's open, the dice aren't, and if he brings those bones in here again I'll feed them to the boar."
+      choices:
+        - text: "Food and rest."
+          action: openShop
+        - text: "Back."
+          next: hello
+buffs:
+  - { buff: Rested, price: 10, seconds: 1200 }
+  - { buff: hearth_warmth, price: 25, seconds: 900 }
+  - { buff: ox_back, price: 40, seconds: 1200 }

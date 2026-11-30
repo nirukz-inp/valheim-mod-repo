@@ -1,0 +1,17 @@
+id: troll_trouble
+name: Troll Trouble
+description: A troll has been testing the west palisade at night. Put it down.
+giver: quartermaster
+repeat: cooldown
+cooldownHours: 48
+requiresKey: defeated_eikthyr
+steps:
+  - { type: kill, target: Troll, amount: 1 }
+rewards:
+  coins: 250
+  items: [ { item: TrollHide, amount: 5 } ]
+  skill: Blocking
+  skillXp: 3
+events:
+  onAccept: [ { message: Sigrid saw it west of the gate. Bring a bow. } ]
+  onComplete: [ { heal: 100 } ]

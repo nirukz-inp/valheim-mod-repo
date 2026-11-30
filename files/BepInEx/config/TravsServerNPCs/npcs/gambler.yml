@@ -1,0 +1,53 @@
+# Lucky Sven - won the inn from Gudrun at dice and lost it back the same night.
+id: gambler
+name: Lucky Sven
+role: gambler
+model: Player
+greeting: Feeling lucky? One roll, one prize. Ingrid's not watching.
+look:
+  chest: ArmorLeatherChest
+  legs: ArmorLeatherLegs
+  hair: Hair9
+  beard: Beard2
+behaviour:
+  interactAnimation: emote_laugh
+dialogue:
+  start: hello
+  nodes:
+    hello:
+      text: "Coins on the table, bones in the cup. Everybody wins something. Nobody wins what they wanted. That's dice."
+      choices:
+        - text: "Who are you?"
+          next: who
+        - text: "Gudrun sends her regards."
+          requires: { questDone: firewood }
+          next: gudrun
+        - text: "Roll the bones."
+          action: openShop
+        - text: "Farewell."
+    who:
+      text: "Sven. Lucky Sven, though the name's older than the luck. I won Gudrun's inn off her at dice once. Lost it back before the candle burned down. Best night of my life, worst morning."
+      choices:
+        - text: "Roll the bones."
+          action: openShop
+        - text: "Back."
+          next: hello
+    gudrun:
+      text: "Does she now. Tell her the cup's still warm and the offer's still open. Then duck."
+      choices:
+        - text: "Roll the bones."
+          action: openShop
+        - text: "Back."
+          next: hello
+gambler:
+  price: 50
+  dailyLimit: 10
+  # weight sets the odds: 50 of a total 100 is a 50% chance
+  loot:
+    - { item: Coins, amount: 10, weight: 40 }
+    - { item: Coins, amount: 100, weight: 20 }
+    - { item: Wood, amount: 50, weight: 15 }
+    - { item: Bronze, amount: 5, weight: 10 }
+    - { item: Iron, amount: 5, weight: 8 }
+    - { item: SwordIron, quality: 2, weight: 5 }
+    - { item: Coins, amount: 1000, weight: 2 }

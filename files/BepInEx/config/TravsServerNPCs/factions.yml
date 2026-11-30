@@ -1,0 +1,25 @@
+# Factions players join through dialogue (joinFaction / leaveFaction actions) or 'tsn faction'.
+# A player can be in several at once. Lists hold prefab names.
+- id: wardens
+  name: Wardens of the Wood
+  icon: SwordIron
+  skillBonuses:
+    Swords: 6
+    Blocking: 3
+  buff: warden_blade             # a buff id from buffs.yml, kept on members permanently
+  memberOnlyItems: [ ]           # e.g. [ SwordIronWarden ]
+  blockedPickups: [ ]            # things members may not pick up
+  memberOnlyPieces: [ ]          # e.g. [ guard_stone ]
+  memberOnlyRecipes: [ ]         # item prefabs only members can craft
+  neutralMonsters: [ Greydwarf, Greydwarf_Elite, Greydwarf_Shaman ]   # ignore members until attacked
+  alliedMonsters: [ ]            # never attack members
+  friendlyFire: false
+- id: raiders
+  name: Sea Raiders
+  icon: AxeBronze
+  skillBonuses:
+    Axes: 6
+    Swim: 10
+  buff: swift_feet
+  alliedMonsters: [ Serpent ]
+  friendlyFire: true

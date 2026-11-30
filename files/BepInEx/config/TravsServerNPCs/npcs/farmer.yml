@@ -1,0 +1,60 @@
+# Farmer Eyvind - patient beekeeper. Hand-in for Honey Run.
+id: farmer
+name: Farmer Eyvind
+role: trader
+model: Player
+greeting: Seeds for the patient, bread for the hungry.
+look:
+  chest: ArmorRagsChest
+  legs: ArmorRagsLegs
+  rightHand: Cultivator
+  hair: Hair2
+  beard: Beard9
+  hairColor: '#c8a050'
+behaviour:
+  craftingPose: 0
+  greetAnimation: emote_wave
+dialogue:
+  start: hello
+  nodes:
+    hello:
+      text: "Mind the hives. The bees are slow this year, and I have a theory about why that nobody wants to hear."
+      choices:
+        - text: "Who are you?"
+          next: who
+        - text: "Tell me the theory."
+          next: theory
+        - text: "I've brought honey for you."
+          requires: { questActive: honey_run }
+          actions: [ { completeQuest: honey_run } ]
+          next: honey
+        - text: "Let's trade."
+          action: openShop
+        - text: "Farewell."
+    who:
+      text: "Eyvind. I farmed before the Skarn and I farm after it. The soil doesn't care what sea you crossed. Yrsa buys my honey for her meads, when there is any."
+      choices:
+        - text: "Let's trade."
+          action: openShop
+        - text: "Back."
+          next: hello
+    theory:
+      text: "Greydwarves. They don't just burn and smash, they steal. I've seen one carry off a whole comb. Runa says to leave them be. Runa doesn't keep bees."
+      choices:
+        - text: "Let's trade."
+          action: openShop
+        - text: "Back."
+          next: hello
+    honey:
+      text: "Ten jars! The hives will thank you, and so will I. Take some of last year's jam; it's better than this year's will be."
+      choices:
+        - text: "Thank you."
+stock:
+  - { item: CarrotSeeds, amount: 10, sell: 20 }
+  - { item: TurnipSeeds, amount: 10, sell: 25, requires: defeated_gdking }
+  - { item: OnionSeeds, amount: 10, sell: 40, requires: defeated_bonemass }
+  - { item: BarleyFlour, amount: 10, sell: 120, requires: defeated_goblinking }
+  - { item: Honey, amount: 10, buy: 15 }
+  - { item: Carrot, amount: 10, buy: 10 }
+  - { item: Turnip, amount: 10, buy: 12 }
+  - { item: Bread, amount: 5, sell: 90, requires: defeated_goblinking }

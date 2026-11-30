@@ -1,0 +1,40 @@
+# Gold Keeper Halla - kept a drowned town's vault. Trusts stone and ledgers.
+id: banker
+name: Gold Keeper Halla
+role: banker
+model: PlayerFemale
+greeting: Your coin is safe with me. Safer than with you, if we're honest.
+look:
+  chest: ArmorLeatherChest
+  legs: ArmorLeatherLegs
+  hair: Hair16
+  hairColor: '#3a3a3a'
+behaviour:
+  interactAnimation: emote_nonono
+dialogue:
+  start: hello
+  nodes:
+    hello:
+      text: "The vault of Greywater Hold. Coin in, coin out, and nothing in between touches it. Not death, not fire, not Sven."
+      choices:
+        - text: "Who are you?"
+          next: who
+        - text: "How does the vault work?"
+          next: how
+        - text: "Open the vault."
+          action: openShop
+        - text: "Farewell."
+    who:
+      text: "Halla. I held the keys to a vault under a town that is under the sea now. I carried the ledgers out on my back and left the gold. Ingrid says that tells you everything about me. She's right."
+      choices:
+        - text: "Open the vault."
+          action: openShop
+        - text: "Back."
+          next: hello
+    how:
+      text: "Deposit here, withdraw at any Keeper's desk. Metal goes in the vault too, so it doesn't drown with you. Bjorn keeps a share here for his crew's kin; I've never told him what it's grown to."
+      choices:
+        - text: "Open the vault."
+          action: openShop
+        - text: "Back."
+          next: hello

@@ -1,0 +1,55 @@
+# Skald Einar - the village's memory in verse. No shop, just atmosphere and lore.
+id: bard
+name: Skald Einar
+role: decoration
+model: Player
+greeting: A song for the road, friend?
+look:
+  chest: ArmorLeatherChest
+  legs: ArmorLeatherLegs
+  cape: CapeLinen
+  hair: Hair5
+  beard: Beard14
+  hairColor: '#e0c060'
+behaviour:
+  goodbye: May your mead never run dry.
+  greetAnimation: emote_cheer
+  goodbyeAnimation: emote_wave
+  interactAnimation: emote_dance
+  idleAnimation: emote_dance
+  idleEverySeconds: 45
+dialogue:
+  start: hello
+  nodes:
+    hello:
+      text: "Sit, sit. I've the saga of the Skarn, the lay of the burning grove, and a new one about a quartermaster who counts arrows in his sleep. Which?"
+      choices:
+        - text: "Who are you?"
+          next: who
+        - text: "The saga of the Skarn."
+          next: skarn
+        - text: "The lay of the burning grove."
+          next: grove
+        - text: "Sing of the Ferryman."
+          next: ferryman
+        - text: "Another time."
+    who:
+      text: "Einar, skald of Greywater Hold, by appointment of nobody. Gudrun feeds me, Astrid dresses me, and Runa pretends not to listen. Everything that happens here ends up in a verse. Behave accordingly."
+      choices:
+        - text: "Back."
+          next: hello
+    skarn:
+      text: "Forty oars on the grey tide, forty throats in song; the rocks of Greywater sang back, and nineteen crawled ashore. Arnbjorn carried the fire, Runa carried the rest. That's the short version. The long one takes a whole barrel."
+      choices:
+        - text: "Back."
+          next: hello
+    grove:
+      text: "They cut the old trees for a palisade, and the oldest of them stood up. Arnbjorn went to speak with it. The forest kept him. Runa built the Wardens from the ashes so nobody would have to write that verse twice."
+      choices:
+        - text: "Back."
+          next: hello
+    ferryman:
+      text: "... No. Some things don't want singing, and he's one of them. Ask Vigdis, if you must. Buy me a drink first, so I can pretend I didn't hear the question."
+      choices:
+        - text: "Back."
+          next: hello

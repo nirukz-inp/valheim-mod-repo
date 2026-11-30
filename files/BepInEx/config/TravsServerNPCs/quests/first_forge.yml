@@ -1,0 +1,11 @@
+id: first_forge
+name: First Forge
+description: Smelt five bars of bronze and prove the Hold can arm itself.
+giver: quartermaster
+repeat: once
+steps:
+  - { type: craft, target: Bronze, amount: 5 }
+rewards:
+  coins: 150
+  items: [ { item: Coal, amount: 20 } ]
+  unlockQuests: [ a_warm_welcome ]

@@ -1,0 +1,80 @@
+# Elder Runa - leader of Greywater Hold, founder's widow, voice of the Wardens.
+id: elder
+name: Elder Runa
+role: quest
+model: PlayerFemale
+greeting: The Hold has stood five winters. It will stand a sixth, with hands like yours.
+look:
+  chest: ArmorRagsChest
+  legs: ArmorRagsLegs
+  cape: CapeDeerHide
+  hair: Hair6
+  hairColor: '#cccccc'
+behaviour:
+  greetAnimation: emote_wave
+  goodbyeAnimation: emote_wave
+  mapPin: always
+dialogue:
+  start: hello
+  nodes:
+    hello:
+      text: "Welcome to Greywater Hold, traveller. Winter is close and the woodpile is thin, but there is room by the fire."
+      choices:
+        - text: "Who are you?"
+          next: who
+        - text: "Greetings, Elder. A Warden reports."
+          requires: { inFaction: wardens }
+          next: warden
+        - text: "What happened here?"
+          next: grove
+        - text: "I can fetch firewood."
+          requires: { questNotDone: firewood, questNotActive: firewood }
+          actions: [ { startQuest: firewood } ]
+          next: thanks
+        - text: "I brought the wood you asked for."
+          requires: { questActive: firewood }
+          actions: [ { completeQuest: firewood } ]
+          next: done
+        - text: "Show me what else needs doing."
+          action: openShop
+        - text: "Farewell."
+    who:
+      text: "Runa, once of the Skarn. My husband Arnbjorn led the nineteen who walked ashore. Now I lead what he built, and I keep the peace he broke."
+      choices:
+        - text: "The peace he broke?"
+          next: grove
+        - text: "Back."
+          next: hello
+    grove:
+      text: "In our first year we burned a grove for timber. The Elder woke. Arnbjorn went into the wood to answer for it and did not come back. The Wardens of the Wood are my answer. We take only what the forest gives, and the greydwarves leave us be."
+      choices:
+        - text: "I would join the Wardens."
+          requires: { notInFaction: wardens, questDone: firewood }
+          actions:
+            - joinFaction: wardens
+            - message: You are a Warden now. The greydwarves will leave you be unless you strike first.
+          next: joined
+        - text: "I must leave the Wardens."
+          requires: { inFaction: wardens }
+          actions: [ { leaveFaction: wardens } ]
+          next: hello
+        - text: "Perhaps later."
+          next: hello
+    joined:
+      text: "Then the grove is yours to guard. Vigdis will want to see you. She sees more than the rest of us."
+      choices:
+        - text: "I'll find her."
+    warden:
+      text: "Good. The greydwarves grow bold on the edge of the meadow again, and Bjorn would sooner burn them out than talk. Thin their numbers quietly, and come back tomorrow."
+      choices:
+        - text: "Show me the work."
+          action: openShop
+        - text: "Another time."
+    thanks:
+      text: "Twenty logs will see us through. Thank you. Eyvind the farmer says the greydwarves steal more than they burn these days. Keep an eye out."
+      choices:
+        - text: "I'll be back."
+    done:
+      text: "Bless you. Take this for your trouble. Einar will put you in a song if you keep this up, and his songs are long."
+      choices:
+        - text: "Until then."

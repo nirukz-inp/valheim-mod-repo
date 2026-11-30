@@ -1,0 +1,29 @@
+# Tailor Astrid - a warrior should look like the saga they'll be.
+id: tailor
+name: Tailor Astrid
+role: transmog
+model: PlayerFemale
+greeting: Wear what you like, not what you must.
+look:
+  chest: ArmorLeatherChest
+  legs: ArmorLeatherLegs
+  hair: Hair20
+  hairColor: '#8a2a1a'
+dialogue:
+  start: hello
+  nodes:
+    hello:
+      text: "Iron keeps you alive. It doesn't have to look like iron. Bring me the gear you fight in and the look you'd rather die in, and I'll marry the two."
+      choices:
+        - text: "Who are you?"
+          next: who
+        - text: "Change my look."
+          action: openShop
+        - text: "Farewell."
+    who:
+      text: "Astrid. I dressed jarls before the Skarn and I dress Einar for feasts now, which is harder. A warrior should look like the saga they'll be. Most of you look like the ditch you'll be found in."
+      choices:
+        - text: "Change my look."
+          action: openShop
+        - text: "Back."
+          next: hello

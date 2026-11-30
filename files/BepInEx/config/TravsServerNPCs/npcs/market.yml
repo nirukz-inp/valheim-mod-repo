@@ -1,0 +1,36 @@
+# Steward Ingrid - runs the player market. A fair ledger is a kind of peace.
+id: market
+name: Steward Ingrid
+role: marketplace
+model: Hildir
+greeting: Every price written, every coin counted. Buy and sell with your neighbours.
+behaviour:
+  goodbye: Come back when your pockets are heavier.
+  mapPin: always
+dialogue:
+  start: hello
+  nodes:
+    hello:
+      text: "The market of Greywater Hold. List what you don't need, buy what you do, and the ledger keeps everyone honest."
+      choices:
+        - text: "Who are you?"
+          next: who
+        - text: "Why is there a tax?"
+          next: tax
+        - text: "Open the market."
+          action: openShop
+        - text: "Farewell."
+    who:
+      text: "Ingrid. I kept the books for a counting-house before the sea took the town. Halla kept its vault. We came ashore with nothing but our habits, and it turns out a village needs both."
+      choices:
+        - text: "Open the market."
+          action: openShop
+        - text: "Back."
+          next: hello
+    tax:
+      text: "A sliver of every sale goes to the palisade and the gate watch. Sigrid's spear doesn't sharpen itself. Sven calls it theft. Sven also calls dice a profession."
+      choices:
+        - text: "Fair enough. Open the market."
+          action: openShop
+        - text: "Back."
+          next: hello

@@ -1,0 +1,42 @@
+# Ulfar the Ferryman - drowned with the Skarn and came back by the roads beneath.
+id: ferryman
+name: Ulfar the Ferryman
+role: teleporter
+model: BogWitch
+greeting: Where shall I send you? Everywhere is closer than you think.
+behaviour:
+  goodbye: Mind the mists.
+  greetRange: 4
+  mapPin: always
+dialogue:
+  start: hello
+  nodes:
+    hello:
+      text: "The roads beneath run under every hill and every sea. I know them. For a few coins, so will you."
+      choices:
+        - text: "Who are you?"
+          next: who
+        - text: "The roads beneath?"
+          next: roads
+        - text: "Send me somewhere."
+          action: openShop
+        - text: "Not today."
+    who:
+      text: "Ulfar. I was the Skarn's helmsman. I went down with her. I came up somewhere else, some time later, and walked here along a road nobody else can see. Vigdis says I should not have. Vigdis says many things."
+      choices:
+        - text: "Send me somewhere."
+          action: openShop
+        - text: "Back."
+          next: hello
+    roads:
+      text: "Ask Einar why he won't sing of me, and he'll change the subject. The roads don't like being sung about. They like coin, and they like travellers who don't carry ore. Some rules even I keep."
+      choices:
+        - text: "Send me somewhere."
+          action: openShop
+        - text: "Back."
+          next: hello
+destinations:
+  # Coordinates are world positions. Stand somewhere and type 'tsn pos' to see yours.
+  - { name: The Hold's gate, x: 0, y: 40, z: 0, cost: 10 }
+  - { name: Freya's hunting grounds, x: -500, y: 40, z: 400, cost: 30, requires: defeated_eikthyr }
+  - { name: The swamp camp, x: 1200, y: 40, z: -800, cost: 50, requires: defeated_gdking, cooldownSeconds: 300 }

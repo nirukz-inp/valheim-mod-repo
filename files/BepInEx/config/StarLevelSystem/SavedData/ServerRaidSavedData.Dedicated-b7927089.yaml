@@ -1,4 +1,22 @@
 WorldName: Dedicated
-NextRaidCheckTime: 5960.77904408053
+NextRaidCheckTime: 12041.67664285
 CooldownClock: WorldTime
-Players: {}
+Players:
+  Steam_76561198097276940:
+    PlayerPrivatekeys:
+    - invrows 4
+    PlayerAvailableRaids: []
+    LastRaidByName: {}
+    PlayedTime: 6060.01760701463
+  Steam_76561198075026760:
+    PlayerPrivatekeys:
+    - invrows 4
+    PlayerAvailableRaids: []
+    LastRaidByName: {}
+    PlayedTime: 3359.99867320061
+  Steam_76561198027787894:
+    PlayerPrivatekeys:
+    - invrows 4
+    PlayerAvailableRaids: []
+    LastRaidByName: {}
+    PlayedTime: 2580.01898119971

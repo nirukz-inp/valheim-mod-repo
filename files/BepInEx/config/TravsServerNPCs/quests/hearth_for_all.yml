@@ -1,0 +1,12 @@
+id: hearth_for_all
+name: A Hearth for All
+description: Build a campfire and a workbench where new arrivals can rest.
+giver: quartermaster
+repeat: once
+steps:
+  - { type: build, target: fire_pit, amount: 1 }
+  - { type: build, target: piece_workbench, amount: 1 }
+rewards:
+  coins: 60
+  skill: Crafting
+  skillXp: 2

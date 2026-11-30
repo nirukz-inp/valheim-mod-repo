@@ -2101,6 +2101,2694 @@
         "ForestTokenCost": 0,
         "IronBountyTokenCost": 0,
         "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "pov_companion_whistle",
+        "CoinsCost": 100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "SwordFlint_TW",
+        "CoinsCost": 100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BastardFlint_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "SwordBone_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BastardBone_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ClaymoreBone_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ClaymoreBronze_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ClaymoreChitin_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ClaymoreIron_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BastardChitin_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "SwordChitin_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ClaymoreSilver_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BastardSilver_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "SwordScimitar_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ClaymoreBlackmetal_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BastardBlackmetal_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "DualSwordScimitar_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ClaymoreDvergr_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BastardDvergr_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BladeYagluth_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BastardFlametal_TW",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ThrowAxeFlint_TW",
+        "CoinsCost": 100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ThrowAxeBronze_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ThrowAxeIron_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ThrowAxeSilver_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "AxeSilver_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ThrowAxeBlackmetal_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ThrowAxeDvergr_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "AxeDvergr_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "AxeFlametal_TW",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BattleaxeFlint_TW",
+        "CoinsCost": 100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BattleaxeBronze_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BattleaxeIron_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "DualAxeDemonic_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "DualScytheBloodthirst_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BattleaxeCrystal_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BattleaxeSilver_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BattleaxeBlackmetal_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BattleaxeCrystalEmerald_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BattleaxeCrystalAmethyst_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BattleaxeDvergr_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BattleaxeFlametal_TW",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "DualKnifeBone_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "KnifeBronze_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "KnifeViper_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "DualKnifeChitin_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "KnifeIron_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "KnifeWrench_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "DualKnifeIron_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "DualKnifeSilver_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "DualKnifeBM_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "DualKnifeFlametal_TW",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "FistFlint_TW",
+        "CoinsCost": 100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "FistBronze_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "FistChitin_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "FistIron_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "FistSilver_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "FistBlackmetal_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "FistDvergr_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "FistQueen_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "FistFlametal_TW",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_StaffBoneCall",
+        "CoinsCost": 100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_StaffKindling",
+        "CoinsCost": 100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_StaffBloodSeal",
+        "CoinsCost": 100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_StaffGraveCall",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_StaffRime",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_StaffCinder",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_StaffBarrowCall",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_StaffRot",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_StaffFrostboneCall",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_StaffWarboneCall",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_StaffStorm",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "pov_staff_link_runic",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_SceptrePious",
+        "CoinsCost": 100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "MaceFlint_TW",
+        "CoinsCost": 100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "CudgelBronze_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "MaceChitin_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "CudgelIron_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "MaceDvergr_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "SledgeStagbreaker_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "SledgeBronze_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BattlehammerTrollbone_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BattlehammerIron_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "SledgeIron_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "SledgeBonemass_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BattlehammerElder_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "SledgeSilver_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BattlehammerSilver_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "SledgeBlackmetal_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BattlehammerBlackmetal_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "SledgeDemolisher_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BattlehammerDvergr_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "SledgeFlametal_TW",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "AtgeirFlint_TW",
+        "CoinsCost": 100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ScytheVampiric_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "AtgeirSilver_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "LanceBlackmetal_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "TridentBlackmetal_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "LanceDvergr_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "WarpikeBone_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "WarpikeChitin_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "WarpikeElder_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "WarpikeObsidian_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "WarpikeBlackmetal_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "SpearBlackmetal_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "WarpikeDvergr_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "WarpikeFlametal_TW",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PickaxeSilver_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PickaxeFader_TW",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "CrossbowWood_TW",
+        "CoinsCost": 100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BowTrollBone_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "CrossbowBronze_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "CrossbowEikthyr_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "CrossbowChitin_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "CrossbowIron_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "GreatbowModer_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "CrossbowSilver_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BowBlackmetal_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "GreatbowBlackmetal_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "CrossbowBlackmetal_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "GreatbowDvergr_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ShieldChitinBuckler_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ShieldSilverBuckler_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ShieldBlackmetalBuckler_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ShieldBronzeBanded_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ShieldChitin_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ShieldBronzeTower_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ShieldChitinTower_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ShieldCarapaceTower_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "neckchest",
+        "CoinsCost": 100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "chiefchest",
+        "CoinsCost": 100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorLeatherChest_TW",
+        "CoinsCost": 100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "trollchest",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "heavybronzechest",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ancientchest",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorVigorousChest_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorRogueChest_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorRazorbackChest_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorHunterChest_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "knightchest",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "swampchest",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_lightwraith",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "bonetitanchest",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorHunterChestIron_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorRogueIronChest_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorWarriorChest_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorVigorousIronChest_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ancientironchest",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "heavywolfchest",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "skogchest",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorFenrirChest_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorVigorousSilverChest_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorRogueSilverChest_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorVidarChest_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorWarriorSilverChest_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorHunterChestSilver_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "norahchest",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "svenchest",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "bpchest",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "bearchest",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "loxhuntchest",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_barbchest",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorVigorousBMChest_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorWarriorBMChest_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorBoldChest_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorFenrirBMChest_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorHunterChestBM_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorVidarBMChest_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorRogueBMChest_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "obswolfchest",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "heavycarchest",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "frostmagechest",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "druidchest",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "runeknightchest",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "bearchest2",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "samuraichest",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "valkchest",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorVidarCarapaceChest_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorLegionChest_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorRogueCarapaceChest_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorBoldCarapaceChest_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorHunterChestCarapace_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorVigorousCarapaceChest_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorWarriorCarapaceChest_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorFenrirCarapaceChest_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "warlordchest",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_wraithchest",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "stjudechest",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "heavybearchest",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "lagichest",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_korokchest",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_dragonlordchest",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "trueskogchest",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "sven2chest",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_frodechest",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_storrchest",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "wschest",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorWarriorFlametalChest_TW",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorVidarFlametalChest_TW",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorBoldFlametalChest_TW",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorLegionFlametalChest_TW",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "necklegs",
+        "CoinsCost": 100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "chieflegs",
+        "CoinsCost": 100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorLeatherLegs_TW",
+        "CoinsCost": 100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "trolllegs",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "heavybronzelegs",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ancientlegs",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_lightwraith_legs",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorVigorousLegs_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorHunterLegs_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorRazorbackLegs_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorRogueLegs_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "knightlegs",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "swamplegs",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "bonetitanlegs",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorRogueIronLegs_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorHunterLegsIron_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorWarriorLegs_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorVigorousIronLegs_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ancientironlegs",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "heavywolflegs",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "skoglegs",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorVidarLegs_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorVigorousSilverLegs_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorRogueSilverLegs_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorWarriorSilverLegs_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorHunterLegsSilver_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorFenrirLegs_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "norahlegs",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "svenlegs",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "bplegs",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "bearlegs",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "loxhuntlegs",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_barblegs",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorRogueBMLegs_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorHunterLegsBM_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorFenrirBMLegs_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorWarriorBMLegs_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorBoldLegs_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorVidarBMLegs_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorVigorousBMLegs_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "obswolflegs",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "heavycarlegs",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "frostmagelegs",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "druidlegs",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "runeknightlegs",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "bearlegs2",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "samurailegs",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "valklegs",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorVidarCarapaceLegs_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorVigorousCarapaceLegs_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorHunterLegsCarapace_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorFenrirCarapaceLegs_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorBoldCarapaceLegs_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorWarriorCarapaceLegs_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorRogueCarapaceLegs_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorLegionLegs_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "warlordlegs",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_wraithlegs",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "stjudelegs",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "heavybearlegs",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_koroklegs",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_dragonlordlegs",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "trueskoglegs",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "sven2legs",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_frodelegs",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_storrlegs",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "wslegs",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorWarriorFlametalLegs_TW",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorVidarFlametalLegs_TW",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorBoldFlametalLegs_TW",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ArmorLegionFlametalLegs_TW",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "neckhelm",
+        "CoinsCost": 100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "chiefhelmboar",
+        "CoinsCost": 100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "chiefhelmdeer",
+        "CoinsCost": 100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetLeather_TW",
+        "CoinsCost": 100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "bronzetrollhelm",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "heavybronzehelm",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ancienthelm",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "trollhelm",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetRogue_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetHunter_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetVigorous_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "knighthelm",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "swamphelm",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_lightwraithhelm",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "bonetitanhelm",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetRogueIron_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetWarrior_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetVigorousIron_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetHunterIron_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ancientironhelm",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "heavywolfhelm",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "skoghelm",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "sven",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetFenrir_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetWarriorSilver_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetVigorousSilver_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetRogueSilver_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetVidar_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetHunterSilver_TW",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "norahhelm",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "norahhelmalt",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "bphelm",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "bearhelm",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "loxhunthelm",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_barbhelm",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetRogueBM_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetFenrirBM_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetVidarBM_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetWarriorBM_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetBold_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetVigorousBM_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetHunterBM_TW",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "obswolfhelm",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "heavycarhelm",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "frostmagehelm",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "druidhelm",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "runeknighthelm",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "bearhelm2",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "samuraihelm",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "valkhelm",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetVigorousCarapace_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetVidarCarapace_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetRogueCarapace_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetBoldCarapace_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetLegion_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetFenrirCarapace_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetHunterCarapace_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetWarriorCarapace_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "warlordhelm",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_wraithhelm",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "stjudehelm",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "heavybearhelm",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "lagihelmalt",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_korokhelm",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_dragonlordhelm",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "trueskoghelm",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "sven2",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "sven3",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_frodehelm",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_storrhelm",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "wshelm",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetBoldFlametal_TW",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetVidarFlametal_TW",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetLegionFlametal_TW",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "HelmetWarriorFlametal_TW",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BackpackMeadows",
+        "CoinsCost": 100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_cape_lightwraith",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_cape_boar",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "CapeTrollBlack_TW",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BackpackBlackForest",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "CapeRotten_TW",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BackpackSwamp",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BackpackMountains",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BackpackPlains",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_serpentcape",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_cape_bear",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BackpackMistlands",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_ashcape",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "ss_storrcape",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BackpackAshlands",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BackpackDeepNorth",
+        "CoinsCost": 1900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_SiegeHammer",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PoV_QuiverLeather",
+        "CoinsCost": 100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_BeltMeadows",
+        "CoinsCost": 100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_Ring_Lightning",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PoV_QuiverTroll",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_BeltBlackForest",
+        "CoinsCost": 400,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_Ring_Poison",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_Ring_Physical",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_BeltOcean",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_BeltSwamp",
+        "CoinsCost": 600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_Ring_Frost",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PoV_QuiverSilver",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_BeltMountains",
+        "CoinsCost": 900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_Ring_Fire",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_BeltPlains",
+        "CoinsCost": 1100,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PoV_QuiverMist",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_BeltMistlands",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "BeltYmir_TW",
+        "CoinsCost": 1300,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PoV_QuiverAsh",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_BeltAshlands",
+        "CoinsCost": 1600,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
+      },
+      {
+        "Item": "PT_BeltDeepNorth",
+        "CoinsCost": 1900,
+        "ForestTokenCost": 0,
+        "IronBountyTokenCost": 0,
+        "GoldBountyTokenCost": 0
       }
     ]
   },

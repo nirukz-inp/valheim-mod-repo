@@ -1,0 +1,14 @@
+# Hidden until 'first_forge' unlocks it.
+id: a_warm_welcome
+name: A Warm Welcome
+description: Christen the new forge with a bronze axe, and take it to Torsten.
+giver: quartermaster
+turnIn: armorer
+hidden: true
+repeat: once
+steps:
+  - { type: craft, target: AxeBronze, amount: 1 }
+  - { type: deliver, target: AxeBronze, amount: 1 }
+rewards:
+  coins: 300
+  items: [ { item: ArmorBronzeChest, amount: 1 } ]

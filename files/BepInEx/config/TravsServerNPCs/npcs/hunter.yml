@@ -1,0 +1,60 @@
+# Hunter Freya - tracker who lost her brother Kol to the mountain wolves. Buys pelts and meat.
+id: hunter
+name: Hunter Freya
+role: trader
+model: PlayerFemale
+greeting: Pelts and meat, fair prices. What did the forest give you?
+look:
+  chest: ArmorTrollLeatherChest
+  legs: ArmorTrollLeatherLegs
+  helmet: HelmetTrollLeather
+  cape: CapeTrollHide
+  rightHand: Bow
+  hair: Hair11
+  hairColor: '#8b2d12'
+behaviour:
+  greetAnimation: emote_wave
+  idleAnimation: emote_sit
+  idleEverySeconds: 120
+dialogue:
+  start: hello
+  nodes:
+    hello:
+      text: "Lay it out on the table. Hides, meat, feathers. I pay better than Ingrid's market and I don't ask where it came from."
+      choices:
+        - text: "Who are you?"
+          next: who
+        - text: "You buy wolf pelts?"
+          requires: { hasKey: defeated_bonemass }
+          next: wolves
+        - text: "Let's trade."
+          action: openShop
+        - text: "Farewell."
+    who:
+      text: "Freya. I track, I skin, I sell. My brother Kol and I hunted the hills together until the mountain. Brokk gets my best hides for his bellows; the rest is yours if you've coin."
+      choices:
+        - text: "The mountain?"
+          requires: { hasKey: defeated_bonemass }
+          next: wolves
+        - text: "Let's trade."
+          action: openShop
+        - text: "Back."
+          next: hello
+    wolves:
+      text: "I buy them. I pay well for them. And every one of them I burn after dark, because a pack took Kol on the ridge above the silver and I never found enough of him to bury. Bring me pelts. Bring me many."
+      choices:
+        - text: "Let's trade."
+          action: openShop
+        - text: "I'm sorry."
+          next: hello
+stock:
+  - { item: DeerHide, amount: 10, buy: 30 }
+  - { item: LeatherScraps, amount: 10, buy: 25 }
+  - { item: TrollHide, amount: 5, buy: 60 }
+  - { item: WolfPelt, amount: 5, buy: 120, requires: defeated_bonemass }
+  - { item: LoxPelt, amount: 3, buy: 200, requires: defeated_dragon }
+  - { item: RawMeat, amount: 10, buy: 20 }
+  - { item: Feathers, amount: 20, buy: 15 }
+  - { item: ArrowFlint, amount: 40, sell: 30 }
+  - { item: ArrowBronze, amount: 40, sell: 80, requires: defeated_eikthyr }
+  - { item: Bow, amount: 1, sell: 60 }

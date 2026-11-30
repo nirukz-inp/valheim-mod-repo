@@ -1,0 +1,16 @@
+id: greydwarf_cull
+name: Greydwarf Cull
+description: Thin out the greydwarves around the Hold. Repeats daily.
+giver: elder
+repeat: daily
+timeLimitHours: 24
+steps:
+  - { type: kill, target: Greydwarf, amount: 5 }
+  - { type: kill, target: Greydwarf_Shaman, amount: 1, text: Kill the shaman that leads them }
+rewards:
+  coins: 120
+  skill: Swords
+  skillXp: 2
+events:
+  onComplete: [ { heal: 100 } ]
+  onTimeout: [ { message: The greydwarves have scattered. Ask Runa again tomorrow. } ]

@@ -1,0 +1,68 @@
+# Quartermaster Bjorn - ex-raider, keeps the stores and the quest board, voice of the Sea Raiders.
+id: quartermaster
+name: Quartermaster Bjorn
+role: quest
+model: Player
+greeting: Stores are counted. Board is posted. Work is yours if you want it.
+look:
+  chest: ArmorLeatherChest
+  legs: ArmorLeatherLegs
+  cape: CapeDeerHide
+  rightHand: AxeBronze
+  hair: Hair7
+  beard: Beard3
+  hairColor: '#5a3a1a'
+behaviour:
+  greetAnimation: emote_point
+  interactAnimation: emote_nonono
+  mapPin: always
+dialogue:
+  start: hello
+  nodes:
+    hello:
+      text: "Looking for work? The board's behind me, and I've a few things of my own that need a blade."
+      choices:
+        - text: "Who are you?"
+          next: who
+        - text: "What have you heard lately?"
+          next: rumours
+        - text: "Tell me about the Raiders."
+          requires: { questDone: troll_trouble }
+          next: raiders
+        - text: "Show me the board."
+          action: openShop
+        - text: "Just passing through."
+    who:
+      text: "Bjorn. I had a crew once, and a ship, and a serpent took both off the southern cape. Runa pulled me out of the water. I count her nails and her arrows now, and I don't complain. Much."
+      choices:
+        - text: "Do you miss the sea?"
+          next: sea
+        - text: "Back."
+          next: hello
+    sea:
+      text: "Every day. Some of the old crew's kin are still here. We call ourselves the Sea Raiders, more out of habit than anything. Kill me a troll and we'll talk about it."
+      choices:
+        - text: "Show me the board."
+          action: openShop
+        - text: "Later."
+    rumours:
+      text: "Trolls to the west, Sigrid swears it. Eyvind's bees won't make honey. And nobody has checked the lookout on the coast in weeks. Take your pick."
+      choices:
+        - text: "Show me the board."
+          action: openShop
+        - text: "Later."
+    raiders:
+      text: "You handled that troll like a raider. We're few, but we swim well and the serpents know our oars. Want in? Runa won't like it, but Runa doesn't have to."
+      choices:
+        - text: "I'll sail with the Raiders."
+          requires: { notInFaction: raiders }
+          actions:
+            - joinFaction: raiders
+            - message: Welcome aboard. Swim strong and swing wide.
+          next: hello
+        - text: "I'm done with the Raiders."
+          requires: { inFaction: raiders }
+          actions: [ { leaveFaction: raiders } ]
+          next: hello
+        - text: "Not today."
+          next: hello

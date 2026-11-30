@@ -1,0 +1,49 @@
+HOW TO MAKE QUESTS
+==================
+
+Easiest: in game, as an admin, open the console (F5) and type   tsn quests
+That opens the Quest Designer: pick a quest to edit or press New quest, fill in the boxes,
+add steps, press Save. The quest is live immediately and saved as quests/<id>.yml here.
+
+By hand: copy any .yml in this folder, change the id (it must be unique), edit, save.
+The server reloads the file within seconds. A broken file is skipped and 'tsn reload' tells you why.
+
+Every field, with what it does:
+
+id: my_quest                 # unique, letters/numbers/_ ; also the file name
+name: My Quest               # shown to players
+description: One line.       # shown under the name
+giver: elder                 # profile id of the NPC that offers it (role: quest). Empty = only started by dialogue
+turnIn: ''                   # profile id to hand in at. Empty = the giver
+repeat: once                 # once | daily | weekly | cooldown
+cooldownHours: 24            # only for repeat: cooldown
+timeLimitHours: 0            # 0 = no limit
+hidden: false                # true = only offered after another quest unlocks it (unlockQuests)
+requiresQuests: [ ]          # ids that must be completed first
+requiresKey: ''              # a global key, e.g. defeated_eikthyr
+steps:                       # any number, any mix; all must be done
+  - { type: kill, target: Greydwarf, amount: 5, minLevel: 1 }   # minLevel 2 = one star or better
+  - { type: gather, target: Wood, amount: 20 }                  # taken from the player at hand-in
+  - { type: deliver, target: Honey, amount: 10 }                # same as gather, reads better for deliveries
+  - { type: craft, target: SwordBronze, amount: 1 }
+  - { type: build, target: fire_pit, amount: 1 }                # piece prefab name
+  - { type: explore, x: 120, z: -340, radius: 15, text: Find the old watchtower }
+  - { type: talk, npc: banker }                                 # profile id
+rewards:
+  coins: 100
+  coinsToBank: false
+  items: [ { item: Coal, amount: 10, quality: 1 } ]
+  skill: Swords                # optional
+  skillXp: 2
+  buff: swift_feet             # a buff id from buffs.yml or a vanilla effect name
+  buffSeconds: 600
+  unlockQuests: [ ]            # hidden quests this one unlocks
+events:                        # optional; same actions as dialogue (giveItem, heal, teleport, joinFaction ...)
+  onAccept: [ { message: Good hunting. } ]
+  onComplete: [ { heal: 100 } ]
+  onTimeout: [ { message: Too slow. } ]
+  onCancel: [ ]
+  onDeath: [ ]
+
+Prefab names: creatures (Greydwarf, Troll, Wolf, Fuling), items (Wood, Honey, SwordBronze), pieces (fire_pit,
+piece_workbench, portal_wood). The in-game console command 'tsn pos' prints your coordinates for explore steps.

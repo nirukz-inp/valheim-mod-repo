@@ -3,7 +3,7 @@
     "loottables": {
       "Version": "0.16.0",
       "SourceHash": "08782539a748a03ed30bc63d29797a86132a4a4dae075a694400190da86df1a9",
-      "WrittenHash": "c020fa67a8d9dfefcb170e9b033968b772a4077337b0cb077eb0eea83d67b40c",
+      "WrittenHash": "2bc2d15373162419959eadee0ee59e4b86f3a379b547ce0e468e62fa01ce66ef",
       "Variant": "",
       "DeclinedSourceHash": "",
       "DeclinedVersion": ""
@@ -19,7 +19,7 @@
     "iteminfo": {
       "Version": "0.16.0",
       "SourceHash": "12ee90273e20b439b618edc741f7d125b1e2ea68b9ad45903eedc601561d5d90",
-      "WrittenHash": "2007a06077e9b321f52801daa863ca3ff4c0d4fbdff03595563e70c899ddff01",
+      "WrittenHash": "dc346259e69fd35ec5ff31afb7e8a662d4e7cdf276ec680b136cb5c6881ad941",
       "Variant": "",
       "DeclinedSourceHash": "",
       "DeclinedVersion": ""
@@ -59,7 +59,7 @@
     "adventuredata": {
       "Version": "0.16.0",
       "SourceHash": "25eb1a788ec934c228b36dd7ecc83fbaccc49ef5c8b5430c10dc130c259ef638",
-      "WrittenHash": "f87855972966a9d260ceaf4e7f46fe7b1866f0c383eac0be6e402e51147a2b71",
+      "WrittenHash": "6d349f900f3bb74b2bfcb7e7f681e8cfd42863e47eb4dcc9ff7ebfbc99cc4f0d",
       "Variant": "",
       "DeclinedSourceHash": "",
       "DeclinedVersion": ""

@@ -1,0 +1,58 @@
+# Trav's Valheim Server NPCs and Marketplace Mod - global settings
+# Save this file and changes reach every player within a few seconds.
+
+# Item prefab used as money everywhere.
+currency: Coins
+
+marketplace:
+  enabled: true
+  listingFeePercent: 0     # taken when an item is listed, not refunded on cancel
+  saleTaxPercent: 5        # taken from the seller's payout
+  maxListingsPerPlayer: 20
+  listingLifetimeHours: 168
+  blockedItems: []         # prefab names that can't be listed, e.g. [ Coins ]
+
+bank:
+  enabled: true
+  interestPercentPerDay: 0
+  interestCapPerDay: 0     # 0 = no cap
+  withdrawFee: 0
+  vaultItems: [ Iron, Bronze, Silver, BlackMetal, Copper, Tin ]
+
+quests:
+  enabled: true
+  maxActive: 5
+  journalKey: J
+
+feedback:
+  discordWebhook: ''       # paste a Discord webhook URL to get reports in a channel
+  minutesBetween: 5
+  maxLength: 500
+  categories: [ Bug, Player report, Idea ]
+
+leaderboard:
+  enabled: true
+  top: 10
+  categories: [ kills, bosses, deaths, quests, sales, explored ]
+  weeklyReset: false
+  weeklyRewardCoins: [ 100, 50, 25 ]   # paid into the bank of each category's top players on reset
+
+transmog:
+  enabled: true
+  cost: 50
+  blockedLooks: [ ]
+
+# Boss Writs: the chronicler sells catch-up boss unlocks to players who missed the fight.
+# Works with You Are Not Worthy (per-player boss keys) when it is installed; keys are recorded either way.
+writs:
+  enabled: true
+  daysAfterFirstKill: 3      # on sale this many real days after the world first beat the boss
+  requireOrder: true         # must hold the previous boss key first
+  bosses:
+    - { key: defeated_eikthyr, name: Eikthyr, prefab: Eikthyr, price: 200, item: TrophyEikthyr, itemAmount: 0 }
+    - { key: defeated_gdking, name: The Elder, prefab: gd_king, price: 400, item: TrophyTheElder, itemAmount: 0 }
+    - { key: defeated_bonemass, name: Bonemass, prefab: Bonemass, price: 800, item: TrophyBonemass, itemAmount: 0 }
+    - { key: defeated_dragon, name: Moder, prefab: Dragon, price: 1200, item: TrophyDragonQueen, itemAmount: 0 }
+    - { key: defeated_goblinking, name: Yagluth, prefab: GoblinKing, price: 1600, item: TrophyGoblinKing, itemAmount: 0 }
+    - { key: defeated_queen, name: The Queen, prefab: SeekerQueen, price: 2000, item: TrophySeekerQueen, itemAmount: 0 }
+    - { key: defeated_fader, name: Fader, prefab: Fader, price: 2500, item: TrophyFader, itemAmount: 0 }

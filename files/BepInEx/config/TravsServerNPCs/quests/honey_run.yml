@@ -1,0 +1,11 @@
+id: honey_run
+name: Honey Run
+description: Eyvind's bees are slow this year. Bring ten honey to the farm.
+giver: quartermaster
+turnIn: farmer
+repeat: weekly
+steps:
+  - { type: deliver, target: Honey, amount: 10 }
+rewards:
+  coins: 80
+  items: [ { item: QueensJam, amount: 4 } ]

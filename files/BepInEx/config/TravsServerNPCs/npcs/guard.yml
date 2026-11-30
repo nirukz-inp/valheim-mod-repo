@@ -1,0 +1,47 @@
+# Gate Guard Sigrid - youngest survivor of the Skarn, the gate's whole watch.
+id: guard
+name: Gate Guard Sigrid
+role: decoration
+model: PlayerFemale
+greeting: Halt. ... Oh, it's you. Go on through.
+look:
+  helmet: HelmetIron
+  chest: ArmorIronChest
+  legs: ArmorIronLegs
+  cape: CapeDeerHide
+  rightHand: SpearBronze
+  leftHand: ShieldBronzeBuckler
+  hair: Hair12
+  hairColor: '#f0d890'
+behaviour:
+  goodbye: Keep to the path.
+  greetRange: 6
+  greetAnimation: emote_point
+  idleAnimation: emote_sit
+  idleEverySeconds: 90
+  patrol:
+    speed: 1.5
+    pauseSeconds: 4
+    points:
+      - { x: 10, y: 30, z: 10 }
+      - { x: 20, y: 30, z: 10 }
+dialogue:
+  start: hello
+  nodes:
+    hello:
+      text: "Gate's quiet. Trolls west, wolves north, and a quartermaster who thinks I don't notice him checking on me. Anything to report?"
+      choices:
+        - text: "Who are you?"
+          next: who
+        - text: "Anything out there?"
+          next: watch
+        - text: "Carry on."
+    who:
+      text: "Sigrid. I was nine when the Skarn went down. Bjorn taught me the spear so I'd stop crying. It worked. Now I am the watch, all of it, and nothing gets past me twice."
+      choices:
+        - text: "Back."
+          next: hello
+    watch:
+      text: "A troll's been testing the west palisade at night; tell Bjorn if you've a bow and a grudge. Freya came through at dawn with wolf pelts and a face like thunder. Don't ask her about the mountain."
+      choices:
+        - text: "Noted."

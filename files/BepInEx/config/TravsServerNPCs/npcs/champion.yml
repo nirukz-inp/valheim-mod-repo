@@ -1,0 +1,26 @@
+# Keeper Gorm - tends the Champion's Stone. Counts deeds, not words.
+id: champion
+name: Keeper Gorm
+role: leaderboard
+model: Haldor
+greeting: Who stands tallest this week? The stone knows.
+behaviour:
+  mapPin: discovered
+dialogue:
+  start: hello
+  nodes:
+    hello:
+      text: "The Champion's Stone. Every kill, every death, every coin earned at market, carved and counted. Words don't go on it. Deeds do."
+      choices:
+        - text: "Who are you?"
+          next: who
+        - text: "Show me the stone."
+          action: openShop
+        - text: "Farewell."
+    who:
+      text: "Gorm. I carve. Halvard writes. He says his ledger is the truer record because it remembers why. I say mine is, because it remembers how many. We've argued five winters. Ask again in six."
+      choices:
+        - text: "Show me the stone."
+          action: openShop
+        - text: "Back."
+          next: hello

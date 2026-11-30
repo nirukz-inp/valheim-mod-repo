@@ -1,0 +1,25 @@
+# Herald Thora - the Hold's crier. Pages are files in info/ without .md
+id: herald
+name: Herald Thora
+role: info
+model: Hildir
+greeting: Hear ye! Rules, directions and the saga of the Skarn, for anyone with ears.
+pages: [ rules, guide, lore ]
+dialogue:
+  start: hello
+  nodes:
+    hello:
+      text: "New to the Hold? I'll tell you the rules so Ottar doesn't have to write you up, and the saga so Einar doesn't have to sing it."
+      choices:
+        - text: "Who are you?"
+          next: who
+        - text: "Read me the notices."
+          action: openShop
+        - text: "Farewell."
+    who:
+      text: "Thora. Loudest voice on the Skarn, loudest voice in the Hold. Runa made it official. Somebody has to tell the new ones where the privy is."
+      choices:
+        - text: "Read me the notices."
+          action: openShop
+        - text: "Back."
+          next: hello

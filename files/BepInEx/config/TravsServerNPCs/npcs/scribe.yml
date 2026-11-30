@@ -1,0 +1,31 @@
+# Scribe Ottar - nervous keeper of complaints for the Thing. Reports reach the admins.
+id: scribe
+name: Scribe Ottar
+role: feedback
+model: Player
+greeting: Found a problem? Tell me and the Thing will hear of it. Eventually.
+look:
+  chest: ArmorRagsChest
+  legs: ArmorRagsLegs
+  hair: Hair4
+  beard: Beard10
+behaviour:
+  interactAnimation: emote_nonono
+dialogue:
+  start: hello
+  nodes:
+    hello:
+      text: "Complaints, bugs in the palisade, neighbours behaving badly. I write it down. Twice. Then it goes to the people who can do something about it."
+      choices:
+        - text: "Who are you?"
+          next: who
+        - text: "I have something to report."
+          action: openShop
+        - text: "Farewell."
+    who:
+      text: "Ottar. I kept the Skarn's log. I kept it so well that it's the only thing that survived her. Now I keep the Hold's. Halvard says records are for the dead. Halvard is wrong, and I have that in writing."
+      choices:
+        - text: "I have something to report."
+          action: openShop
+        - text: "Back."
+          next: hello

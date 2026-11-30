@@ -1,0 +1,13 @@
+# Change x and z to a place on your map ('tsn pos' shows your coordinates, or use Here in the Quest Designer).
+id: scout_the_coast
+name: Scout the Coast
+description: Nobody has checked the lookout in weeks. Walk there and report back to Bjorn.
+giver: quartermaster
+repeat: once
+steps:
+  - { type: explore, x: 250, z: 250, radius: 20, text: Reach the lookout point }
+  - { type: talk, npc: quartermaster }
+rewards:
+  coins: 40
+  buff: swift_feet
+  buffSeconds: 600
