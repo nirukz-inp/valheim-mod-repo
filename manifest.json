@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-11-30T06:26:03.5704246Z",
+  "generatedAt": "2026-11-30T07:14:04.2474695Z",
   "files": [
     {
       "path": "BepInEx/config/Azumatt.AzuCraftyBoxes.cfg",
@@ -91,6 +91,11 @@
       "path": "BepInEx/config/EpicLoot/baseconfig/shardstones.json",
       "sha256": "4a0ba01ffa6129bcf3a28227d87d66918c62ac7ccf4294238a33df8268e7d010",
       "size": 87186
+    },
+    {
+      "path": "BepInEx/config/EpicLoot/BountySaves/randyknapp.mods.epicloot.BountyLedger.3079827593.dat",
+      "sha256": "513a9b01181a2d57ffd6079f06a653c228352ae569bc3cee3ff5c21058d48843",
+      "size": 85
     },
     {
       "path": "BepInEx/config/EpicLoot/configstate.json",
