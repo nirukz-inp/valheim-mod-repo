@@ -1,0 +1,430 @@
+#################################################
+# Star Level System Expanded - Creature Modifier Configuration
+#
+# Tunes the creature modifiers (affixes): which ones can roll, how likely each
+# is, how strong it is, and which creatures/biomes it is allowed on. Server
+# authoritative; edits apply live.
+#
+# Modifiers come in three pools: MajorModifiers, MinorModifiers and
+# BossModifiers. How MANY a creature rolls (and the chance per slot) comes from
+# the main .cfg (MaxMajorModifiers etc.) and can be overridden per creature in
+# LevelSettings.yaml. This file configures the modifiers themselves.
+#
+# IMPORTANT: a NON-EMPTY pool section REPLACES the built-in list for that pool.
+# If you write a MajorModifiers section, list every major you want active - a
+# modifier you leave out stops rolling. An absent section keeps the defaults.
+# Valid modifier names are exactly the keys in the generated default sections
+# (Brutal, Fast, Big, Small, Alert, Fire, Frost, Poison, Lightning, ElementalChaos,
+# Reflection, StaminaDrain, EitrDrain, Resist*, SoulEater, LifeLink, Splitter,
+# Lootbags, FireNova, FrostNova, PoisonNova, LightningNova, Evolving, Stalward,
+# Regenerating, Vampiric, Shielded, BossSummoner, EarthCaller, ...). New modifiers can only be
+# added through the mod API, not from yaml. Big and Small never roll on the same creature.
+#
+# ModifiersVersion records which release's built-in modifiers this file has been checked
+# against. When an update adds modifiers this file does not list, their names are logged as a
+# warning. Setting it to the current number by hand keeps your own list as it is.
+#
+# Each entry:
+#
+#   MajorModifiers:
+#     Fire:
+#       Enabled: true
+#       SelectionWeight: 10          # relative weight against the other entries
+#       Config:
+#         BasePower: 0.3             # meaning is per-modifier; for the damage
+#         PerlevelPower: 0.01        # affixes these are fractions of the hit
+#       UnallowedCreatures: [ Deer, Hare, Chicken, Hen ]
+#       AllowedCreatures: []         # non-empty = ONLY these creatures
+#       AllowedBiomes: []            # non-empty = ONLY these biomes (custom biome names work, see LevelSettings.yaml)
+#
+# Power semantics: effective power = BasePower + PerlevelPower * level. For
+# damage affixes (Fire, Frost, ElementalChaos, ...) that is a fraction of the
+# hit added as that element; for resists it is the damage reduction; for
+# SoulEater/LifeLink/Splitter it drives their growth/split/link strength; for
+# Reflection it is the chance (0-1) that a projectile hitting it is reflected;
+# for Small it is the most of its size a creature can lose; for Stalward it is the
+# share of stagger it ignores; for Regenerating the share of its maximum health it
+# heals per second once unhurt; for Vampiric the share of the health its hits take
+# that it heals; for Shielded the size of its shield as a share of maximum health;
+# for the death novas and EarthCaller the damage as a multiple of the creature's own hit.
+# Some modifiers read extra keys from Config (e.g. the drain modifiers accept
+# BlockReduction / ParryReduction / DodgeReduction, Reflection accepts
+# ReflectedDamage, the fraction of the damage a reflected shot keeps, and Small
+# accepts DamageReduction, the damage lost at the full shrink, and MinimumRoll,
+# the least share (0-1) of the full effect each Small creature rolls; Stalward
+# accepts MaxReduction, the most stagger it can ever ignore; Regenerating accepts
+# OutOfCombatDelay, the seconds without being hit before it heals; Shielded accepts
+# RegenDelay, the seconds without being hit before the shield refills, and
+# RegenDuration, the seconds an empty shield takes to fill; EarthCaller accepts
+# FirstCastDelay, the most seconds into a fight before its first spikes,
+# MinInterval and MaxInterval, the range its random wait between later spikes is drawn
+# from, Delay, the seconds a spot rumbles before the spike erupts, Radius, the
+# metres the spike's hit reaches around that spot, Range, how far
+# from the boss players are targeted, and LaunchSpeed, how hard a spike throws them
+# upward), and
+# BossSummoner uses BiomeObjects to pick its summons per biome and accepts
+# SummonStarLimit, the share (0-1) of the summoner's stars its summons may
+# have, rounded down (default 0.5, negative = no limit):
+#
+#   BossModifiers:
+#     BossSummoner:
+#       SelectionWeight: 10
+#       Config:
+#         BasePower: 10              # max concurrent summons
+#         PerlevelPower: 120         # seconds between summon waves
+#         BiomeObjects:
+#           Meadows: [ Greyling ]
+#           Plains: [ Goblin, GoblinShaman ]
+#         Config:
+#           SummonStarLimit: 0.5     # a 4 star summoner summons at most 2 stars
+#
+# --- ModifierGlobalSettings ---
+#   ModifierGlobalSettings:
+#     GlobalIgnorePrefabList: [ piece_TrainingDummy ]   # never roll modifiers
+#
+# The console commands sls-mod-give and sls-mod-remove add a modifier to, or
+# take one off, nearby creatures for testing.
+#################################################
+ModifiersVersion: 1
+ModifierGlobalSettings:
+  GlobalIgnorePrefabList:
+  - piece_TrainingDummy
+MajorModifiers:
+  Brutal:
+    SelectionWeight: 10
+    Config:
+      BasePower: 0.07
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  ElementalChaos:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.01
+      BasePower: 0.3
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  Fire:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.01
+      BasePower: 0.3
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  Frost:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.01
+      BasePower: 0.3
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  Poison:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.05
+      BasePower: 1
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  Lightning:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.05
+      BasePower: 0.3
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  Splitter:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.1
+      BasePower: 2
+  SoulEater:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.05
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  ResistPierce:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.02
+      BasePower: 0.5
+  ResistSlash:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.02
+      BasePower: 0.5
+  ResistBlunt:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.02
+      BasePower: 0.5
+  Reflection:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.02
+      BasePower: 0.25
+      Config:
+        ReflectedDamage: 0.75
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  Vampiric:
+    SelectionWeight: 6
+    Config:
+      PerlevelPower: 0.01
+      BasePower: 0.15
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  Shielded:
+    SelectionWeight: 5
+    Config:
+      PerlevelPower: 0.02
+      BasePower: 0.3
+      Config:
+        RegenDuration: 15
+        RegenDelay: 4
+MinorModifiers:
+  ResistFire:
+    SelectionWeight: 5
+    Config:
+      PerlevelPower: 0.02
+      BasePower: 0.5
+  ResistFrost:
+    SelectionWeight: 4
+    Config:
+      PerlevelPower: 0.02
+      BasePower: 0.5
+  ResistPoison:
+    SelectionWeight: 3
+    Config:
+      PerlevelPower: 0.02
+      BasePower: 0.5
+  ResistSpirit:
+    SelectionWeight: 2
+    Config:
+      PerlevelPower: 0.02
+      BasePower: 0.5
+  FireNova:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.1
+      BasePower: 2
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  PoisonNova:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.2
+      BasePower: 2
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  Lootbags:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.2
+      BasePower: 2
+  Alert:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.05
+      BasePower: 2
+  Big:
+    SelectionWeight: 10
+    Config:
+      BasePower: 0.3
+  Small:
+    SelectionWeight: 10
+    Config:
+      BasePower: 0.5
+      Config:
+        DamageReduction: 0.25
+        MinimumRoll: 0.3
+  Fast:
+    SelectionWeight: 10
+    Config:
+      BasePower: 0.2
+  StaminaDrain:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.1
+      BasePower: 0.1
+      Config:
+        BlockReduction: 0.25
+        ParryReduction: 0.75
+        DodgeReduction: 1
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  Evolving:
+    SelectionWeight: 5
+    Config:
+      PerlevelPower: 1
+      BasePower: 10
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  EitrDrain:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.1
+      BasePower: 0.2
+      Config:
+        BlockReduction: 0.25
+        ParryReduction: 0.75
+        DodgeReduction: 1
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+    AllowedBiomes:
+    - Mistlands
+    - AshLands
+  Stalward:
+    SelectionWeight: 6
+    Config:
+      PerlevelPower: 0.02
+      BasePower: 0.5
+      Config:
+        MaxReduction: 0.9
+  Regenerating:
+    SelectionWeight: 6
+    Config:
+      PerlevelPower: 0.002
+      BasePower: 0.01
+      Config:
+        OutOfCombatDelay: 4
+  FrostNova:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.1
+      BasePower: 2
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  LightningNova:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.1
+      BasePower: 1.8
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+BossModifiers:
+  BossSummoner:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 120
+      BasePower: 10
+      BiomeObjects:
+        Meadows:
+        - Greyling
+        BlackForest:
+        - Greydwarf_Shaman
+        Swamp:
+        - BlobElite
+        Mountain:
+        - Hatchling
+        Plains:
+        - Goblin
+        - GoblinShaman
+        - GoblinBrute
+        Mistlands:
+        - SeekerBrute
+        - Seeker
+        AshLands:
+        - Charred_Archer
+        - Charred_Melee
+      Config:
+        SummonStarLimit: 0.5
+  SoulEater:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.01
+  LifeLink:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.02
+      BasePower: 0.3
+  ResistPierce:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.02
+      BasePower: 0.25
+  Brutal:
+    SelectionWeight: 10
+    Config:
+      BasePower: 0.05
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  Stalward:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.02
+      BasePower: 0.5
+      Config:
+        MaxReduction: 0.9
+  Shielded:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.01
+      BasePower: 0.15
+      Config:
+        RegenDuration: 15
+        RegenDelay: 4
+  EarthCaller:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.05
+      BasePower: 0.5
+      Config:
+        FirstCastDelay: 5
+        MinInterval: 5
+        MaxInterval: 15
+        Delay: 0.75
+        Radius: 3.2
+        Range: 40
+        LaunchSpeed: 8
+

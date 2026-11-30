@@ -1,0 +1,60 @@
+0:
+  success: 90
+  destroy: 0
+1:
+  success: 86
+  destroy: 0
+2:
+  success: 82
+  destroy: 0
+3:
+  success: 78
+  destroy: 0
+4:
+  success: 74
+  destroy: 0
+5:
+  success: 70
+  destroy: 0
+6:
+  success: 65
+  destroy: 0
+7:
+  success: 60
+  destroy: 0
+8:
+  success: 55
+  destroy: 0
+9:
+  success: 50
+  destroy: 0
+10:
+  success: 45
+  destroy: 0
+11:
+  success: 40
+  destroy: 0
+12:
+  success: 35
+  destroy: 0
+13:
+  success: 30
+  destroy: 0
+14:
+  success: 25
+  destroy: 0
+15:
+  success: 20
+  destroy: 0
+16:
+  success: 15
+  destroy: 0
+17:
+  success: 10
+  destroy: 0
+18:
+  success: 5
+  destroy: 0
+19:
+  success: 0
+  destroy: 0

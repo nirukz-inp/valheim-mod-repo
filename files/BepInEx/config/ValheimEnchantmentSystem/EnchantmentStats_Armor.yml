@@ -1,0 +1,100 @@
+1:
+  durability_percentage: 3
+  max_hp: 1
+  hp_regen: 0.2
+2:
+  durability_percentage: 6
+  max_hp: 2
+  hp_regen: 0.4
+3:
+  durability_percentage: 9
+  max_hp: 3
+  hp_regen: 0.6
+4:
+  durability_percentage: 12
+  max_hp: 4
+  hp_regen: 0.8
+5:
+  durability_percentage: 15
+  max_hp: 5
+  hp_regen: 1
+6:
+  durability_percentage: 18
+  max_hp: 6
+  hp_regen: 1.2
+7:
+  durability_percentage: 21
+  max_hp: 7
+  hp_regen: 1.4
+8:
+  durability_percentage: 24
+  max_hp: 8
+  hp_regen: 1.6
+9:
+  durability_percentage: 27
+  max_hp: 9
+  hp_regen: 1.8
+10:
+  durability_percentage: 30
+  max_hp: 10
+  hp_regen: 2
+11:
+  durability_percentage: 30
+  armor_percentage: 0.5
+  armor: 0.5
+  max_hp: 10
+  hp_regen: 2
+12:
+  durability_percentage: 30
+  armor_percentage: 1.5
+  armor: 1.1
+  max_hp: 10
+  hp_regen: 2
+13:
+  durability_percentage: 30
+  armor_percentage: 3
+  armor: 1.8
+  max_hp: 10
+  hp_regen: 2
+14:
+  durability_percentage: 30
+  armor_percentage: 5
+  armor: 2.6
+  max_hp: 10
+  hp_regen: 2
+15:
+  durability_percentage: 30
+  armor_percentage: 7.5
+  armor: 3.5
+  max_hp: 10
+  hp_regen: 2
+16:
+  durability_percentage: 30
+  armor_percentage: 11
+  armor: 4.6
+  max_hp: 10
+  hp_regen: 2
+17:
+  durability_percentage: 30
+  armor_percentage: 15
+  armor: 5.8
+  max_hp: 10
+  hp_regen: 2
+18:
+  durability_percentage: 30
+  armor_percentage: 19.5
+  armor: 7.1
+  max_hp: 10
+  hp_regen: 2
+19:
+  durability_percentage: 30
+  armor_percentage: 24.5
+  armor: 8.5
+  max_hp: 10
+  hp_regen: 2
+20:
+  durability_percentage: 30
+  armor_percentage: 30
+  armor: 10
+  max_hp: 10
+  hp_regen: 2

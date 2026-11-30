@@ -1,0 +1,431 @@
+#################################################
+# Star Level System Expanded - Level Settings
+#
+# Controls how creature levels roll and how stats scale with them: the base
+# levelup chances, per-biome and per-creature overrides, night settings,
+# distance-from-center bonuses, and reusable level generators.
+#
+# This file is SERVER AUTHORITATIVE: the server's copy is synced to every
+# client, so edit it on the server (or hosting player). Edits apply live.
+# Levels vs stars: level 1 has no stars, level 2 = 1 star, level 3 = 2 stars.
+# Star caps: MaxLevel in the main .cfg caps creatures unless their biome sets a
+# BiomeMaxLevelOverride, and an active boss-conditional tier can raise that cap
+# (never lower it). MaxBossLevel caps bosses wherever they stand. A creature
+# entry's CreatureMaxLevelOverride beats all of these.
+#
+# --- Levelup chances ---
+# Every chance table is 'level: chance', the percent chance for a creature to
+# reach that level. Values must DECREASE as the level rises. A calculator for
+# building spreads lives at https://sls-levelspreadtool.netlify.app/
+#
+#   DefaultCreatureLevelUpChance:
+#     1: 20
+#     2: 10
+#     3: 5
+#
+# --- BiomeConfiguration ---
+# Per-biome overrides. The special 'All' biome is the baseline for every biome;
+# a specific biome's values win where they are set. Example:
+#
+#   BiomeConfiguration:
+#     All:
+#       SpawnRateModifier: 1.1          # 1.0 = no change, 2.0 = 2x spawns
+#       DistanceScaleModifier: 1.5      # how strongly distance bonuses apply here
+#       DamageReceivedModifiers:        # make everything weak to poison
+#         Poison: 1.5
+#       NightSettings:
+#         NightLevelUpChanceScaler: 1.5 # higher levels more likely at night
+#     Meadows:
+#       BiomeMaxLevelOverride: 4        # star cap inside this biome (bosses use MaxBossLevel)
+#       CreatureSpawnsDisabled: [ Troll ]
+#
+# --- Custom biomes ---
+# Biomes added by other mods, such as Expand World Data, work anywhere a biome
+# does, in every config file. Use the biome's name. Its number works too, but
+# Expand World Data can change that when its own file is reordered. A custom
+# biome with no entry uses the 'All' entry alone, unless told where else to look:
+#
+#   BiomeFallbacks:
+#     testgrove: BlackForest            # uses Black Forest's settings in every file
+#     ashforest: None                   # never borrows from another biome
+#   UseTerrainAsBiomeFallback: true     # others use the biome their terrain is built from
+#
+# A name that is not a biome in this world does nothing and is reported once when
+# the world starts. The sls-biomes command lists the biomes and where settings come from.
+#
+# --- CreatureConfiguration ---
+# Per-prefab overrides; these beat the biome values for that creature. Prefab
+# names must match exactly (find them with VNEI or the Jotunn docs).
+#
+#   CreatureConfiguration:
+#     Troll:
+#       CreatureMaxLevelOverride: 11
+#       CustomCreatureLevelUpChance: { 1: 100, 2: 50, 3: 5 }
+#       CreatureBaseValueModifiers:     # 1.0 = vanilla for base values
+#         BaseHealth: 1.05
+#       CreaturePerLevelValueModifiers: # added per level above 1 (0.05 = +5%/level)
+#         SizePerLevel: 0.05
+#       MaxSizeScale: 3                 # never more than 3x its normal size (replaces MaximumCreatureScale)
+#       RideableSizeFixes: false        # a creature with a saddle keeps the game's or its mod's own riding when scaled
+#       RequiredModifiers: { Fire: Major }
+#
+# --- Boss per-level health and damage ---
+# For anything the game counts as a boss, BossEnemyHealthMultiplier and
+# BossEnemyDamageMultiplier in the main .cfg replace the biome's HealthPerLevel
+# and DamagePerLevel, the same way a boss levelup curve outranks a biome one.
+# A CreatureConfiguration entry naming that boss still wins over both.
+#
+# --- DistanceLevelBonus ---
+# Extra levelup chance by distance (metres) from the world center or starter
+# temple (see DistanceBonusIsFromStarterTemple in the main .cfg). Each band's
+# table is ADDED to the base chances once a spawn is past that distance;
+# EnableDistanceLevelBonus and EnableDistanceLevelScalingBonus in the main .cfg
+# both have to be on for these to count, and the second ships off.
+#
+#   DistanceLevelBonus:
+#     1250: { 1: 25, 2: 15 }
+#     5000: { 1: 45, 2: 25, 3: 10 }
+#
+# --- Level generators ---
+# Instead of hand-writing chance tables, generators expand a Min/Max level plus
+# a curve style (Linear, Exponential, Gaussian, Table) into a table at load.
+# Name them in CustomLevelupGenerators, then reference them anywhere a
+# LevelupGeneratorRefs list exists (defaults, biomes, creatures, raids,
+# nemesis spawns). When present, the generated curve REPLACES that section's
+# chance table.
+#
+#   CustomLevelupGenerators:
+#     late_game:
+#     - MinLevel: 1
+#       MaxLevel: 25
+#       LevelUpChance: 0.35             # authored as a 0-1 fraction
+#       LevelupCalculationStyle: Gaussian
+#       GaussianOffset: 0.25
+#       NightMultiplier: 1.5            # scales these chances at night only (1 = no change)
+#   DefaultLevelupGeneratorRefs: [ late_game ]
+#
+# --- Boss levels ---
+# BossLevelupGenerators (and BossLevelupGeneratorRefs) do the same for anything the game
+# counts as a boss, filling BossCreatureLevelUpChance on load. A boss curve outranks the
+# default, conditional and biome chances wherever a boss stands; a creature entry naming
+# that boss still wins. Leave them out and bosses roll from the same chances as everything
+# else. Either way MaxBossLevel caps them.
+#
+#   BossLevelupGenerators:
+#   - MinLevel: 1
+#     MaxLevel: 11
+#     LevelUpChance: 0.3
+#     LevelupCalculationStyle: Gaussian
+#
+# --- Table calculation style ---
+# Linear/Exponential/Gaussian compute a curve from LevelUpChance; Table instead
+# reads a hand-written table from LevelupChanceTablesBySpan and moves it onto
+# the generator's own MinLevel..MaxLevel range. LevelUpChance and GaussianOffset
+# are not used by Table.
+#
+# The values work like DefaultCreatureLevelUpChance: each one is the % chance to
+# roll PAST that level, so they must go down from one level to the next. A
+# value at or above the one before it means that level can never be rolled.
+#
+# LevelupChanceTablesBySpan is keyed by SPAN, the number of levels the generator
+# covers (MaxLevel - MinLevel + 1), not by absolute level. Inside a table, key 1
+# is the generator's MinLevel, key 2 is MinLevel + 1, and so on. That lets many
+# generators with different ranges (e.g. one per biome, each shifted further
+# out) share one table as long as they cover the same number of levels.
+# Every span you use needs keys 1..span. A generator whose span has no table
+# uses the Exponential curve (from its LevelUpChance) and logs one warning.
+# Raid and nemesis generators using Table read their tables from this file too.
+#
+# BossLevelupChanceTablesBySpan is the same thing for boss curves only. A Table
+# generator in BossLevelupGenerators or BossLevelupGeneratorRefs looks there first
+# and falls back to LevelupChanceTablesBySpan for a span with no entry, so bosses
+# can have their own chances at the same length as any other curve.
+#
+#   LevelupChanceTablesBySpan:
+#     4: { 1: 30, 2: 15,   3: 5,      4: 0.01 }
+#     5: { 1: 30, 2: 16,   3: 6.8333, 4: 2.5,  5: 0.01 }
+#     6: { 1: 30, 2: 17.5, 3: 8.5,    4: 3.0,  5: 1.0, 6: 0.01 }
+#
+#   BossLevelupChanceTablesBySpan:
+#     4: { 1: 60, 2: 35, 3: 10, 4: 0.01 }
+#
+#   CustomLevelupGenerators:
+#     late_game:
+#     - MinLevel: 3            # levels 3..8 = 6 levels, so this uses table 6:
+#       MaxLevel: 8            # 30% roll past level 3, 17.5% past level 4, ...
+#       LevelupCalculationStyle: Table
+#
+# The tables shipped in the default file are examples; no default generator
+# uses them. The quick configure panel can also edit the table for its default
+# generator, and the boss curve's own table.
+#
+# --- Boss-conditional levelup chances ---
+# With EnableConditionalCreatureLevelupChance on, older biomes get harder as
+# world bosses fall, working from your own settings. ConditionalBossKeyOrder
+# lists boss keys from earliest to latest progression, and the latest defeated
+# one counts. Changes apply as soon as a boss key is set or removed.
+#
+# A biome earns one difficulty increase per boss from its own on, less
+# ConditionalBiomeDelay: at 1, the Elder raises the Meadows but not the Black
+# Forest; at 0, Eikthyr raises the Meadows. ConditionalDifficultyIncreases is
+# the most a biome can get. Every increase gives the biome ConditionalIncreaseBonus
+# once more:
+#
+#   ConditionalIncreaseBonus:
+#     ExtraStars: 1          # stars added to the biome's cap, never past MaxLevel;
+#                            # -1 = equal steps reaching MaxLevel with the last boss
+#     ChanceIncrease: 0.1    # level chances x1.1 after one increase, x1.2 after two
+#     LevelBonus:            # % added to the chance to roll past each level,
+#       1: 2                 # like a DistanceLevelBonus ring
+#       2: 1
+#       3: 0.5
+#
+# One raise per biome when its own boss falls: ConditionalBiomeDelay: 0 and
+# ConditionalDifficultyIncreases: 1. A rising tide, where every boss raises its
+# own biome and all those before it: ConditionalBiomeDelay: 0 and
+# ConditionalDifficultyIncreases: 8. A biome with no cap of its own, or one already
+# at or above MaxLevel, keeps its cap. A creature entry with its own curve still
+# wins, and bosses keep MaxBossLevel. 'sls-boss-scaling' in the console shows what
+# each biome has, and the quick configure panel's Level Scaling page previews it.
+#
+# ConditionalCreatureLevelupChance can set fixed levels for a boss and biome
+# instead: defeated-boss global key -> biome -> generator, with 'All' as that
+# entry's fallback biome. The latest defeated key that has an entry applies, and
+# the order of entries in the file does not matter. Those replace the biome's own
+# curve AND its minimum level, and their MaxLevel can raise the biome's cap, even
+# past MaxLevel.
+#
+#   ConditionalBossKeyOrder:
+#   - defeated_eikthyr
+#   - defeated_gdking
+#   - defeated_bonemass
+#   - defeated_dragon
+#   - defeated_goblinking
+#   - defeated_queen
+#   - defeated_fader
+#   - defeated_frozenking_p3
+#
+# Add modded boss keys where they fall in your progression. An entry whose key
+# is not listed only applies while no listed key is defeated (a warning names
+# it at load). Leaving the list out uses the vanilla order above.
+#################################################
+CustomLevelupGenerators:
+  early_game:
+  - MaxLevel: 6
+    MinLevel: 0
+    LevelUpChance: 0.2
+    LevelupCalculationStyle: Exponential
+  late_game:
+  - MaxLevel: 25
+    LevelUpChance: 0.35
+    LevelupCalculationStyle: Gaussian
+    GaussianOffset: 0.25
+BiomeConfiguration:
+  All:
+    DistanceScaleModifier: 1.5
+    SpawnRateModifier: 1.1
+    DamageReceivedModifiers:
+      Poison: 1.5
+    NightSettings:
+      NightLevelUpChanceScaler: 1.5
+      CreatureSpawnsDisabled: []
+  Meadows:
+    BiomeMaxLevelOverride: 2
+  BlackForest:
+    BiomeMaxLevelOverride: 2
+  Swamp:
+    BiomeMaxLevelOverride: 4
+  Mountain:
+    BiomeMaxLevelOverride: 5
+  Plains:
+    BiomeMaxLevelOverride: 7
+  Mistlands:
+    BiomeMaxLevelOverride: 8
+  AshLands:
+    BiomeMaxLevelOverride: 10
+    DistanceScaleModifier: 0.5
+  DeepNorth:
+    BiomeMaxLevelOverride: 10
+    DistanceScaleModifier: 0.5
+CreatureConfiguration:
+  piece_TrainingDummy:
+    CustomCreatureLevelUpChance:
+      1: 100
+      2: 100
+      3: 0
+    CreatureMaxLevelOverride: 11
+    CreatureBaseValueModifiers:
+      BaseHealth: 1.05
+      BaseDamage: 0.95
+      Speed: 1.05
+      Size: 1.05
+      AttackSpeed: 1.05
+    CreaturePerLevelValueModifiers:
+      HealthPerLevel: 0.3
+      DamagePerLevel: 0.05
+      SizePerLevel: 0.005
+  Troll:
+    CreaturePerLevelValueModifiers:
+      SizePerLevel: 0.05
+  Bjorn:
+    CreaturePerLevelValueModifiers:
+      SizePerLevel: 0.05
+  GoblinBruteBros: {}
+  GoblinShaman_Hildir: {}
+  GoblinBrute_Hildir: {}
+  Skeleton_Hildir: {}
+  Fenring_Cultist_Hildir: {}
+  Charred_Melee_Dyrnwyn: {}
+DefaultCreatureLevelUpChance:
+  1: 20
+  2: 10
+  3: 4.8377
+  4: 2.3403
+  5: 1.1322
+  6: 0.5477
+  7: 0.265
+  8: 0.1282
+  9: 0.062
+  10: 0.03
+  11: 0
+EnableDistanceLevelBonus: true
+DistanceLevelBonus:
+  750:
+    1: 15
+    2: 5
+    3: 1
+  1200:
+    1: 18
+    2: 7
+    3: 1.5
+    4: 0.5
+  2000:
+    1: 24
+    2: 10
+    3: 3
+    4: 1
+    5: 0.5
+  3000:
+    1: 32
+    2: 16
+    3: 8
+    4: 4
+    5: 2
+    6: 1
+  4000:
+    1: 40
+    2: 25
+    3: 12
+    4: 6
+    5: 3
+    6: 2
+    7: 1
+    8: 0.5
+  5000:
+    1: 50
+    2: 35
+    3: 18
+    4: 9
+    5: 6
+    6: 3
+    7: 2
+    8: 1
+    9: 0.5
+    10: 0.25
+  6000:
+    1: 60
+    2: 40
+    3: 20
+    4: 10
+    5: 8
+    6: 6
+    7: 4
+    8: 2
+    9: 1
+    10: 0.5
+    11: 0.25
+    12: 0.12
+  7000:
+    1: 70
+    2: 50
+    3: 25
+    4: 12
+    5: 10
+    6: 8
+    7: 6
+    8: 4
+    9: 2
+    10: 1
+    11: 0.5
+    12: 0.25
+    13: 0.12
+    14: 0.06
+  8000:
+    1: 80
+    2: 60
+    3: 40
+    4: 20
+    5: 15
+    6: 12
+    7: 10
+    8: 8
+    9: 6
+    10: 4
+    11: 2
+    12: 1
+    13: 0.5
+    14: 0.25
+    15: 0.12
+    16: 0.06
+  9100:
+    1: 100
+    2: 80
+    3: 60
+    4: 40
+    5: 30
+    6: 20
+    7: 16
+    8: 14
+    9: 12
+    10: 10
+    11: 8
+    12: 4
+    13: 2
+    14: 1
+    15: 0.5
+    16: 0.25
+    17: 0.12
+    18: 0.06
+ConditionalIncreaseBonus:
+  ExtraStars: -1
+  ChanceIncrease: 0.43
+ConditionalCreatureLevelupChance: {}
+ConditionalBossKeyOrder:
+- defeated_eikthyr
+- defeated_gdking
+- defeated_bonemass
+- defeated_dragon
+- defeated_goblinking
+- defeated_queen
+- defeated_fader
+- defeated_frozenking_p3
+LevelupChanceTablesBySpan:
+  4:
+    1: 30
+    2: 15
+    3: 5
+    4: 0.01
+  5:
+    1: 30
+    2: 16
+    3: 6.8333
+    4: 2.5
+    5: 0.01
+  6:
+    1: 30
+    2: 17.5
+    3: 8.5
+    4: 3
+    5: 1
+    6: 0.01
+

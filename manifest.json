@@ -1,7 +1,22 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-11-30T07:25:48.1819238Z",
+  "generatedAt": "2026-11-30T11:26:13.1092048Z",
   "files": [
+    {
+      "path": "BepInEx/config/aedenthorn.CraftFromContainers.cfg",
+      "sha256": "394f24c9edd0fadbb9c264ddffa562eb04f3e115240b5dbdb21f9abc607f9f82",
+      "size": 4439
+    },
+    {
+      "path": "BepInEx/config/AlmanacClasses/Experience/ExperienceMap.yml",
+      "sha256": "dbbdaac6c9c131faf54ebfe275203d272aa179eb3a703cf2c8d68ef19059a238",
+      "size": 4801
+    },
+    {
+      "path": "BepInEx/config/AlmanacClasses/Experience/StaticExperienceMap.yml",
+      "sha256": "da171a34af0c6b14ff6b44130338043ded79fdf2509f607124a22badae26c405",
+      "size": 4299
+    },
     {
       "path": "BepInEx/config/Azumatt.AzuCraftyBoxes.cfg",
       "sha256": "ba0e7f0361d7828c975b5f558a5710e284042f34b7b9640944523fc35a8dd1c4",
@@ -19,7 +34,7 @@
     },
     {
       "path": "BepInEx/config/EpicLoot/autoadd-state.json",
-      "sha256": "90af8f6730e7c7eb8f2516c31af8d8cae825f851475e0a1528caed28160e921e",
+      "sha256": "a43588d8d789e52918e86d7c0fdae83d2f1a8180a8db6115f0ba7ef9751670a3",
       "size": 89
     },
     {
@@ -104,13 +119,23 @@
     },
     {
       "path": "BepInEx/config/EpicLoot/creaturesorter-report.txt",
-      "sha256": "89c841c6ed1c66656c8122f4744ee06358f141bbd6ef29880cd00da7bae7d507",
+      "sha256": "aca0ec6c5b8e6b9f6b090ba4cbabd7c702ea122dda925c1418699a2de30aff29",
       "size": 19071
+    },
+    {
+      "path": "BepInEx/config/kg.ValheimEnchantmentSystem.cfg",
+      "sha256": "cea35a5e2ed46862aa9dbdd4f66ad07c5b4bc20fdfb7d058346c7fe041c1c34b",
+      "size": 24650
     },
     {
       "path": "BepInEx/config/local.valheim.azucraftyboxesbuildingonly.cfg",
       "sha256": "74ee786fe096f546a516fe9a039cc7d52367aa34860c497b80906c5b29a52c3a",
       "size": 2316
+    },
+    {
+      "path": "BepInEx/config/MidnightsFX.StarLevelSystem.cfg",
+      "sha256": "df10a63072d60f3fe7b3e1f40ddf2512ef6359158126327ef995b500371bc33b",
+      "size": 48298
     },
     {
       "path": "BepInEx/config/randyknapp.mods.epicloot.cfg",
@@ -126,6 +151,266 @@
       "path": "BepInEx/config/reef.characters.cfg",
       "sha256": "07ab2024b9bf94f04b44f3e04bdc3ae402b3f3fd30628dbc1467bdb545fd7b0a",
       "size": 2075
+    },
+    {
+      "path": "BepInEx/config/RustyMods.AlmanacClasses.cfg",
+      "sha256": "2bd0e3c035665f61c6f1ef19217d91f5d252cb07059703be469d377d092ce0f8",
+      "size": 56594
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/ColorSettings.yaml",
+      "sha256": "3cc7a06dd5c5f53ccd74c1445815f249109a2555b7588d16a6af80c3800df42e",
+      "size": 40764
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/LevelSettings.yaml",
+      "sha256": "5e2a00b888eb2cb2fe43bb5bfbf5e5408c2244079f47eecb079939d017e964d1",
+      "size": 13976
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Bulgarian.json",
+      "sha256": "36d80ee07ca3b9c005525c295ea1f5fc6d38c0afe46eab81452d7ff74c71cd4c",
+      "size": 112414
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Chinese.json",
+      "sha256": "8da1dd4f7ea8458b2e8b5d5d50e272e22a5f0782c6fdaff00c3a48753479b710",
+      "size": 68778
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Chinese_Trad.json",
+      "sha256": "7610d000af0f8cae195ad385faebededfa5b9550fe498300e4127271e0f09b4c",
+      "size": 68666
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Croatian.json",
+      "sha256": "8a2586039ee17f52218c1f3b2e594567209c6398b98ba3d5a19535983c32239c",
+      "size": 73328
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Czech.json",
+      "sha256": "fb8f204392424ec4bdcf2f6353b8833d11dfe592b7b062454d540f0a255c2329",
+      "size": 76114
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Danish.json",
+      "sha256": "99f88b52741e0a99a49006c9ead419aa2c17abdf842526fb479e7b1bc78dbf90",
+      "size": 73160
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Dutch.json",
+      "sha256": "5a966145a588125640aa0031b1030d3ac8aaf60005a144383d84d64d11ec0127",
+      "size": 74764
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/English.json",
+      "sha256": "726beefb86907e3822c7f02fce6ab3a3762a4cda9c6ce6195fbbe1a8e033e1a3",
+      "size": 68999
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Finnish.json",
+      "sha256": "cc2b451d7076266eb1633079cce294d8bc3b726ccad4162260582661361f4daa",
+      "size": 78002
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/French.json",
+      "sha256": "3a5f6fe0cc9c24cf7d0418a797c21e0400236efb72d35d15c7f9d47022cfc50b",
+      "size": 80200
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Georgian.json",
+      "sha256": "06d1eea19465164b2c54da3af6050298d1770f37809d40cde0be82c035e5dfc4",
+      "size": 155126
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/German.json",
+      "sha256": "57db51d6a650708c94697e700dd0edb1338f43b6423970ecbc4fba5814f0f78b",
+      "size": 77337
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Greek.json",
+      "sha256": "756df992dd069479de0a61dd816d3f66c2162d7f884bc291afaf9acc49af35ec",
+      "size": 123141
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Hindi.json",
+      "sha256": "d58ca22907859404c35f751aee9d2168753621acc06849f6967befbf7cf5c9c2",
+      "size": 139953
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Hungarian.json",
+      "sha256": "7db2c1ed0999b492a443319f22b98e3c7fb3666d69ef33e91523ba51c59c6729",
+      "size": 81099
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Icelandic.json",
+      "sha256": "4af8d3fe09ed5e9a01b7d8c7effc655e849c6d0b1dd3bc0782a99e0ad06e9a0a",
+      "size": 76902
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Italian.json",
+      "sha256": "6f85952cd92f985a6463cfd475c718c0ba03abd4aa93ee93b5e30bc9d42ccadd",
+      "size": 77789
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Japanese.json",
+      "sha256": "58fde211e45ff58671a410315dd5440ed76c9feb7745b9f499f3e4e5a1fb3b1f",
+      "size": 88332
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Korean.json",
+      "sha256": "63b6ff433d20d30eb38a9fb0860a86013e622e60c2f0ecd654d699f8f6e1787e",
+      "size": 81897
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Latvian.json",
+      "sha256": "c8d4ad1d9b83f6c6db2473c8369830da02d5bb0d04bad6a1f6925fb67ab268a9",
+      "size": 77322
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Lithuanian.json",
+      "sha256": "f80b5f94c85cbbccf6eaf093fc2c5c9c93b9391269380ccf32ff573e6122c591",
+      "size": 77553
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Macedonian.json",
+      "sha256": "1c03f1e514b44bea5c1a232cf7b895a4da36051e7a5595b291d673cbe695537d",
+      "size": 113679
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Norwegian.json",
+      "sha256": "438aec558449cda2b24b0e8c2598290fec6bcb0fdcd52b60ba8d8b5f20f8d669",
+      "size": 72635
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Polish.json",
+      "sha256": "f3510b2033f13127b0b329fac72d671385faa33926872183f83059b8946b38a3",
+      "size": 76916
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Portuguese_Brazilian.json",
+      "sha256": "fa3dd2f029ebad4e79a449f317c1a04c27008bfcf7cf34610d20fcd77d934e9d",
+      "size": 76717
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Portuguese_European.json",
+      "sha256": "0a0a5c6776122f83afd6bbe8ef2c1e2500336dd88e7afde5867e410ad062cb8a",
+      "size": 77913
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Romanian.json",
+      "sha256": "57747dddd77b1fc81e698a5ec473752154f19b1d7bc6b5ac5080e1f37f609ee4",
+      "size": 78108
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Russian.json",
+      "sha256": "698acea4776e9865713e2656f7799d2a6a836a5124d05eed3e1b0264efbf3e44",
+      "size": 111052
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Serbian.json",
+      "sha256": "dc6df14e1f4f8e766fa0cb6d82747956535309d75829d1e650bf100ec50b69ff",
+      "size": 72634
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Slovak.json",
+      "sha256": "5948a9fc57f2ceb84b842654228414dfaf929b35cd9923cf37567a67f18ef9c4",
+      "size": 75853
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Spanish.json",
+      "sha256": "c137c78265092b1a3e2ae35b2db1ff0c5a6787cdda33c79b41120e516b125bd1",
+      "size": 78237
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Swedish.json",
+      "sha256": "db4e4ddc26b3f98cad5181729e0f4e002d119567cad97bf59c0e23b0cb564c8e",
+      "size": 73712
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Thai.json",
+      "sha256": "d5903c35558c86cdd52e54225634161f435e824da61ce1741bc214450e038fdc",
+      "size": 137680
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Turkish.json",
+      "sha256": "d49c7d695361cf8eb6d810687c9bb9f65e47b6aaf9e67034dd2690a37377bd43",
+      "size": 78448
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Ukrainian.json",
+      "sha256": "34753e443467c3655bf3d08d9ad6e19c98c4b9ed3ffdbb8cefbedbed4838b9da",
+      "size": 107460
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/localizations/Vietnamese.json",
+      "sha256": "be90c2249068b5e794c055ab8cbee545f9ef744d4ec9ee1d0fc6c015404457fc",
+      "size": 87674
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/LocationResetSettings.yaml",
+      "sha256": "e48269cd15648ab750ee5a8ac88999362172b931c4922b799a8820cf662e0181",
+      "size": 21560
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/LootSettings.yaml",
+      "sha256": "3bbb3fb513a6a3ead234ec75187ea85741ec695fa880b214856975f3830227a5",
+      "size": 4546
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/Modifiers.yaml",
+      "sha256": "0c4a81303e8e3fd1a6a1308ecef8570514672df4ef2a18a19b2f2bffaeb73771",
+      "size": 11556
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/NemesisSettings.yaml",
+      "sha256": "137717d1cade13b9a309b3eb49a399695517e566933f5f3c690607eefae869bd",
+      "size": 29831
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/RaidSettings.yaml",
+      "sha256": "0e509069d711732683e463971e8a85c01f8cccd17b35946a2634def3a9ef129b",
+      "size": 18350
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/SavedData/ServerRaidSavedData.Dedicated-b7927089.yaml",
+      "sha256": "53a469c5f195629e6c68a3f8880d81ef5bb9068d59de2be3e0637a9786cc5654",
+      "size": 98
+    },
+    {
+      "path": "BepInEx/config/ValheimEnchantmentSystem/EnchantmentChances_Armor.yml",
+      "sha256": "2d25e4c11d6371ce380397e12a03e24ab2c9a8b099e999ea8a68356598a33f4d",
+      "size": 608
+    },
+    {
+      "path": "BepInEx/config/ValheimEnchantmentSystem/EnchantmentChances_Weapons.yml",
+      "sha256": "732e60264ae84c8267c16da6f8571aee09622011e14d69155d91948b67fcdf94",
+      "size": 608
+    },
+    {
+      "path": "BepInEx/config/ValheimEnchantmentSystem/EnchantmentColors.yml",
+      "sha256": "c1e525d834266e486f0c22488a674dec2ed3a13f3d3bcaa63b152219a21dd932",
+      "size": 531
+    },
+    {
+      "path": "BepInEx/config/ValheimEnchantmentSystem/EnchantmentReqs.yml",
+      "sha256": "9fef95a69ef5b746b66c6025b5ccad7440938e5b6ae2e446f29d39e149c672db",
+      "size": 3576
+    },
+    {
+      "path": "BepInEx/config/ValheimEnchantmentSystem/EnchantmentStats_Armor.yml",
+      "sha256": "e8082db55c19112c6758b074dda0b138a283468bd066ef08dfc8df9518e041ef",
+      "size": 1639
+    },
+    {
+      "path": "BepInEx/config/ValheimEnchantmentSystem/EnchantmentStats_Weapons.yml",
+      "sha256": "ce7a2eb9ed0aa6ffb09d4f4b4c750527a1ba791a2b4df631f49578382e569cb8",
+      "size": 587
+    },
+    {
+      "path": "BepInEx/config/ValheimEnchantmentSystem/resourcemap.yml",
+      "sha256": "c78acfa7ae33d431dd69b47a23206ab343c19d3a360391426643c6da6f141358",
+      "size": 2680
     },
     {
       "path": "BepInEx/core/0Harmony.dll",
@@ -218,64 +503,54 @@
       "size": 78973
     },
     {
-      "path": "BepInEx/plugins/Azumatt-AzuCraftyBoxes/AzuCraftyBoxes.dll",
-      "sha256": "ddd6a5bac7f6d41a46eddf06b62ae41b68704a210e8f45b31e496cd5245bb8a2",
-      "size": 2282496
+      "path": "BepInEx/plugins/Cygan-AlmanacClassSystem/AlmanacClasses.dll",
+      "sha256": "e680979aadd522c48f5bcb23c35b02a48e74304885f6b46020842cc2d12ff63e",
+      "size": 18392576
     },
     {
-      "path": "BepInEx/plugins/Azumatt-AzuCraftyBoxes/CHANGELOG.md",
-      "sha256": "530b68dbfe50c22c68f3555e93a92c8017c8e4a1c9b7fb9c11e0a513449ce049",
-      "size": 64681
+      "path": "BepInEx/plugins/Cygan-AlmanacClassSystem/CHANGELOG.md",
+      "sha256": "7b766961704f004b2db1e87f9d600c9c53e3064ff3f351e81d42ec6291911ce0",
+      "size": 4622
     },
     {
-      "path": "BepInEx/plugins/Azumatt-AzuCraftyBoxes/icon.png",
-      "sha256": "b22594a12dfc83825475ef9dcd2fa7e1d71f823edae5edf4b1e45deb9222fe22",
-      "size": 65420
+      "path": "BepInEx/plugins/Cygan-AlmanacClassSystem/icon.png",
+      "sha256": "4182eeb6c4e096804205154559685976d5d11df964b1f265c3a3543b35e4047c",
+      "size": 57964
     },
     {
-      "path": "BepInEx/plugins/Azumatt-AzuCraftyBoxes/manifest.json",
-      "sha256": "cb22bd5170a4b974fe9cd46961c2d9a82b296fe19ef699dc964c771e6dd92a21",
-      "size": 418
+      "path": "BepInEx/plugins/Cygan-AlmanacClassSystem/manifest.json",
+      "sha256": "1dfcc893576f9283ee2e83368592904d3eef8a9ee2fc3960df5df24fc9d61b15",
+      "size": 356
     },
     {
-      "path": "BepInEx/plugins/Azumatt-AzuCraftyBoxes/README.md",
-      "sha256": "9342c128a22d9ac2a40def643e3e31269ca812aa973b638abb1512ac90572047",
-      "size": 16544
+      "path": "BepInEx/plugins/Cygan-AlmanacClassSystem/README.md",
+      "sha256": "ea5f24a15a8edb1444dae31305db9e3a0824e169c77b284e47d1cecfcf271526",
+      "size": 20293
     },
     {
-      "path": "BepInEx/plugins/L4zerShark_Team-AzuCraftyBoxesBuildingOnly/AzuCraftyBoxesBuildingOnly/AzuCraftyBoxesBuildingOnly.dll",
-      "sha256": "b5cd3bc02a2297983065805bfa9c07a998729cf7f6e27863feb2421640b13034",
-      "size": 79872
+      "path": "BepInEx/plugins/MidnightMods-StarLevelSystem/CHANGELOG.md",
+      "sha256": "911bd43d67c3e105cd3a4e7a20ae81555cc9ce5c7d8d14dad94bd73faf72778c",
+      "size": 68135
     },
     {
-      "path": "BepInEx/plugins/L4zerShark_Team-AzuCraftyBoxesBuildingOnly/CHANGELOG.md",
-      "sha256": "fccc936deb252a37e702629775026625763a56c5291dc3abc1c260a620a55ed2",
-      "size": 11124
+      "path": "BepInEx/plugins/MidnightMods-StarLevelSystem/icon.png",
+      "sha256": "2186293e8398e24f2db56c8f781ac38fac6de2b923e82d04889d6e0c569dda3b",
+      "size": 94056
     },
     {
-      "path": "BepInEx/plugins/L4zerShark_Team-AzuCraftyBoxesBuildingOnly/CONFIG_REFERENCE.md",
-      "sha256": "d9f0359a96194e9071a81e4d04a22b5fec9c60ee606298b3ec637651eb9b3aad",
-      "size": 8121
+      "path": "BepInEx/plugins/MidnightMods-StarLevelSystem/manifest.json",
+      "sha256": "48dc71af91cdd5ed019c8604850bf736d90a3847e17cedf842e130502c8fc083",
+      "size": 324
     },
     {
-      "path": "BepInEx/plugins/L4zerShark_Team-AzuCraftyBoxesBuildingOnly/icon.png",
-      "sha256": "1eea4585bd658eeb787e3e59d4ec85073ce743ae3ed9404c5dc5853f074c1f52",
-      "size": 4307
+      "path": "BepInEx/plugins/MidnightMods-StarLevelSystem/README.md",
+      "sha256": "7fe83b753e9f5dccfd0c48dfaf68302787ce7192c43ac550632f0eb769724102",
+      "size": 24500
     },
     {
-      "path": "BepInEx/plugins/L4zerShark_Team-AzuCraftyBoxesBuildingOnly/LICENSE",
-      "sha256": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685",
-      "size": 1056
-    },
-    {
-      "path": "BepInEx/plugins/L4zerShark_Team-AzuCraftyBoxesBuildingOnly/manifest.json",
-      "sha256": "b5bd2a08749b5d39f6926c0bbf20655b977f63d2c7d819750c27a7511c0f19af",
-      "size": 473
-    },
-    {
-      "path": "BepInEx/plugins/L4zerShark_Team-AzuCraftyBoxesBuildingOnly/README.md",
-      "sha256": "a5e72264f5fa086493287c88fdb7a254b1cfb04ef5ae7871c1567466a28b31b4",
-      "size": 3751
+      "path": "BepInEx/plugins/MidnightMods-StarLevelSystem/StarLevelSystem.dll",
+      "sha256": "13cb72041295d5739405f8701b87c80ffaf9e8f3640f2d02198d6aec19c82f41",
+      "size": 6026752
     },
     {
       "path": "BepInEx/plugins/RandyKnapp-EpicLoot/CHANGELOG.md",
@@ -358,54 +633,59 @@
       "size": 35840
     },
     {
-      "path": "BepInEx/plugins/Smoothbrain-CreatureLevelAndLootControl/CreatureLevelControl.dll",
-      "sha256": "601739b998f956bc49a871a4b0c7761e1f6389e5f8604d3234868f9e92d2761e",
-      "size": 1000960
+      "path": "BepInEx/plugins/sighsorry-Valheim_Enchantment_System/CHANGELOG.md",
+      "sha256": "2ca7841bfe142cbc8d4069eab2b267dd466ec033496cfe0adc34e6f1d2e34657",
+      "size": 15254
     },
     {
-      "path": "BepInEx/plugins/Smoothbrain-CreatureLevelAndLootControl/icon.png",
-      "sha256": "f145b299bd370516804b77780bf1dbd0b03d26054cca3f2853fcf87aecefd370",
-      "size": 123698
+      "path": "BepInEx/plugins/sighsorry-Valheim_Enchantment_System/icon.png",
+      "sha256": "c8ff7efcfa16f6130a79b235f9de0a107b6cb4abcf082bf824f02ca8e75696a7",
+      "size": 22466
     },
     {
-      "path": "BepInEx/plugins/Smoothbrain-CreatureLevelAndLootControl/LanguageFiles.zip",
-      "sha256": "b715e645aeaa7ef4346488e4edd7ce50f5969086950e8486b5cc08cc0d585362",
-      "size": 19462
+      "path": "BepInEx/plugins/sighsorry-Valheim_Enchantment_System/kg.ValheimEnchantmentSystem.dll",
+      "sha256": "312cbca909f1a5e151f624333895f73ded2040cea439613863b133a376c8e9d7",
+      "size": 7627776
     },
     {
-      "path": "BepInEx/plugins/Smoothbrain-CreatureLevelAndLootControl/manifest.json",
-      "sha256": "dd997b2e882294a0517fa79a6e31bf42bb245b34954c12c1f5064344d91dec7a",
-      "size": 254
+      "path": "BepInEx/plugins/sighsorry-Valheim_Enchantment_System/kg.ValheimEnchantmentSystem.English.yml",
+      "sha256": "f0083c13206753b6d6cc86ed2bb0b38e3fd30ffcba53435b99a98e20c5b66e18",
+      "size": 6666
     },
     {
-      "path": "BepInEx/plugins/Smoothbrain-CreatureLevelAndLootControl/README.md",
-      "sha256": "3ae43c573857316e2d8ca97744c51ebf221c4451b1f3dc8aa1ca76d14481dbb6",
-      "size": 6525
+      "path": "BepInEx/plugins/sighsorry-Valheim_Enchantment_System/manifest.json",
+      "sha256": "a6e85bf53bfbc5585a441bc9a03ae41cee6c5a430a04c28cc9e87d58acb7b8fa",
+      "size": 296
     },
     {
-      "path": "BepInEx/plugins/SonsOfRagnarok-CreatureLevelAndLootControl_Polish_Translation/CHANGELOG.md",
-      "sha256": "bddee92db1c4df6bf162de53241c0cc80d69c5c86c6a0fe7733acf13bbeb7008",
-      "size": 123
+      "path": "BepInEx/plugins/sighsorry-Valheim_Enchantment_System/README.md",
+      "sha256": "59f7dfa8873a5cab217a5ce15c9dc5c999de1e0f45a90d285d866a7aea542914",
+      "size": 331
     },
     {
-      "path": "BepInEx/plugins/SonsOfRagnarok-CreatureLevelAndLootControl_Polish_Translation/icon.png",
-      "sha256": "136cc36566e3fd8e44c9d7637a5e0d39e2e45b0a9ea4864bf2a33b71e5e47037",
-      "size": 121906
+      "path": "BepInEx/plugins/UnderHeiz-CraftFromContainers/CHANGELOG.md",
+      "sha256": "5cc0227177172fdb527f19d0a3ca819f445007ef0824bdf449d3c9d2dff084be",
+      "size": 5024
     },
     {
-      "path": "BepInEx/plugins/SonsOfRagnarok-CreatureLevelAndLootControl_Polish_Translation/manifest.json",
-      "sha256": "75622546e29d350102fa0c9b01f6e142932590583a859b8e64368a3e671e3fc0",
-      "size": 353
+      "path": "BepInEx/plugins/UnderHeiz-CraftFromContainers/CraftFromContainers.dll",
+      "sha256": "7b7edd90d44542bcdd29de3c7ca69d4a1c40bba576b361d3ab005f5500a3fcdd",
+      "size": 44032
     },
     {
-      "path": "BepInEx/plugins/SonsOfRagnarok-CreatureLevelAndLootControl_Polish_Translation/Polish.yml",
-      "sha256": "2471826ac1da8a68811c30382e66b722eab8a67aa5335017c803bbc88c16ac6e",
-      "size": 14344
+      "path": "BepInEx/plugins/UnderHeiz-CraftFromContainers/icon.png",
+      "sha256": "4a6b949a20a9fab02b7c6210fd09d10512ad6943e3619f7aa685b527146493c5",
+      "size": 64215
     },
     {
-      "path": "BepInEx/plugins/SonsOfRagnarok-CreatureLevelAndLootControl_Polish_Translation/README.md",
-      "sha256": "0d7532d8aeea4370d9c1e686413b6f74769df06a9ace2e4264bf0026918f03aa",
-      "size": 575
+      "path": "BepInEx/plugins/UnderHeiz-CraftFromContainers/manifest.json",
+      "sha256": "6d635177f3e8d5eef58504ecf027d0a4d444fc35e1ac1a05c4ad22c77771dccc",
+      "size": 307
+    },
+    {
+      "path": "BepInEx/plugins/UnderHeiz-CraftFromContainers/README.md",
+      "sha256": "37dcd56329a2f4e958a89cbc28dd4a02dae68875483b4c7e68001a759a7df78d",
+      "size": 3905
     },
     {
       "path": "BepInEx/plugins/ValheimModding-Jotunn/CHANGELOG.md",
@@ -476,6 +756,36 @@
       "path": "BepInEx/plugins/ValheimModding-JsonDotNET/README.md",
       "sha256": "4cfeead123377d17f8d13a1530631a566bb64de842d0cff7655f6b3afd74e039",
       "size": 1182
+    },
+    {
+      "path": "BepInEx/plugins/ValheimModding-YamlDotNet/icon.png",
+      "sha256": "0849cc8ba477d0934878222c8fb20866fbac3e6504643bc26045eb081a5fe305",
+      "size": 9671
+    },
+    {
+      "path": "BepInEx/plugins/ValheimModding-YamlDotNet/LICENSE.txt",
+      "sha256": "daea8b7f1b2bab48ea12ad50b0ce91634669d99d7dd0cb64aed8dffeeef69ed3",
+      "size": 1110
+    },
+    {
+      "path": "BepInEx/plugins/ValheimModding-YamlDotNet/manifest.json",
+      "sha256": "ea4eeda333644700250fd0f65c578778b805cf207532b615555234960db3c8e6",
+      "size": 323
+    },
+    {
+      "path": "BepInEx/plugins/ValheimModding-YamlDotNet/README.md",
+      "sha256": "1d793a7022cec07ae82fb8c8e1e4f8d175f6a1d6618bc1a8b98f062fce7c542d",
+      "size": 1116
+    },
+    {
+      "path": "BepInEx/plugins/ValheimModding-YamlDotNet/YamlDotNet.dll",
+      "sha256": "9172f0758ed76963e0ede3b5ca9a1fb5b82f64c7e7a92cb3a6de39efa933a668",
+      "size": 291840
+    },
+    {
+      "path": "BepInEx/plugins/ValheimModding-YamlDotNet/YamlDotNetDetector.dll",
+      "sha256": "db5a75085f60d69a05979af303d6b0f1db15b1d5d84c77f606d876547ef1f482",
+      "size": 6656
     },
     {
       "path": "doorstop_config.ini",
