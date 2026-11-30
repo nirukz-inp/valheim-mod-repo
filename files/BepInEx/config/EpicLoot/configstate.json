@@ -1,0 +1,116 @@
+{
+  "Files": {
+    "loottables": {
+      "Version": "0.16.0",
+      "SourceHash": "08782539a748a03ed30bc63d29797a86132a4a4dae075a694400190da86df1a9",
+      "WrittenHash": "c020fa67a8d9dfefcb170e9b033968b772a4077337b0cb077eb0eea83d67b40c",
+      "Variant": "",
+      "DeclinedSourceHash": "",
+      "DeclinedVersion": ""
+    },
+    "magiceffects": {
+      "Version": "0.16.0",
+      "SourceHash": "82d36d3c3f3e168821d9f3edd371995e0fe537fccc6673735eae3cb89a9287db",
+      "WrittenHash": "82d36d3c3f3e168821d9f3edd371995e0fe537fccc6673735eae3cb89a9287db",
+      "Variant": "balanced",
+      "DeclinedSourceHash": "",
+      "DeclinedVersion": ""
+    },
+    "iteminfo": {
+      "Version": "0.16.0",
+      "SourceHash": "12ee90273e20b439b618edc741f7d125b1e2ea68b9ad45903eedc601561d5d90",
+      "WrittenHash": "2007a06077e9b321f52801daa863ca3ff4c0d4fbdff03595563e70c899ddff01",
+      "Variant": "",
+      "DeclinedSourceHash": "",
+      "DeclinedVersion": ""
+    },
+    "enchantcosts": {
+      "Version": "0.16.0",
+      "SourceHash": "da0436c42c916255037b445c013979032b9ff149bdcd42ab656f28f2384ae265",
+      "WrittenHash": "da0436c42c916255037b445c013979032b9ff149bdcd42ab656f28f2384ae265",
+      "Variant": "",
+      "DeclinedSourceHash": "",
+      "DeclinedVersion": ""
+    },
+    "itemnames": {
+      "Version": "0.16.0",
+      "SourceHash": "30f8f64214090d29739031231595e6509efe842e9bef4fcdec8f77e51dadb673",
+      "WrittenHash": "30f8f64214090d29739031231595e6509efe842e9bef4fcdec8f77e51dadb673",
+      "Variant": "",
+      "DeclinedSourceHash": "",
+      "DeclinedVersion": ""
+    },
+    "itemsorter": {
+      "Version": "0.16.0",
+      "SourceHash": "b44a36fb53901b371f25b19942631a245f191cf9b05a6e1398926658b5ca2486",
+      "WrittenHash": "b44a36fb53901b371f25b19942631a245f191cf9b05a6e1398926658b5ca2486",
+      "Variant": "",
+      "DeclinedSourceHash": "",
+      "DeclinedVersion": ""
+    },
+    "biomedata": {
+      "Version": "0.16.0",
+      "SourceHash": "7a648f7c855b53015c932a82b914c4964f6b370cf9f82f6b36124d98f558c48d",
+      "WrittenHash": "7a648f7c855b53015c932a82b914c4964f6b370cf9f82f6b36124d98f558c48d",
+      "Variant": "",
+      "DeclinedSourceHash": "",
+      "DeclinedVersion": ""
+    },
+    "adventuredata": {
+      "Version": "0.16.0",
+      "SourceHash": "25eb1a788ec934c228b36dd7ecc83fbaccc49ef5c8b5430c10dc130c259ef638",
+      "WrittenHash": "f87855972966a9d260ceaf4e7f46fe7b1866f0c383eac0be6e402e51147a2b71",
+      "Variant": "",
+      "DeclinedSourceHash": "",
+      "DeclinedVersion": ""
+    },
+    "legendaries": {
+      "Version": "0.16.0",
+      "SourceHash": "1ff312887d0d065a86c18aa1d34c9aff9fb97194e1acca197407788bdf9d4952",
+      "WrittenHash": "1ff312887d0d065a86c18aa1d34c9aff9fb97194e1acca197407788bdf9d4952",
+      "Variant": "balanced",
+      "DeclinedSourceHash": "",
+      "DeclinedVersion": ""
+    },
+    "abilities": {
+      "Version": "0.16.0",
+      "SourceHash": "acaabaf4f04a0f74755647db1837294c74c3230f810849add68e0fce423a5c80",
+      "WrittenHash": "acaabaf4f04a0f74755647db1837294c74c3230f810849add68e0fce423a5c80",
+      "Variant": "",
+      "DeclinedSourceHash": "",
+      "DeclinedVersion": ""
+    },
+    "materialconversions": {
+      "Version": "0.16.0",
+      "SourceHash": "eafc2c284ee1499266a1993ee47e263b4830177448a052657f359ceac25fb780",
+      "WrittenHash": "eafc2c284ee1499266a1993ee47e263b4830177448a052657f359ceac25fb780",
+      "Variant": "",
+      "DeclinedSourceHash": "",
+      "DeclinedVersion": ""
+    },
+    "enchantingupgrades": {
+      "Version": "0.16.0",
+      "SourceHash": "519cbb2c2ed1c8ef6aecf21c649a767b32ea9875199404f9ba24f4e47b48f951",
+      "WrittenHash": "519cbb2c2ed1c8ef6aecf21c649a767b32ea9875199404f9ba24f4e47b48f951",
+      "Variant": "",
+      "DeclinedSourceHash": "",
+      "DeclinedVersion": ""
+    },
+    "shardstones": {
+      "Version": "0.16.0",
+      "SourceHash": "80e4a2fd14a500248fa08944b0bbdb5eae6098f8bc89fbb3a83f443d999ca335",
+      "WrittenHash": "80e4a2fd14a500248fa08944b0bbdb5eae6098f8bc89fbb3a83f443d999ca335",
+      "Variant": "balanced",
+      "DeclinedSourceHash": "",
+      "DeclinedVersion": ""
+    },
+    "shardstoneconversions": {
+      "Version": "0.16.0",
+      "SourceHash": "58313adc3f9f9fb0f6eab41b9ebe120b6e68201784a31632a1f1d24d780687e1",
+      "WrittenHash": "58313adc3f9f9fb0f6eab41b9ebe120b6e68201784a31632a1f1d24d780687e1",
+      "Variant": "",
+      "DeclinedSourceHash": "",
+      "DeclinedVersion": ""
+    }
+  }
+}

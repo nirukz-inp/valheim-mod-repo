@@ -1,0 +1,486 @@
+{
+  "version": "1.0.0",
+  "generatedAt": "2026-11-30T06:26:03.5704246Z",
+  "files": [
+    {
+      "path": "BepInEx/config/Azumatt.AzuCraftyBoxes.cfg",
+      "sha256": "ba0e7f0361d7828c975b5f558a5710e284042f34b7b9640944523fc35a8dd1c4",
+      "size": 13081
+    },
+    {
+      "path": "BepInEx/config/Azumatt.AzuCraftyBoxes.yml",
+      "sha256": "0db71e6e9d4892f662da1319ff313b9d6f74999cd8971768ec35824fc1529416",
+      "size": 9585
+    },
+    {
+      "path": "BepInEx/config/BepInEx.cfg",
+      "sha256": "973c6f57fbdc00e22bb61d2d08e274a366a1003a69b4520d038e1cb6f130d0ba",
+      "size": 5802
+    },
+    {
+      "path": "BepInEx/config/EpicLoot/autoadd-state.json",
+      "sha256": "90af8f6730e7c7eb8f2516c31af8d8cae825f851475e0a1528caed28160e921e",
+      "size": 89
+    },
+    {
+      "path": "BepInEx/config/EpicLoot/baseconfig/abilities.json",
+      "sha256": "acaabaf4f04a0f74755647db1837294c74c3230f810849add68e0fce423a5c80",
+      "size": 586
+    },
+    {
+      "path": "BepInEx/config/EpicLoot/baseconfig/adventuredata.json",
+      "sha256": "c5c73b49f5a730e8a29bb051be63ffcfc565fd51b93e49a4ca3afe5a86ae5fda",
+      "size": 89673
+    },
+    {
+      "path": "BepInEx/config/EpicLoot/baseconfig/biomedata.json",
+      "sha256": "3ebd663054b1a3978cc97e74b7a216ee9ab26802e5586fdd05f7134385275573",
+      "size": 1335
+    },
+    {
+      "path": "BepInEx/config/EpicLoot/baseconfig/enchantcosts.json",
+      "sha256": "da0436c42c916255037b445c013979032b9ff149bdcd42ab656f28f2384ae265",
+      "size": 57193
+    },
+    {
+      "path": "BepInEx/config/EpicLoot/baseconfig/enchantingupgrades.json",
+      "sha256": "519cbb2c2ed1c8ef6aecf21c649a767b32ea9875199404f9ba24f4e47b48f951",
+      "size": 8980
+    },
+    {
+      "path": "BepInEx/config/EpicLoot/baseconfig/iteminfo.json",
+      "sha256": "2bbf3992a0fa8eb91de9365cc4778ae8d7c31ac492a72668f3e9cdb2acc6fbea",
+      "size": 19891
+    },
+    {
+      "path": "BepInEx/config/EpicLoot/baseconfig/itemnames.json",
+      "sha256": "d0f6a63ea72b1a7066a7a9604243bcb219e565e25bb184d0df6e5a52140896b8",
+      "size": 11070
+    },
+    {
+      "path": "BepInEx/config/EpicLoot/baseconfig/itemsorter.json",
+      "sha256": "cf30a090828006c4810312788272beeeda20251552a4ed520b8d5dafd3db5d9e",
+      "size": 8882
+    },
+    {
+      "path": "BepInEx/config/EpicLoot/baseconfig/legendaries.json",
+      "sha256": "9c34b86801010498c5294d148648468892ff2dd2992c9eaf2e4e61fcbe955664",
+      "size": 105723
+    },
+    {
+      "path": "BepInEx/config/EpicLoot/baseconfig/loottables.json",
+      "sha256": "63c761086966680932e2c7c3735535c0e79070ebfd6f633960693c6807320609",
+      "size": 187917
+    },
+    {
+      "path": "BepInEx/config/EpicLoot/baseconfig/magiceffects.json",
+      "sha256": "82d36d3c3f3e168821d9f3edd371995e0fe537fccc6673735eae3cb89a9287db",
+      "size": 207211
+    },
+    {
+      "path": "BepInEx/config/EpicLoot/baseconfig/materialconversions.json",
+      "sha256": "eafc2c284ee1499266a1993ee47e263b4830177448a052657f359ceac25fb780",
+      "size": 15815
+    },
+    {
+      "path": "BepInEx/config/EpicLoot/baseconfig/shardstoneconversions.json",
+      "sha256": "6470a8b2a170d8ef9d7fbf8b178d3d2838fe642dfcb4038ba34a99ba4fba3d60",
+      "size": 36283
+    },
+    {
+      "path": "BepInEx/config/EpicLoot/baseconfig/shardstones.json",
+      "sha256": "4a0ba01ffa6129bcf3a28227d87d66918c62ac7ccf4294238a33df8268e7d010",
+      "size": 87186
+    },
+    {
+      "path": "BepInEx/config/EpicLoot/configstate.json",
+      "sha256": "ebbab5df275a21268c409e6d8e01f1371f6374a90413a6b8e3663e06978b6845",
+      "size": 4558
+    },
+    {
+      "path": "BepInEx/config/EpicLoot/creaturesorter-report.txt",
+      "sha256": "89c841c6ed1c66656c8122f4744ee06358f141bbd6ef29880cd00da7bae7d507",
+      "size": 19071
+    },
+    {
+      "path": "BepInEx/config/local.valheim.azucraftyboxesbuildingonly.cfg",
+      "sha256": "74ee786fe096f546a516fe9a039cc7d52367aa34860c497b80906c5b29a52c3a",
+      "size": 2316
+    },
+    {
+      "path": "BepInEx/config/randyknapp.mods.epicloot.cfg",
+      "sha256": "e6371a9d2fb8edf9fee0063e68265fc197557e9efc629b52ce168468fe44f1e4",
+      "size": 127121
+    },
+    {
+      "path": "BepInEx/config/randyknapp.mods.equipmentandquickslots.cfg",
+      "sha256": "4c11bf6ebfae5fccd7081f0ce2e728633bd506dcdbc71d17ebcae786b6e25575",
+      "size": 13282
+    },
+    {
+      "path": "BepInEx/config/reef.characters.cfg",
+      "sha256": "07ab2024b9bf94f04b44f3e04bdc3ae402b3f3fd30628dbc1467bdb545fd7b0a",
+      "size": 2075
+    },
+    {
+      "path": "BepInEx/core/0Harmony.dll",
+      "sha256": "1a21cc03424fc82c3dd1346905d16494536b9595ae4162228d99fb7c285c1031",
+      "size": 204800
+    },
+    {
+      "path": "BepInEx/core/0Harmony.xml",
+      "sha256": "d1f02fc3ada3a13da307de421225bfe56ebe24064370980979391c4be021672f",
+      "size": 267107
+    },
+    {
+      "path": "BepInEx/core/0Harmony20.dll",
+      "sha256": "ee65b412b40ead89b1f27f8165e914af6783f5db49d2ef7ca0e6de4aca8f283f",
+      "size": 112640
+    },
+    {
+      "path": "BepInEx/core/BepInEx.dll",
+      "sha256": "18caffd2c09dc4e6a51fc13b4af7fd2389251f2ec8ecdf8bf076b84a14fb991e",
+      "size": 132096
+    },
+    {
+      "path": "BepInEx/core/BepInEx.Harmony.dll",
+      "sha256": "b937e529616bb27a0fa05162a710fea79c82da126e15fec34811040c0416c4fe",
+      "size": 6656
+    },
+    {
+      "path": "BepInEx/core/BepInEx.Harmony.xml",
+      "sha256": "a04fedf08f7c81f5d01aba6f2840a7ffce50b79bbd24587d8dbe69ab73971d29",
+      "size": 4056
+    },
+    {
+      "path": "BepInEx/core/BepInEx.Preloader.dll",
+      "sha256": "e97a0090ba03850c013cb4680a4c3a3902a0abdffda60740d2abfebb89d1c797",
+      "size": 47104
+    },
+    {
+      "path": "BepInEx/core/BepInEx.Preloader.xml",
+      "sha256": "750278b44f796f71935ffe4cfe0fda30f943d46ea7057d1d392b1035e6363b53",
+      "size": 10230
+    },
+    {
+      "path": "BepInEx/core/BepInEx.xml",
+      "sha256": "65b9d6e40c8645e04cf1cf6342c2812f52766f2d0fc1b5736b03f17fb23df11e",
+      "size": 90318
+    },
+    {
+      "path": "BepInEx/core/HarmonyXInterop.dll",
+      "sha256": "eafc025f3acf7ecd9fdc18c2309885f3feb452415d75a4f0fa058d993049b688",
+      "size": 23552
+    },
+    {
+      "path": "BepInEx/core/Mono.Cecil.dll",
+      "sha256": "7ae470288fff4a402899c254d0a76cefef55877f5c54f96e83c797cc5bb6e2f6",
+      "size": 339456
+    },
+    {
+      "path": "BepInEx/core/Mono.Cecil.Mdb.dll",
+      "sha256": "5896d1898f616701fff18f3b2c71e6b844d2390ef9f41e1c5fccce8cb27c698e",
+      "size": 43008
+    },
+    {
+      "path": "BepInEx/core/Mono.Cecil.Pdb.dll",
+      "sha256": "174db44a067f58561510af746f3caeb032037762c57a31c8d9ee32db25174984",
+      "size": 86528
+    },
+    {
+      "path": "BepInEx/core/Mono.Cecil.Rocks.dll",
+      "sha256": "54ac539fb5ddc8b44c0e9acd0fcb7324f89d1a072edf8ebc1b06dd691e3d3927",
+      "size": 27648
+    },
+    {
+      "path": "BepInEx/core/MonoMod.RuntimeDetour.dll",
+      "sha256": "40e49bb314391cd7bddc2644f8553eeba92c194b940836b103df16955c464e0c",
+      "size": 105984
+    },
+    {
+      "path": "BepInEx/core/MonoMod.RuntimeDetour.xml",
+      "sha256": "54887808960d156550b37d602d08847607aa9e908d039f2765fb0b5e79394aa4",
+      "size": 9414
+    },
+    {
+      "path": "BepInEx/core/MonoMod.Utils.dll",
+      "sha256": "9d1495f147ac93c4f81f84538c1a326e8f8a6aefc78d6289d798f3ce1162c5e9",
+      "size": 187904
+    },
+    {
+      "path": "BepInEx/core/MonoMod.Utils.xml",
+      "sha256": "0577b362023a3432d6e8d7934c5eddc3e08fdbb19e191af083e341562c5ede38",
+      "size": 78973
+    },
+    {
+      "path": "BepInEx/plugins/Azumatt-AzuCraftyBoxes/AzuCraftyBoxes.dll",
+      "sha256": "ddd6a5bac7f6d41a46eddf06b62ae41b68704a210e8f45b31e496cd5245bb8a2",
+      "size": 2282496
+    },
+    {
+      "path": "BepInEx/plugins/Azumatt-AzuCraftyBoxes/CHANGELOG.md",
+      "sha256": "530b68dbfe50c22c68f3555e93a92c8017c8e4a1c9b7fb9c11e0a513449ce049",
+      "size": 64681
+    },
+    {
+      "path": "BepInEx/plugins/Azumatt-AzuCraftyBoxes/icon.png",
+      "sha256": "b22594a12dfc83825475ef9dcd2fa7e1d71f823edae5edf4b1e45deb9222fe22",
+      "size": 65420
+    },
+    {
+      "path": "BepInEx/plugins/Azumatt-AzuCraftyBoxes/manifest.json",
+      "sha256": "cb22bd5170a4b974fe9cd46961c2d9a82b296fe19ef699dc964c771e6dd92a21",
+      "size": 418
+    },
+    {
+      "path": "BepInEx/plugins/Azumatt-AzuCraftyBoxes/README.md",
+      "sha256": "9342c128a22d9ac2a40def643e3e31269ca812aa973b638abb1512ac90572047",
+      "size": 16544
+    },
+    {
+      "path": "BepInEx/plugins/L4zerShark_Team-AzuCraftyBoxesBuildingOnly/AzuCraftyBoxesBuildingOnly/AzuCraftyBoxesBuildingOnly.dll",
+      "sha256": "b5cd3bc02a2297983065805bfa9c07a998729cf7f6e27863feb2421640b13034",
+      "size": 79872
+    },
+    {
+      "path": "BepInEx/plugins/L4zerShark_Team-AzuCraftyBoxesBuildingOnly/CHANGELOG.md",
+      "sha256": "fccc936deb252a37e702629775026625763a56c5291dc3abc1c260a620a55ed2",
+      "size": 11124
+    },
+    {
+      "path": "BepInEx/plugins/L4zerShark_Team-AzuCraftyBoxesBuildingOnly/CONFIG_REFERENCE.md",
+      "sha256": "d9f0359a96194e9071a81e4d04a22b5fec9c60ee606298b3ec637651eb9b3aad",
+      "size": 8121
+    },
+    {
+      "path": "BepInEx/plugins/L4zerShark_Team-AzuCraftyBoxesBuildingOnly/icon.png",
+      "sha256": "1eea4585bd658eeb787e3e59d4ec85073ce743ae3ed9404c5dc5853f074c1f52",
+      "size": 4307
+    },
+    {
+      "path": "BepInEx/plugins/L4zerShark_Team-AzuCraftyBoxesBuildingOnly/LICENSE",
+      "sha256": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685",
+      "size": 1056
+    },
+    {
+      "path": "BepInEx/plugins/L4zerShark_Team-AzuCraftyBoxesBuildingOnly/manifest.json",
+      "sha256": "b5bd2a08749b5d39f6926c0bbf20655b977f63d2c7d819750c27a7511c0f19af",
+      "size": 473
+    },
+    {
+      "path": "BepInEx/plugins/L4zerShark_Team-AzuCraftyBoxesBuildingOnly/README.md",
+      "sha256": "a5e72264f5fa086493287c88fdb7a254b1cfb04ef5ae7871c1567466a28b31b4",
+      "size": 3751
+    },
+    {
+      "path": "BepInEx/plugins/RandyKnapp-EpicLoot/CHANGELOG.md",
+      "sha256": "9e85ffb9b6d79db27b0a0ea35ecc9594f681ca565797d737175c995dd754b44c",
+      "size": 81749
+    },
+    {
+      "path": "BepInEx/plugins/RandyKnapp-EpicLoot/EpicLoot.dll",
+      "sha256": "48aea8bf684a5872e116c136dfadf496b8cd23f87a79adceb9034aae9b4cc13c",
+      "size": 55470592
+    },
+    {
+      "path": "BepInEx/plugins/RandyKnapp-EpicLoot/icon.png",
+      "sha256": "980debc28aab24184a820464d9eeba98793abc6721647521cc63de2a5998965a",
+      "size": 121546
+    },
+    {
+      "path": "BepInEx/plugins/RandyKnapp-EpicLoot/manifest.json",
+      "sha256": "494925e1e695e5eb551750346d112d1d9e2282eb85a210d3335122b160eb0e30",
+      "size": 342
+    },
+    {
+      "path": "BepInEx/plugins/RandyKnapp-EpicLoot/README.md",
+      "sha256": "44be036fb070b5a3d7734043230f166ea072a089bc0aff766e25db6634b71753",
+      "size": 5967
+    },
+    {
+      "path": "BepInEx/plugins/RandyKnapp-EquipmentAndQuickSlots/CHANGELOG.md",
+      "sha256": "27de75cb2a2dc85eb47849ca96e3928ca6f938e1c3dca7e19c7841deefffb3ab",
+      "size": 8564
+    },
+    {
+      "path": "BepInEx/plugins/RandyKnapp-EquipmentAndQuickSlots/EquipmentAndQuickSlots.dll",
+      "sha256": "5aa81fe0fff3e5062a818e4d762e040dd3860d9af1b374220ca945ee3defefe0",
+      "size": 672768
+    },
+    {
+      "path": "BepInEx/plugins/RandyKnapp-EquipmentAndQuickSlots/icon.png",
+      "sha256": "a122a01220fc6ed8da76b05bb370135a186e6837d15fd17b7df0513db687ee4e",
+      "size": 92159
+    },
+    {
+      "path": "BepInEx/plugins/RandyKnapp-EquipmentAndQuickSlots/manifest.json",
+      "sha256": "5440e10277309c3d2adbf61066f492b39e7ae24b06d19511d1b160089b7a1a14",
+      "size": 383
+    },
+    {
+      "path": "BepInEx/plugins/RandyKnapp-EquipmentAndQuickSlots/README.md",
+      "sha256": "4b074f51e84010722e9400815b5fd46eca7b5fc7fbc51ccdd608f2400c4f9976",
+      "size": 5007
+    },
+    {
+      "path": "BepInEx/plugins/ReefTeam-ReefCharacters/CHANGELOG.md",
+      "sha256": "85b57373cc95cfb6b6f7e8f0c64eec95da40205f0460b2d9d6eb13c685748caa",
+      "size": 967
+    },
+    {
+      "path": "BepInEx/plugins/ReefTeam-ReefCharacters/icon.png",
+      "sha256": "4a3a532b63fce342de8939bb2cb42d628406da31cda0c6b99c042d2479f742a2",
+      "size": 6458
+    },
+    {
+      "path": "BepInEx/plugins/ReefTeam-ReefCharacters/LICENSE.md",
+      "sha256": "29f1c13527b579b78bbee67af89be07174e83ff71005077abe07fc429cb780a9",
+      "size": 1087
+    },
+    {
+      "path": "BepInEx/plugins/ReefTeam-ReefCharacters/manifest.json",
+      "sha256": "720091dc46fbbdf2ca0d02063f1ab86c494b89e51d9f758e3e6e470356654f50",
+      "size": 427
+    },
+    {
+      "path": "BepInEx/plugins/ReefTeam-ReefCharacters/README.md",
+      "sha256": "447e5ecdd6bea67473da0cf4ef7a5fe912a810965d991ab1c22872f7255164cc",
+      "size": 2439
+    },
+    {
+      "path": "BepInEx/plugins/ReefTeam-ReefCharacters/ReefCharacters.dll",
+      "sha256": "2582881f17fae82daa8ffc1a4ce95d69db044e9c8b2030132546699f1752469c",
+      "size": 35840
+    },
+    {
+      "path": "BepInEx/plugins/Smoothbrain-CreatureLevelAndLootControl/CreatureLevelControl.dll",
+      "sha256": "601739b998f956bc49a871a4b0c7761e1f6389e5f8604d3234868f9e92d2761e",
+      "size": 1000960
+    },
+    {
+      "path": "BepInEx/plugins/Smoothbrain-CreatureLevelAndLootControl/icon.png",
+      "sha256": "f145b299bd370516804b77780bf1dbd0b03d26054cca3f2853fcf87aecefd370",
+      "size": 123698
+    },
+    {
+      "path": "BepInEx/plugins/Smoothbrain-CreatureLevelAndLootControl/LanguageFiles.zip",
+      "sha256": "b715e645aeaa7ef4346488e4edd7ce50f5969086950e8486b5cc08cc0d585362",
+      "size": 19462
+    },
+    {
+      "path": "BepInEx/plugins/Smoothbrain-CreatureLevelAndLootControl/manifest.json",
+      "sha256": "dd997b2e882294a0517fa79a6e31bf42bb245b34954c12c1f5064344d91dec7a",
+      "size": 254
+    },
+    {
+      "path": "BepInEx/plugins/Smoothbrain-CreatureLevelAndLootControl/README.md",
+      "sha256": "3ae43c573857316e2d8ca97744c51ebf221c4451b1f3dc8aa1ca76d14481dbb6",
+      "size": 6525
+    },
+    {
+      "path": "BepInEx/plugins/SonsOfRagnarok-CreatureLevelAndLootControl_Polish_Translation/CHANGELOG.md",
+      "sha256": "bddee92db1c4df6bf162de53241c0cc80d69c5c86c6a0fe7733acf13bbeb7008",
+      "size": 123
+    },
+    {
+      "path": "BepInEx/plugins/SonsOfRagnarok-CreatureLevelAndLootControl_Polish_Translation/icon.png",
+      "sha256": "136cc36566e3fd8e44c9d7637a5e0d39e2e45b0a9ea4864bf2a33b71e5e47037",
+      "size": 121906
+    },
+    {
+      "path": "BepInEx/plugins/SonsOfRagnarok-CreatureLevelAndLootControl_Polish_Translation/manifest.json",
+      "sha256": "75622546e29d350102fa0c9b01f6e142932590583a859b8e64368a3e671e3fc0",
+      "size": 353
+    },
+    {
+      "path": "BepInEx/plugins/SonsOfRagnarok-CreatureLevelAndLootControl_Polish_Translation/Polish.yml",
+      "sha256": "2471826ac1da8a68811c30382e66b722eab8a67aa5335017c803bbc88c16ac6e",
+      "size": 14344
+    },
+    {
+      "path": "BepInEx/plugins/SonsOfRagnarok-CreatureLevelAndLootControl_Polish_Translation/README.md",
+      "sha256": "0d7532d8aeea4370d9c1e686413b6f74769df06a9ace2e4264bf0026918f03aa",
+      "size": 575
+    },
+    {
+      "path": "BepInEx/plugins/ValheimModding-Jotunn/CHANGELOG.md",
+      "sha256": "58744bb6396d7b7ae8bd6cf9680131eab906232ae585e4d75653562359bd3761",
+      "size": 52696
+    },
+    {
+      "path": "BepInEx/plugins/ValheimModding-Jotunn/icon.png",
+      "sha256": "a26b769c9170e42d7ba346866848d25925d4e833181d4bc3fa6c39c95544bb0c",
+      "size": 107943
+    },
+    {
+      "path": "BepInEx/plugins/ValheimModding-Jotunn/Jotunn.dll",
+      "sha256": "14ec62013295ba8c7f01fd4548b4fbccfd7c3947feb1b1a813f291ec384c72ec",
+      "size": 526848
+    },
+    {
+      "path": "BepInEx/plugins/ValheimModding-Jotunn/Jotunn.dll.mdb",
+      "sha256": "86f63bd58bdad316ea16de16b1d7f3e55b2be63ea80435073e85d9c8f2cddc63",
+      "size": 152395
+    },
+    {
+      "path": "BepInEx/plugins/ValheimModding-Jotunn/Jotunn.pdb",
+      "sha256": "17bb90df0991fca6f01ace581334feeae91e39c6a1058767ef2d56371ead445a",
+      "size": 1347072
+    },
+    {
+      "path": "BepInEx/plugins/ValheimModding-Jotunn/Jotunn.xml",
+      "sha256": "f1514f61744160645cf503b7286ca1f9198fbbeb4caa38dfeb8f4adab39021dc",
+      "size": 519875
+    },
+    {
+      "path": "BepInEx/plugins/ValheimModding-Jotunn/manifest.json",
+      "sha256": "f7c524b1e98f9dae05e4f959d626dbc30c68f24ea40b2429d950bcab041ee45c",
+      "size": 464
+    },
+    {
+      "path": "BepInEx/plugins/ValheimModding-Jotunn/README.md",
+      "sha256": "8a391fabbbf57c3c9c982da13b69485455c37f45ec2d22297481d8a17f700a32",
+      "size": 10145
+    },
+    {
+      "path": "BepInEx/plugins/ValheimModding-JsonDotNET/icon.png",
+      "sha256": "943c6cec1f00ba83fc0b9fd7119aa268424d70cf6ac1c3d4ab340a3e5d71e15a",
+      "size": 35523
+    },
+    {
+      "path": "BepInEx/plugins/ValheimModding-JsonDotNET/LICENSE.md",
+      "sha256": "d7f83bbea3264a8e23d7739e44d9db1a4994b357274df6f00876eb2e623827ad",
+      "size": 1084
+    },
+    {
+      "path": "BepInEx/plugins/ValheimModding-JsonDotNET/manifest.json",
+      "sha256": "28f834ed5985a49387133f0e0a3f45574e72a5598423ec7d64a926994c0ddafb",
+      "size": 301
+    },
+    {
+      "path": "BepInEx/plugins/ValheimModding-JsonDotNET/Newtonsoft.Json.dll",
+      "sha256": "d134937ec381729074694490e81983b08ec7991b31550eabafb9202e5b404f89",
+      "size": 711952
+    },
+    {
+      "path": "BepInEx/plugins/ValheimModding-JsonDotNET/NewtonsoftJsonDetector.dll",
+      "sha256": "513f2b88dfea6b96336a63d4120cdfc05011391ab45d981989e88844722d84b7",
+      "size": 6656
+    },
+    {
+      "path": "BepInEx/plugins/ValheimModding-JsonDotNET/README.md",
+      "sha256": "4cfeead123377d17f8d13a1530631a566bb64de842d0cff7655f6b3afd74e039",
+      "size": 1182
+    },
+    {
+      "path": "doorstop_config.ini",
+      "sha256": "4d5c6dfa0f771c6a5b1b0c559aca0bd0ece7d08b08fff894708dc3b73ce73cfc",
+      "size": 1460
+    },
+    {
+      "path": "winhttp.dll",
+      "sha256": "0f39399eba05dea9419781187ae2a6b0555afcdf1859f1319b6213be7729013b",
+      "size": 26624
+    }
+  ]
+}

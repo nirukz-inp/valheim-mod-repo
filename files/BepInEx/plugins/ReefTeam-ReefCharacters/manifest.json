@@ -1,0 +1,10 @@
+{
+  "name": "ReefCharacters",
+  "version_number": "0.1.1",
+  "website_url": "",
+  "description": "The Reef's characters live on the server: your character is stored there, sent back when you join, one character per Steam account, rolling backups. Drop-in successor of ServerCharacters (same files). Server and clients.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2333",
+    "ValheimModding-Jotunn-2.30.0"
+  ]
+}
