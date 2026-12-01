@@ -1,5 +1,5 @@
 {
-  "title": "Goodday Valheim Reborn",
+  "title": "Valheim : Atlas of Worlds",
   "subtitle": "ตัวอัปเดตม็อดอัตโนมัติ",
   "accentColor": "#E0A030",
   "backgroundImage": "assets/background.jpg",
@@ -11,6 +11,9 @@
   ],
   "news": [
     {
+      "date": "2026-12-01",
+      "title": "Top Daonation in server",
+      "body": "#GN-001 [X-Driverse] : 200,000 บาท",
       "date": "2026-12-01",
       "title": "อัปเดตม็อดเวอร์ชัน 1.0.1",
       "body": "เพิ่มม็อดใหม่ และแก้บั๊กการเก็บของ\nกดอัปเดตให้ครบก่อนเข้าเกม"
