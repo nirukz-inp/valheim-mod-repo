@@ -1,0 +1,9 @@
+{
+  "name": "AutomaticFuel",
+  "description": "Now With Eternal Fuel and Pulled fuel PLUS Timed Torches and No Smoke. Automatically fuel smelter, kilns, spinning wheels, windmills, ovens, torches and much more.  Stack Smelter and use all ore in Blast Furnaces",
+  "version_number": "1.6.4",
+  "website_url": "https://discord.gg/PQMXbUS6FH",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2101"
+  ]
+}

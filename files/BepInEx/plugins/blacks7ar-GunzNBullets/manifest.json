@@ -1,0 +1,7 @@
+﻿{
+  "name": "GunzNBullets",
+  "description": "Adds 6 guns (rifles/musket) and 18 kinds of bullets.",
+  "version_number": "1.1.0",
+  "website_url": "",
+  "dependencies": ["denikson-BepInExPack_Valheim-5.4.2350"]
+}

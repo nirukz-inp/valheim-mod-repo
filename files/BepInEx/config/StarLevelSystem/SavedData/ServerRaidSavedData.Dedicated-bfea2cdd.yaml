@@ -1,4 +1,106 @@
 WorldName: Dedicated
-NextRaidCheckTime: 3540
+NextRaidCheckTime: 11460.7776055969
 CooldownClock: WorldTime
-Players: {}
+Players:
+  Steam_76561198097276940:
+    PlayerPrivatekeys:
+    - invrows 4
+    - defeated_eikthyr
+    PlayerAvailableRaids:
+    - Name: army_eikthyr
+      Duration: 180
+      Activation:
+        NearBaseOnly: true
+        Chance: 50
+        RequiredGlobalKeys:
+        - defeated_eikthyr
+        NotRequiredGlobalKeys:
+        - defeated_gdking
+      Spawns:
+      - PrefabName: Greyling
+        SpawnInterval: 5
+        MaxSpawned: 9
+        LevelMax: 5
+      - PrefabName: Neck
+        SpawnInterval: 8
+        MaxSpawned: 5
+        LevelMax: 5
+      - PrefabName: Boar
+        SpawnInterval: 8
+        MaxSpawned: 5
+        LevelMax: 5
+      StartMessage: $event_eikthyrarmy_start
+      EndMessage: $event_eikthyrarmy_end
+      ForceEnvironment: Misty
+    LastRaidByName: {}
+    PlayedTime: 7590.03702653199
+  Steam_76561198027787894:
+    ActiveRaid:
+      Name: army_eikthyr
+      Duration: 180
+      Activation:
+        NearBaseOnly: true
+        Chance: 50
+        RequiredGlobalKeys:
+        - defeated_eikthyr
+        NotRequiredGlobalKeys:
+        - defeated_gdking
+      Spawns:
+      - PrefabName: Greyling
+        SpawnInterval: 5
+        MaxSpawned: 9
+        LevelMax: 5
+      - PrefabName: Neck
+        SpawnInterval: 8
+        MaxSpawned: 5
+        LevelMax: 5
+      - PrefabName: Boar
+        SpawnInterval: 8
+        MaxSpawned: 5
+        LevelMax: 5
+      StartMessage: $event_eikthyrarmy_start
+      EndMessage: $event_eikthyrarmy_end
+      ForceEnvironment: Misty
+    PlayerPrivatekeys:
+    - invrows 4
+    - defeated_eikthyr
+    PlayerAvailableRaids:
+    - Name: army_eikthyr
+      Duration: 180
+      Activation:
+        NearBaseOnly: true
+        Chance: 50
+        RequiredGlobalKeys:
+        - defeated_eikthyr
+        NotRequiredGlobalKeys:
+        - defeated_gdking
+      Spawns:
+      - PrefabName: Greyling
+        SpawnInterval: 5
+        MaxSpawned: 9
+        LevelMax: 5
+      - PrefabName: Neck
+        SpawnInterval: 8
+        MaxSpawned: 5
+        LevelMax: 5
+      - PrefabName: Boar
+        SpawnInterval: 8
+        MaxSpawned: 5
+        LevelMax: 5
+      StartMessage: $event_eikthyrarmy_start
+      EndMessage: $event_eikthyrarmy_end
+      ForceEnvironment: Misty
+    NextRaidableTime: 11460.7776055969
+    CurrentRaidPosition:
+      X: -324.036
+      Y: 41.68313
+      Z: 277.8428
+    LastRaidByName: {}
+    PlayedTime: 7560.01703838632
+  Steam_76561198075026760:
+    PlayerPrivatekeys:
+    - invrows 4
+    - defeated_eikthyr
+    PlayerAvailableRaids: []
+    LastRaidByName: {}
+    PlayedTime: 7200.0371805355

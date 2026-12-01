@@ -1,8 +1,8 @@
 {
-  "serverName": "Viking Friends",
+  "serverName": "Valheim : Atlas of Worlds",
   "announcement": "ยินดีต้อนรับ!\nคืนนี้ 20:00 เริ่มลุยบอส Moder\nม็อดอัปเดตเป็นเวอร์ชัน 1.0.0 แล้ว กดอัปเดตให้ครบก่อนเข้าเกม",
-  "joinCode": "123 456",
-  "serverAddress": "",
-  "useDirectConnect": false,
+  "joinCode": "",
+  "serverAddress": "51.79.163.179:5632",
+  "useDirectConnect": true,
   "updatedAt": "2026-11-30 20:00"
 }

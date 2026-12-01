@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-11-30T14:41:54.8795497Z",
+  "generatedAt": "2026-12-01T07:41:43.6148222Z",
   "files": [
     {
       "path": "BepInEx/config/aedenthorn.CraftFromContainers.cfg",
@@ -679,8 +679,8 @@
     },
     {
       "path": "BepInEx/config/Almanac/Leaderboards/Dedicated.Leaderboard.dat",
-      "sha256": "ab5c7de9303a2f2311a77966211b0695ee87667bac3c7a27a065d12edbef1a29",
-      "size": 24
+      "sha256": "603cc93269519630044f06bfa5643ad41b59df4fc5605ef278f737653a991fe4",
+      "size": 195
     },
     {
       "path": "BepInEx/config/Almanac/Lotteries/Dedicated.Lottery.dat",
@@ -1474,7 +1474,7 @@
     },
     {
       "path": "BepInEx/config/EpicLoot/creaturesorter-report.txt",
-      "sha256": "952a6e0e093c4dd1fa37021b6a1c06ff8650fc62e33299bbcfed179cac76bc4b",
+      "sha256": "7c251dfa73094e440df6067a2ead7d430caf3be99854160ef549fcacacb461d0",
       "size": 27311
     },
     {
@@ -1784,8 +1784,8 @@
     },
     {
       "path": "BepInEx/config/StarLevelSystem/SavedData/ServerRaidSavedData.Dedicated-bfea2cdd.yaml",
-      "sha256": "5683c670af2b343dcb403075623c8559ffc9bb22c833621f0a1789735f804eb7",
-      "size": 86
+      "sha256": "0db469bb10e5692d15bcb9c2894ab4dc3c164fc2ca51173e211ecfa4aa15f3b7",
+      "size": 2739
     },
     {
       "path": "BepInEx/config/Therzie.Armory.cfg",
@@ -2318,6 +2318,36 @@
       "size": 78973
     },
     {
+      "path": "BepInEx/plugins/blacks7ar-GunzNBullets/CHANGELOG.md",
+      "sha256": "0a397f5051d7fe9bfcc7aacf61833e55f3733795164863d2e74a6731931274fd",
+      "size": 782
+    },
+    {
+      "path": "BepInEx/plugins/blacks7ar-GunzNBullets/GunzNBullets.dll",
+      "sha256": "ad51cd7fc4dc7b8bf54a62e20d71aab76b084ca4025778aa18d3d5effcd1ca8f",
+      "size": 11124736
+    },
+    {
+      "path": "BepInEx/plugins/blacks7ar-GunzNBullets/icon.png",
+      "sha256": "8cb0fe7c47f13bdee6148b99664be3d2078e0c442990d7adb0ba85d4830e900e",
+      "size": 31843
+    },
+    {
+      "path": "BepInEx/plugins/blacks7ar-GunzNBullets/LocalizationExample.zip",
+      "sha256": "e85bfdb02624746224ac16b83be13413eb023916cd74191d48cf7db28ba70282",
+      "size": 2330
+    },
+    {
+      "path": "BepInEx/plugins/blacks7ar-GunzNBullets/manifest.json",
+      "sha256": "a8d3032fc1d860d1433275c20710128fed41410bf94bc1e24c540c0df853300e",
+      "size": 221
+    },
+    {
+      "path": "BepInEx/plugins/blacks7ar-GunzNBullets/README.md",
+      "sha256": "4dddc235bf3d23044b7e96fea245935e5b4995366e687a77cc585f3ea66e6e47",
+      "size": 944
+    },
+    {
       "path": "BepInEx/plugins/Crystal-Pathfinder/CHANGELOG.md",
       "sha256": "326386f5b3ea2c2474905167e6504efb1fccc53784addc0e5c64309b85a3dfa5",
       "size": 2828
@@ -2346,6 +2376,101 @@
       "path": "BepInEx/plugins/Crystal-Pathfinder/README.md",
       "sha256": "21086502d7e04fafa44bf3dd2bfd7044a748abdb9a72cf448e534aceebf86a43",
       "size": 2099
+    },
+    {
+      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/CHANGELOG.md",
+      "sha256": "304ad2359573b3e37b34f6cd9c81bbe47f340595faac2d9aad39a7238ca0f1be",
+      "size": 8710
+    },
+    {
+      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/Credits",
+      "sha256": "df3a3d701f7364f3b6cffd2f1dc53c9d764e0b381449b68d98868bedb9a868dd",
+      "size": 1236
+    },
+    {
+      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/icon.png",
+      "sha256": "fab7d24ea73cd5194101f486150f5d110ea9a9fb63eecf52b10f4041c95b5b87",
+      "size": 58598
+    },
+    {
+      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/LICENSE",
+      "sha256": "11787fe389337c83955e7aae58a54c690788d6f89561cf14e87f31daf28e5235",
+      "size": 1092
+    },
+    {
+      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/manifest.json",
+      "sha256": "f8e8be4a3e079c3205527514cb6b8adb295097ecb6e4d0b54751213fc731374d",
+      "size": 310
+    },
+    {
+      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/QuickStackStore.Chinese.json",
+      "sha256": "920a3f7dac53e42e45a36fbb0acaf186fc119f5724f78bbf05a50a19e36fd34c",
+      "size": 1479
+    },
+    {
+      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/QuickStackStore.dll",
+      "sha256": "71ccc644da95d4fa94897968d5d90331210a574a6c65129dc8ec6032e3cf6eeb",
+      "size": 541696
+    },
+    {
+      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/QuickStackStore.English.json",
+      "sha256": "c0e39e22afc2a2547ac6d36d838cec57ecfd8ad847c025295e56dcc3a05e462f",
+      "size": 1458
+    },
+    {
+      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/QuickStackStore.French.json",
+      "sha256": "79991f19fd67e32c9e07002b5d304554a6308b995d05cb6ce0e411378485da26",
+      "size": 1605
+    },
+    {
+      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/QuickStackStore.German.json",
+      "sha256": "5bae7e1b117d7806a28506d0fe5c86d1e4cf0697f83880b658d982ebe6dc6c1d",
+      "size": 1701
+    },
+    {
+      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/QuickStackStore.Italian.json",
+      "sha256": "635e6fb8df3b711541a112d7b37ff324e393dc583d95cea9a450964f859f6168",
+      "size": 1610
+    },
+    {
+      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/QuickStackStore.Korean.json",
+      "sha256": "2ac7dec1f85f47021c242fd83a98f3a75246f07940f65bafc825091cf3e696c7",
+      "size": 1752
+    },
+    {
+      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/QuickStackStore.Polish.json",
+      "sha256": "fc1aee697765cfe7facf7054f6f3802fdbe79fb8256d4d53fd6df82956b8fa98",
+      "size": 1670
+    },
+    {
+      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/QuickStackStore.Portuguese_Brazilian.json",
+      "sha256": "162e7127236a34c96e9edf225ad70f860d36719045bad18da99f2f296e2dc7ae",
+      "size": 1591
+    },
+    {
+      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/QuickStackStore.Russian.json",
+      "sha256": "fceeea57808fc8953fbd1954d5fc0bdb3e4adf7ebde32095b221fddaf0e47687",
+      "size": 2289
+    },
+    {
+      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/QuickStackStore.Spanish.json",
+      "sha256": "62af6d30f30edec862fe8b0b74150f0b30f9041622f8ee03634d504f829c8747",
+      "size": 1611
+    },
+    {
+      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/QuickStackStore.Swedish.json",
+      "sha256": "dd26f5bbb37370059a4abe440ed45ea287e0117215797dea5583014eac9f9608",
+      "size": 1520
+    },
+    {
+      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/QuickStackStore.Ukrainian.json",
+      "sha256": "ca801f39248ba0ab36fe476efb56e356e61205886113304e92caeedf7516f5de",
+      "size": 2150
+    },
+    {
+      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/README.md",
+      "sha256": "0c1f3d127b0f1c9a757a373dbd240397a4ef91782f91434ec1ed4d64e222b311",
+      "size": 12559
     },
     {
       "path": "BepInEx/plugins/ishid4-BetterArchery/BetterArchery.dll",
@@ -2408,27 +2533,27 @@
       "size": 45102
     },
     {
-      "path": "BepInEx/plugins/j1gA-WeaponArts/CHANGELOG.md.old",
+      "path": "BepInEx/plugins/j1gA-WeaponArts/CHANGELOG.md",
       "sha256": "e598ff1b12d4a083eedf2947476c817153c166b85c567472bc4e9182bf8efa13",
       "size": 16910
     },
     {
-      "path": "BepInEx/plugins/j1gA-WeaponArts/icon.png.old",
+      "path": "BepInEx/plugins/j1gA-WeaponArts/icon.png",
       "sha256": "fcd5740d35ac72cef3f8cb9b25c55ea185a73ee6c7bdf755413b2f6fd295bd2c",
       "size": 122494
     },
     {
-      "path": "BepInEx/plugins/j1gA-WeaponArts/manifest.json.old",
+      "path": "BepInEx/plugins/j1gA-WeaponArts/manifest.json",
       "sha256": "5dc6bb7574be107ab250e700b7ce9e267ef9d84ec99121305c9aa6f8186380e5",
       "size": 425
     },
     {
-      "path": "BepInEx/plugins/j1gA-WeaponArts/README.md.old",
+      "path": "BepInEx/plugins/j1gA-WeaponArts/README.md",
       "sha256": "84462018b99c63a8bc7fc9b9b874b8f908cd2b7d2f272c4290382bdc22fdd6ff",
       "size": 6889
     },
     {
-      "path": "BepInEx/plugins/j1gA-WeaponArts/WeaponArts.dll.old",
+      "path": "BepInEx/plugins/j1gA-WeaponArts/WeaponArts.dll",
       "sha256": "e7bbce5bb1ee29d932c1820a43f45a4e5919f6484887875b9af74f717ed08781",
       "size": 102400
     },
@@ -2456,6 +2581,401 @@
       "path": "BepInEx/plugins/MidnightMods-StarLevelSystem/StarLevelSystem.dll",
       "sha256": "13cb72041295d5739405f8701b87c80ffaf9e8f3640f2d02198d6aec19c82f41",
       "size": 6026752
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/CHANGELOG.md",
+      "sha256": "8fad9c9cfc00abb4396702ade1694450f4110d9c1c3f5a74de1df987481dd02b",
+      "size": 11717
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/icon.png",
+      "sha256": "ed2b8b1ad0cfc47897473b4a20991caef3f1c28b8ebcdaf0acae49e6d923a918",
+      "size": 167376
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/manifest.json",
+      "sha256": "5bb54b0de05766a228332978ac8609c59087c4fe54ba97beac25137e0a28f356",
+      "size": 402
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Chinese/big.json",
+      "sha256": "1453c8f93ca378794779ba47dc3b9edb45dfbd5a89e85887433f4f4341f353bf",
+      "size": 7163
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Chinese/decors.json",
+      "sha256": "9c79ed3ad05c41a235858fd29e2c6d29a4d2e1cdcb847e5c30f42b2c8219815a",
+      "size": 4016
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Chinese/doors.json",
+      "sha256": "13624daa1136f4d3c89b6a59160682f342b4825e6ed7d5dd54f9376d00ac1184",
+      "size": 2278
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Chinese/dvergr.json",
+      "sha256": "c3435df74779d940d28d01a1726ddccc9083bbaf5d27f8cb76948e4a1a32f46b",
+      "size": 5605
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Chinese/misc.json",
+      "sha256": "503d5e3b056d71872293ae83cceee834f3d6a5b6cd5d5665866a1eb5c7c0fab4",
+      "size": 1132
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Chinese/pieces.json",
+      "sha256": "573c212ad9863925afedbe6f16fb41223d50462c25b7f53a8f9840af7387ca65",
+      "size": 16237
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Chinese/translations.json",
+      "sha256": "4223ec279a7abd15fbbcf1efa22d5c1128ef749d530dce438dded5f2b00e1026",
+      "size": 7726
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/English/big.json",
+      "sha256": "624a562325eb797606af2480d45508650ad49f1e43bbb0fc70d88c92fa9c40f4",
+      "size": 7297
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/English/decors.json",
+      "sha256": "d8cc7e1e9876527a73399eebee6be9fd4a8ab699076042156f3ee480e69705a2",
+      "size": 4148
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/English/doors.json",
+      "sha256": "0ef1f5ae09b45dd899d92f241df6e98240d0efa5ba33d51940d4bbb19a474fbb",
+      "size": 2418
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/English/dvergr.json",
+      "sha256": "eb7c8149b625acc27c4b01be23500f488248bf95330fdccd230ae7540a7577f6",
+      "size": 5628
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/English/misc.json",
+      "sha256": "83d8f666248aade5b8e3289dd1ca47cb0b95fece8c1302df7e8cf045a6987f07",
+      "size": 1209
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/English/pieces.json",
+      "sha256": "fa4c39de5bc4ab0edb9eca20921980ac633d488b02a3cf27389c8343cd25748e",
+      "size": 17227
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/English/translations.json",
+      "sha256": "752a3e4f096a480db2636097f8ebe9b33b03f3514dca6ce589b3ad1b671b3765",
+      "size": 8228
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/French/big.json",
+      "sha256": "8727fcf0dd4b6af2eb52d44c23fbe6d8f6a461f76daa081d8740715e3a599497",
+      "size": 7898
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/French/decors.json",
+      "sha256": "b44750b3bf796cc8a910fbdfd3cc35a9bc8efb6eff790ec7771d7b8e4a51e2e9",
+      "size": 4530
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/French/doors.json",
+      "sha256": "aedca38f1bd4c0ed29844b2f12a6d7f88f288ddad1f69f7a04caf28639ee8b53",
+      "size": 2687
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/French/dvergr.json",
+      "sha256": "7361a50196bf0b8a62300ca1951a6f52972d5079c0c222bf779817f04496877c",
+      "size": 6224
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/French/misc.json",
+      "sha256": "0a2124137148e1dc721a6f70e9cd707acae27147a9491bc16cad51acf6f8fc0b",
+      "size": 1317
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/French/pieces.json",
+      "sha256": "147304f7ba8fceba3dbcb7b30b19a7f35db8077a7f80c44c8a2e5e37e7ca86cb",
+      "size": 18444
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/German/big.json",
+      "sha256": "dfc2c1c232ca8d5ab2185d3dd81e79f64fdeceb04d38cbd547bd50ff10e8330f",
+      "size": 7359
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/German/decors.json",
+      "sha256": "661f58231fdd7ff7d3148fa71e4d36b8dfa5101e024931f06a04b9de432fb54d",
+      "size": 4251
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/German/doors.json",
+      "sha256": "1e59a927a76bf210e751d9f02738a83d492860bc979ce89731703799d3e503cb",
+      "size": 2630
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/German/dvergr.json",
+      "sha256": "374fb894ae3c5c8e12418c90e86bba633ac5456ba0b68d6a8f2a85306b8b08f2",
+      "size": 5289
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/German/misc.json",
+      "sha256": "f6a3808b50bd6eeaa319f19902bbbea003743eefba044101bae9576593bc9f03",
+      "size": 1253
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/German/pieces.json",
+      "sha256": "a2a8026f4a47abac1cad007f24a1554db63c1b33073d73877ea62ca7de7fc91e",
+      "size": 17662
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Italian/big.json",
+      "sha256": "dcd416a42c7c79f28a994a51d14270c464e2a9174bfcca6747c572de5327bf55",
+      "size": 7867
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Italian/decors.json",
+      "sha256": "a8e99321b483a705cd1cc787a5ce377857b03fc5a7dea3aad605f0d0e3005684",
+      "size": 4499
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Italian/doors.json",
+      "sha256": "c99520d53cf31a22f7d7b03c820136dacaa0ee7a44f7728921069c34f87d1633",
+      "size": 2681
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Italian/dvergr.json",
+      "sha256": "ccde825bb6fddd24281488c00f19371fb5c850456ddd95198798c074af261675",
+      "size": 6045
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Italian/misc.json",
+      "sha256": "4062c258f5f72890817a380708b8c16c177e78c33464b5c8cfce2f11b4e74ff2",
+      "size": 1314
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Italian/pieces.json",
+      "sha256": "04799c81fea985a30457deab37b6f7f8edcd29aaa0ff3de5a1f6de58ae319dcc",
+      "size": 18683
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Japanese/big.json",
+      "sha256": "6817cea4b79ff2ce8599dc54e5463c03cfa3deef749a9fc32fbf80c74e3c351e",
+      "size": 7470
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Japanese/decors.json",
+      "sha256": "b4b53bb539a69b693184f7b9f8de36398b3a715983c4120361947529e8c4f040",
+      "size": 4792
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Japanese/doors.json",
+      "sha256": "25014039b0c9ccf7cc35e6a04e8465f7a67caa5fb95a3ab92754d314c08ca23f",
+      "size": 2869
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Japanese/dvergr.json",
+      "sha256": "202a4e77e87630b783b7169fdc34c7b5bb8de0c47afa4c92d05ce3c9b5ac7f15",
+      "size": 6448
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Japanese/misc.json",
+      "sha256": "c5470b39f4b8ad0183d47f228abca7fed1b45c3264e1e7984bc0ef13d0e04a43",
+      "size": 1364
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Japanese/pieces.json",
+      "sha256": "576bd648fdba194825eab4d6149c451f18e867c01808ea9f3f3cd6352f5ea39e",
+      "size": 17818
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Korean/big.json",
+      "sha256": "679625eef1cff720b56f071d823a0c709b37874a69b4a20907e9eb444f86dd0b",
+      "size": 7506
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Korean/decors.json",
+      "sha256": "7daf2ed45fdc1029e88e9103f37e091269328ef404c81cc477f71b30e849b095",
+      "size": 4336
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Korean/doors.json",
+      "sha256": "f4fa0628b44830a9bc8a36193e6fab00d6c19b0cc43ae005d98dd20811b34401",
+      "size": 2726
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Korean/dvergr.json",
+      "sha256": "49dbc530053e8227a62570c7c266a2ec3f3872c36882252c7357959343c1f8a1",
+      "size": 6355
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Korean/misc.json",
+      "sha256": "5716238dc9a0a28b5523baf8e3eadd15d127d5fb661b8bbe199bf4da22340bb6",
+      "size": 1323
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Korean/pieces.json",
+      "sha256": "9ae48abffb8589a00adef561726821a143f28b89d5741f2d58237ffe1fa8397f",
+      "size": 17316
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Polish/big.json",
+      "sha256": "3c82cd1271a576c3965b144e2ece445b6fd6d8ba541ff16d066d8142ce706630",
+      "size": 8305
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Polish/decors.json",
+      "sha256": "d99af73434e7160e52d8f46a6b3f524f657e82e29aff80fc42c236200407b9f9",
+      "size": 4584
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Polish/doors.json",
+      "sha256": "81bc95b357d1a4a200951d7f9ddf74ce79fb48c5c5e641ef5543d7b6af1df3ff",
+      "size": 2581
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Polish/dvergr.json",
+      "sha256": "b891f7c2899e91eb2b7577d00ed3c60627cc1cc5673032c7224472f769a8fb35",
+      "size": 4988
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Polish/misc.json",
+      "sha256": "631d10bcc9e64ba182dcc4e49b00f5b6e27c548a79e8aa9732ac1ce91852d382",
+      "size": 1331
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Polish/pieces.json",
+      "sha256": "7261bc0041e0c0b2fe767a2f01353272e675f034dd99b2698840da9f0c0a61ee",
+      "size": 19778
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Portuguese_Brazilian/big.json",
+      "sha256": "ab9b724a91c4d48ccd4c6127994f475555cd3bebac47286557d8ef5e7f4a32fe",
+      "size": 7988
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Portuguese_Brazilian/decors.json",
+      "sha256": "7a6614c9dad0ab6716e1144f709dac74ce69da74eb97c15bf910d898531f08e8",
+      "size": 4592
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Portuguese_Brazilian/doors.json",
+      "sha256": "4d99f4f2ccaa03c4cdc79b7988b188f32d5b31e79eb07a4ef0ee88d04d0f4567",
+      "size": 2671
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Portuguese_Brazilian/dvergr.json",
+      "sha256": "328b2854a035b6d154c915f7c439664de9f9c7db5cd67b827e942204bd38becd",
+      "size": 6043
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Portuguese_Brazilian/misc.json",
+      "sha256": "075ecf37b4121cee49bd5776593c3a94162e2eca10e3abaf1a21dc75941aa7b2",
+      "size": 1339
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Portuguese_Brazilian/pieces.json",
+      "sha256": "943051cf804886e8190eea78390c3e51d2628b866128f654ed5f042753448833",
+      "size": 18551
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Russian/big.json",
+      "sha256": "473b0b5924d7a8d8efee94febbd68dc83a794cfecc52333491d66816eeba2427",
+      "size": 10809
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Russian/decors.json",
+      "sha256": "3385f9c5b6f1b9716f675915fda3e8c86dbac42bc2dce774a2e1e97fb53e6e26",
+      "size": 6317
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Russian/doors.json",
+      "sha256": "d0a355bff95abfdb750a3d6697698d5fd3d227cbe0f01a9b68d2353c592f4b8e",
+      "size": 3685
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Russian/dvergr.json",
+      "sha256": "e43270e4fca25b465f07863a9ed4b8a54c2de8aa8de337baddd50c93747a5b1e",
+      "size": 8239
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Russian/misc.json",
+      "sha256": "6c40dc6a723d2e83f4e3c4a8c90c7f0c8aa3866dc7676b73b4c8073e58d32c60",
+      "size": 1732
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Russian/pieces.json",
+      "sha256": "b637aecd1f28f143ebc45b93100bf18886238cb7fb862d9d04a900508e540d1f",
+      "size": 25078
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Spanish/big.json",
+      "sha256": "55f681761238b9078c68590493387e2606f4c546ea2a2f93583f3fb2753507f0",
+      "size": 7868
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Spanish/decors.json",
+      "sha256": "a65cf08585da51b6e73672c982ce505088a3ff6ed765c3df2d1d6ddb949949d0",
+      "size": 4636
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Spanish/doors.json",
+      "sha256": "1595b9d46884dc97b3cdb9c562f0a26ea6808ee6f7492ddf0d3090dea01f84e4",
+      "size": 2657
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Spanish/dvergr.json",
+      "sha256": "475719546681a4b673193d0148f84a0a2b5524185cdb4df3d18a4f626fa48fe1",
+      "size": 6146
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Spanish/misc.json",
+      "sha256": "bc332bf3fcf8cb477d4a518811d8e0136834d5d89d9d7b3da0ccd645e80f736c",
+      "size": 1313
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Spanish/pieces.json",
+      "sha256": "58aabeabe6e75fcea2e1eb5614a475c22974310b0d610c3d16c58a4d1c746486",
+      "size": 18541
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/OdinArchitect.dll",
+      "sha256": "34bb1d55fcc9fb99223e74d07dd107890db757cd51dfbc565824d9610fecd30e",
+      "size": 21328384
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinArchitect/README.md",
+      "sha256": "daebd3397cdb4536efb762299a9bc8b17423bd7d6c88abba09bdf9b27ddf02a1",
+      "size": 4664
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinHorse/CHANGELOG.md",
+      "sha256": "b1dfcf51edab77780a523cbd178722d4a244c6b5473a563f23d4106a45cac8f6",
+      "size": 11637
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinHorse/icon.png",
+      "sha256": "cab9e25b2db6dbf11dd83f1f3a2dea66e5bf16a2bd89bc817ad108496a2b2a73",
+      "size": 90526
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinHorse/manifest.json",
+      "sha256": "f8dd2471bbfba4eff2c9ff6be16847aebbea504a5609b45a37bc5521b70e3a8c",
+      "size": 291
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinHorse/OdinHorse.dll",
+      "sha256": "c84f26225dba2a12edfc4515b420baede4c4c69da7e353537fd471d7c0721310",
+      "size": 15693312
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinHorse/README.md",
+      "sha256": "9db2dea263b07d51eea90f53f037ea800b4dc2ba624033b0c5252bbb0e15539e",
+      "size": 13457
+    },
+    {
+      "path": "BepInEx/plugins/OdinPlus-OdinHorse/SaddleAndTaming.md",
+      "sha256": "60676004932463fecbd312f66736c37b14c61769b2fb2473314e7851e2ce8088",
+      "size": 344
     },
     {
       "path": "BepInEx/plugins/RandyKnapp-EpicLoot/CHANGELOG.md",
@@ -2598,6 +3118,36 @@
       "size": 40696
     },
     {
+      "path": "BepInEx/plugins/shudnal-ProtectiveWards/CHANGELOG.md",
+      "sha256": "4d5607b27943068aac505f65453d4e2634cdaac3e2611d13d6aa207dbce68cb0",
+      "size": 14829
+    },
+    {
+      "path": "BepInEx/plugins/shudnal-ProtectiveWards/icon.png",
+      "sha256": "b9e12e51287c8b3712e1947192aa37c2fa3d50eeff82f56b8b4ab261c3adad79",
+      "size": 126636
+    },
+    {
+      "path": "BepInEx/plugins/shudnal-ProtectiveWards/manifest.json",
+      "sha256": "cec7cbcbcc7763290a6ba15f9ad713e87dd96d391578e5dc8f62a76296902638",
+      "size": 522
+    },
+    {
+      "path": "BepInEx/plugins/shudnal-ProtectiveWards/Protective Wards.English.json",
+      "sha256": "16ee7208331fea2fc761b3d97fb098b459d2ee587355fd7ff5da9a7cc851a2ea",
+      "size": 11803
+    },
+    {
+      "path": "BepInEx/plugins/shudnal-ProtectiveWards/ProtectiveWards.dll",
+      "sha256": "877b72ff6476eea7a76857cc5712d525de17c267a055998189e9d780ddd1b288",
+      "size": 559104
+    },
+    {
+      "path": "BepInEx/plugins/shudnal-ProtectiveWards/README.md",
+      "sha256": "30b615dc25a33835cec74361c39c73e81e28b38148987b701fa8b4cf0066e280",
+      "size": 26037
+    },
+    {
       "path": "BepInEx/plugins/sighsorry-Clan/CHANGELOG.md",
       "sha256": "9d173f64b59d029d8b5f3ee6087f3ecd73f080dfe741ccef7465a43ad09509b6",
       "size": 12535
@@ -2658,25 +3208,59 @@
       "size": 331
     },
     {
-      "path": "BepInEx/plugins/southsil-SouthsilArmor/icon.png",
-      "sha256": "fee909a7fa7ff79ead3c452c121a98e8f87d9fe9349e2d5f52e4972bb9d6555b",
-      "size": 76152
+      "path": "BepInEx/plugins/TastyChickenLegs-AutomaticFuel/AutomaticFuel.dll",
+      "sha256": "2eec30b1bc0bd2aa8b84adbb6cad8aea3fa19b9e11c56498410f05ef98308f22",
+      "size": 717824
     },
     {
-      "path": "BepInEx/plugins/southsil-SouthsilArmor/manifest.json",
-      "sha256": "d30bc7ee932c2d2fe9ae52f10d00ba86c46f84af4f6c0f94d11a5a32b27c8eb9",
-      "size": 250
+      "path": "BepInEx/plugins/TastyChickenLegs-AutomaticFuel/CHANGELOG.md",
+      "sha256": "b7e72a37409b5475d2aca5ba9ab3ddbbdda041bea969c4b24faa201e75dd27ab",
+      "size": 1623
     },
     {
-      "path": "BepInEx/plugins/southsil-SouthsilArmor/README.md",
-      "sha256": "0ef0b819f3bc0f90fb63fb43bd5d55494404346c661b379ca7e33bc7991a5726",
-      "size": 20374
+      "path": "BepInEx/plugins/TastyChickenLegs-AutomaticFuel/icon.png",
+      "sha256": "b3ed0b334a74ec9312b0d618cdf749a6975d9e6bbf31a78cc9a4b1acb1ded3d8",
+      "size": 120278
     },
     {
-      "path": "BepInEx/plugins/southsil-SouthsilArmor/SouthsilArmor.dll",
-      "sha256": "0e49ce06e3ca0f8dee34c16548079b600287666500aca5d78bd2288def368c7e",
-      "size": 95099904,
-      "url": "https://github.com/nirukz-inp/valheim-mod-repo/releases/download/mods-large/0e49ce06e3ca_SouthsilArmor.dll"
+      "path": "BepInEx/plugins/TastyChickenLegs-AutomaticFuel/manifest.json",
+      "sha256": "5a0dc4d90a012b95cdbf1f1793c8296989857616cbcafcbf77f521a0ab8ce8f3",
+      "size": 418
+    },
+    {
+      "path": "BepInEx/plugins/TastyChickenLegs-AutomaticFuel/README.md",
+      "sha256": "8b771a610f0b278ef51c9f1e2cab9300711a3e29669dc782439ce56b9c905782",
+      "size": 12023
+    },
+    {
+      "path": "BepInEx/plugins/TastyChickenLegs-AutomaticFuel/Translations/Chinese.yml",
+      "sha256": "fcc33f9ef09c2dc9c00781e8b2e4b4988e1cc405cff361748fa2e10843e60bea",
+      "size": 14193
+    },
+    {
+      "path": "BepInEx/plugins/TastyChickenLegs-AutomaticFuel/Translations/English.json",
+      "sha256": "e09935b6912246767be13c337c96faddfca5b98f46ee9de70382276fe0910a25",
+      "size": 14049
+    },
+    {
+      "path": "BepInEx/plugins/TastyChickenLegs-AutomaticFuel/Translations/French.yml",
+      "sha256": "9d36f1dd5fa6d21f6764e3a7aacec23d21f12617e4a0dc2865743c7b709573af",
+      "size": 17482
+    },
+    {
+      "path": "BepInEx/plugins/TastyChickenLegs-AutomaticFuel/Translations/German.yml",
+      "sha256": "8830e4daf7d40f7186332dd00608dbc9f0f132f30eced7a031af1074340e4b7d",
+      "size": 13967
+    },
+    {
+      "path": "BepInEx/plugins/TastyChickenLegs-AutomaticFuel/Translations/Hindi.yml",
+      "sha256": "9e60a28dfa98071baa8cbc4548bc00f40d7e7c17c2ca9732cb845b3f9f65d95a",
+      "size": 28496
+    },
+    {
+      "path": "BepInEx/plugins/TastyChickenLegs-AutomaticFuel/Translations/Spanish.yml",
+      "sha256": "27959c2080818ed932cf711740c1ffa6031c4db36c424af25c3a9a22bfd7e848",
+      "size": 16959
     },
     {
       "path": "BepInEx/plugins/Therzie-Armory/Armory.dll",
@@ -2756,27 +3340,27 @@
       "url": "https://github.com/nirukz-inp/valheim-mod-repo/releases/download/mods-large/8d9699efa0aa_Warfare.dll"
     },
     {
-      "path": "BepInEx/plugins/Travio-Travs_Valheim_Server_NPCs_and_Marketplace/CHANGELOG.md.old",
+      "path": "BepInEx/plugins/Travio-Travs_Valheim_Server_NPCs_and_Marketplace/CHANGELOG.md",
       "sha256": "64ecf8fc449ae0b9faeb13a84574490fc684e4dff9cac25cf080f979d5846309",
       "size": 5299
     },
     {
-      "path": "BepInEx/plugins/Travio-Travs_Valheim_Server_NPCs_and_Marketplace/icon.png.old",
+      "path": "BepInEx/plugins/Travio-Travs_Valheim_Server_NPCs_and_Marketplace/icon.png",
       "sha256": "7fcb48b755b6550d86a1edc0b71eafd729bd3c01deacc7c5f70692ff731ff8c8",
       "size": 13619
     },
     {
-      "path": "BepInEx/plugins/Travio-Travs_Valheim_Server_NPCs_and_Marketplace/manifest.json.old",
+      "path": "BepInEx/plugins/Travio-Travs_Valheim_Server_NPCs_and_Marketplace/manifest.json",
       "sha256": "07ef879b24d91675927120d3b533df79df14ad161543b7097e74e88cc70e7252",
       "size": 554
     },
     {
-      "path": "BepInEx/plugins/Travio-Travs_Valheim_Server_NPCs_and_Marketplace/README.md.old",
+      "path": "BepInEx/plugins/Travio-Travs_Valheim_Server_NPCs_and_Marketplace/README.md",
       "sha256": "b3c465b10ff0739231667a098a824f8fcead939490314f056bf9d21aff9c8e70",
       "size": 12311
     },
     {
-      "path": "BepInEx/plugins/Travio-Travs_Valheim_Server_NPCs_and_Marketplace/TravsServerNPCs/TravsServerNPCs.dll.old",
+      "path": "BepInEx/plugins/Travio-Travs_Valheim_Server_NPCs_and_Marketplace/TravsServerNPCs/TravsServerNPCs.dll",
       "sha256": "96bbe3386321dac2632c5a1b509729ad40caab6cc6b7077ce8a5eea663bb94a8",
       "size": 517632
     },

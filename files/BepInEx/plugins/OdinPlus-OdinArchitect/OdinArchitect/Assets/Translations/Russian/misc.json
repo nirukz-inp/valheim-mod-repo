@@ -1,0 +1,29 @@
+{
+	"odin_hammer": "Молот Одина",
+	"odin_hammer_desc": "Идеально сбалансированная рукоять, невероятно сбалансированная головка - всё для того, чтобы вы могли строить больше. По легенде, сам Архитектор Одина строил им своими руками.",
+
+	"food_smelter": "Продвинутая кухонная станция",
+	"food_smelter_desc": "Автоматизированная кухонная станция",
+	"food_smelter_additem": "Добавить еду",
+	"food_smelter_empty": "Пусто",
+	"rae_bird_house": "Скворечник",
+	"rae_bird_house_desc": "Этот скворечник даст вам перья",
+	"piece_rae_bird_name": "Скворечник",
+	"piece_rae_bird_add": "Дать червей",
+	"piece_rae_bird_empty": "Птицы голодны",
+	"rae_fish_trap": "Рыболовная ловушка",
+	"rae_fish_trap_desc": "Простая рыболовная ловушка",
+	"rae_fish_trap_name": "Рыболовная ловушка",
+	"rae_fish_trap_add": "Дать червей",
+	"rae_fish_trap_empty": "Червей нет",
+	"rae_compost": "Примитивный компост",
+	"rae_compost_desc": "Наполните хвостами шейки и сырым мясом, чтобы получить червей",
+	"rae_compost_name": "Примитивный компост",
+	"rae_compost_add": "Добавить отходы",
+	"rae_compost_empty": "Отходов нет",
+
+	"hud_snappoint_left": "Слева",
+	"hud_snappoint_right": "Справа",
+	"hud_snappoint_back": "Сзади",
+	"hud_snappoint_forward": "Спереди"
+}
