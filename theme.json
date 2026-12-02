@@ -1,0 +1,23 @@
+{
+  "title": "Valheim : Atlas of Worlds",
+  "subtitle": "ตัวอัปเดตม็อดอัตโนมัติ",
+  "accentColor": "#E0A030",
+  "backgroundImage": "assets/background.jpg",
+  "logoImage": "assets/logo.png",
+  "backgroundDim": 70,
+  "playButtonText": "เข้าเกม (PLAY)",
+  "links": [
+    { "label": "Discord", "url": "https://discord.gg/gwZJNcVS" }
+  ],
+  "news": [
+    {
+      "date": "2026-12-01",
+      "title": "Top Daonation in server",
+      "body": "#GN-001 [X-Driverse] : 20 บาท"
+    },{
+      "date": "2026-12-02",
+      "title": "UPDATE 1.0.1 !!",
+      "body": "- อัพเดตเวอร์ชั่นม็อดล่าสุด 4 ตัว\n- ติดตั้งม็อดใหม่เวอร์ชั่นล่าสุด 3 ตัว\n- เพิ่ม itemstack 5 เท่า\n- ลดน้ำหนักของไอเทมทุกชนิด 50%\n- แก้ไขอาการแลคและดีเลย์เมื่ออยู่กันหลายคน\n- แก้ไขการลดดาเมจเมื่ออยู่กันหลายคน\n- แก้ไขการเพิ่มเกราะและเลือดมอนเตอร์เมื่ออยู่กันหลายคน\n- เพิ่มขนาดกระเป๋าจากเดิม 4 ช่องกลายเป็น 6 ช่อง"
+    }
+  ]
+}
