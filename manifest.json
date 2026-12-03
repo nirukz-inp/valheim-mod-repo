@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-03T14:56:20.5733274Z",
+  "generatedAt": "2026-12-03T15:12:08.6006643Z",
   "files": [
     {
       "path": "BepInEx/config/adrian.valheim.marketplace.cfg",
@@ -2594,31 +2594,6 @@
       "size": 4356
     },
     {
-      "path": "BepInEx/plugins/friendly_neighbor-CraftFromContainers/CHANGELOG.md",
-      "sha256": "54346046bd88583585eda6cee9ca6d888b5366fd55abfc0c3e2b0c8f397887fe",
-      "size": 2494
-    },
-    {
-      "path": "BepInEx/plugins/friendly_neighbor-CraftFromContainers/CraftFromContainers/CraftFromContainers.dll",
-      "sha256": "98db063ee83078bed4a9fa4344da119741eecfaa510404ff4f1a43a20b6ad2b2",
-      "size": 69632
-    },
-    {
-      "path": "BepInEx/plugins/friendly_neighbor-CraftFromContainers/icon.png",
-      "sha256": "f13adc0abc38fa153934497d92ee4d0016cbd49e939d1df2523b1538fd8d8751",
-      "size": 174626
-    },
-    {
-      "path": "BepInEx/plugins/friendly_neighbor-CraftFromContainers/manifest.json",
-      "sha256": "d80082a47701b3de5223ffb82529e8b14a8ff5ebaedf9efe5919daf8bfdb851d",
-      "size": 349
-    },
-    {
-      "path": "BepInEx/plugins/friendly_neighbor-CraftFromContainers/README.md",
-      "sha256": "e1eeefe4a230158b16bf7d0dfbcc150414f1d4b986a7884a4b6893ff806de754",
-      "size": 15007
-    },
-    {
       "path": "BepInEx/plugins/ishid4-BetterArchery/BetterArchery.dll",
       "sha256": "86d9594c2151e2afe56b609e34cb398d27ea2e6bcba6ff360c12568bf1285c54",
       "size": 1286144
@@ -3775,6 +3750,31 @@
       "path": "BepInEx/plugins/treextr-PathOfValheiman/README.md",
       "sha256": "911f9843b9e39d4bcce5ee7000e59a088876e271eaee840804cbbb582824dd02",
       "size": 1893
+    },
+    {
+      "path": "BepInEx/plugins/UnderHeiz-CraftFromContainers/CHANGELOG.md",
+      "sha256": "5cc0227177172fdb527f19d0a3ca819f445007ef0824bdf449d3c9d2dff084be",
+      "size": 5024
+    },
+    {
+      "path": "BepInEx/plugins/UnderHeiz-CraftFromContainers/CraftFromContainers.dll",
+      "sha256": "7b7edd90d44542bcdd29de3c7ca69d4a1c40bba576b361d3ab005f5500a3fcdd",
+      "size": 44032
+    },
+    {
+      "path": "BepInEx/plugins/UnderHeiz-CraftFromContainers/icon.png",
+      "sha256": "4a6b949a20a9fab02b7c6210fd09d10512ad6943e3619f7aa685b527146493c5",
+      "size": 64215
+    },
+    {
+      "path": "BepInEx/plugins/UnderHeiz-CraftFromContainers/manifest.json",
+      "sha256": "6d635177f3e8d5eef58504ecf027d0a4d444fc35e1ac1a05c4ad22c77771dccc",
+      "size": 307
+    },
+    {
+      "path": "BepInEx/plugins/UnderHeiz-CraftFromContainers/README.md",
+      "sha256": "37dcd56329a2f4e958a89cbc28dd4a02dae68875483b4c7e68001a759a7df78d",
+      "size": 3905
     },
     {
       "path": "BepInEx/plugins/ValheimModding-Jotunn/CHANGELOG.md",
