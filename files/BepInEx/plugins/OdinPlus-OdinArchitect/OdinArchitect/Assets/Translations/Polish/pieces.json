@@ -351,5 +351,7 @@
 	"rae_BlackMarble_battlement_half_1m": "Mur z krenelażem z czarnego marmuru (½)",
 	"rae_BlackMarble_battlement_half_1m_desc": "Skrócona długość (1 m): mur z krenelażem.",
 	"rae_BlackMarble_battlement_stair_2m": "Mur z krenelażem z czarnego marmuru (Schody)",
-	"rae_BlackMarble_battlement_stair_2m_desc": "Mur z krenelażem podąża za nachyleniem schodów (1 wysokości na 2 długości)."
+	"rae_BlackMarble_battlement_stair_2m_desc": "Mur z krenelażem podąża za nachyleniem schodów (1 wysokości na 2 długości).",
+	"rae_darkwood_beam_1": "Belka z ciemnego drewna 1 m",
+	"rae_darkwood_beam_1_desc": "Krótka belka z ciemnego drewna."
 }

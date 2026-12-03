@@ -1,0 +1,11 @@
+{
+  "name": "SeneaL_UI",
+  "author_name": "seneaL",
+  "version_number": "1.2.10",
+  "website_url": "https://discord.gg/xPQkzYJYc",
+  "description": "Complete Valheim UI redesign: HUD, inventory with equipment and quick slots, chests, crafting, build menu, world map, character windows, in-game settings. The server sets the gameplay rules.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2202",
+    "seneaL-SeneaL_API-1.2.0"
+  ]
+}

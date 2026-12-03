@@ -334,5 +334,7 @@
 	"rae_BlackMarble_battlement_half_1m": "黒大理石の胸壁 (½)",
 	"rae_BlackMarble_battlement_half_1m_desc": "短縮長（1m）：胸壁。",
 	"rae_BlackMarble_battlement_stair_2m": "黒大理石の胸壁 (階段)",
-	"rae_BlackMarble_battlement_stair_2m_desc": "胸壁。階段の傾斜に沿います（長さ2に対して高さ1）。"
+	"rae_BlackMarble_battlement_stair_2m_desc": "胸壁。階段の傾斜に沿います（長さ2に対して高さ1）。",
+	"rae_darkwood_beam_1": "黒木の梁 1m",
+	"rae_darkwood_beam_1_desc": "短い黒木の梁。"
 }

@@ -334,5 +334,7 @@
 	"rae_BlackMarble_battlement_half_1m": "검은 대리석 흉벽 (½)",
 	"rae_BlackMarble_battlement_half_1m_desc": "줄인 길이(1m): 흉벽.",
 	"rae_BlackMarble_battlement_stair_2m": "검은 대리석 흉벽 (계단)",
-	"rae_BlackMarble_battlement_stair_2m_desc": "흉벽. 계단의 경사를 따릅니다(길이 2당 높이 1)."
+	"rae_BlackMarble_battlement_stair_2m_desc": "흉벽. 계단의 경사를 따릅니다(길이 2당 높이 1).",
+	"rae_darkwood_beam_1": "흑목 들보 1m",
+	"rae_darkwood_beam_1_desc": "짧은 흑목 들보."
 }

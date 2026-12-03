@@ -334,5 +334,7 @@
 	"rae_BlackMarble_battlement_half_1m": "Muro merlato in marmo nero (½)",
 	"rae_BlackMarble_battlement_half_1m_desc": "Lunghezza ridotta (1 m): muro merlato.",
 	"rae_BlackMarble_battlement_stair_2m": "Muro merlato in marmo nero (Scala)",
-	"rae_BlackMarble_battlement_stair_2m_desc": "Muro merlato che segue la pendenza della scala (1 di altezza ogni 2 di lunghezza)."
+	"rae_BlackMarble_battlement_stair_2m_desc": "Muro merlato che segue la pendenza della scala (1 di altezza ogni 2 di lunghezza).",
+	"rae_darkwood_beam_1": "Trave in legno scuro 1 m",
+	"rae_darkwood_beam_1_desc": "Una corta trave in legno scuro."
 }

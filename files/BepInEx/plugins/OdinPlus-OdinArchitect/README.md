@@ -45,7 +45,6 @@
 <ol style="color: #c0c0c0;">
     <li>Ensure you have the latest <b>BepInEx</b> and <b>Jotunn (JVL)</b> installed.</li>
     <li>Place the <b>OdinArchitect</b> folder directly into: <code>Bepinex/plugins/</code></li>
-    <li><b>AzuAnticheat Notice:</b> Make sure to include <code>OALanternFix.dll</code> in your plugin folders and whitelists/greylists.</li>
 </ol>
 
 <h2 style="color: #c09d5c; border-bottom: 2px solid #4a3f35; padding-bottom: 5px;">DISTRIBUTION:</h2>

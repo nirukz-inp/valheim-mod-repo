@@ -334,5 +334,7 @@
 	"rae_BlackMarble_battlement_half_1m": "Muro almenado de mármol negro (½)",
 	"rae_BlackMarble_battlement_half_1m_desc": "Longitud reducida (1 m): muro almenado.",
 	"rae_BlackMarble_battlement_stair_2m": "Muro almenado de mármol negro (Escalera)",
-	"rae_BlackMarble_battlement_stair_2m_desc": "Muro almenado que sigue la pendiente de la escalera (1 de altura por 2 de largo)."
+	"rae_BlackMarble_battlement_stair_2m_desc": "Muro almenado que sigue la pendiente de la escalera (1 de altura por 2 de largo).",
+	"rae_darkwood_beam_1": "Viga de madera oscura 1 m",
+	"rae_darkwood_beam_1_desc": "Una viga corta de madera oscura."
 }

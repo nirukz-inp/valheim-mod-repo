@@ -334,5 +334,7 @@
 	"rae_BlackMarble_battlement_half_1m": "Black Marble Battlement (Half)",
 	"rae_BlackMarble_battlement_half_1m_desc": "Half-length (1 m) battlement.",
 	"rae_BlackMarble_battlement_stair_2m": "Black Marble Battlement (Stair)",
-	"rae_BlackMarble_battlement_stair_2m_desc": "Battlement that follows the slope of the stairs (rise 1 over run 2)."
+	"rae_BlackMarble_battlement_stair_2m_desc": "Battlement that follows the slope of the stairs (rise 1 over run 2).",
+	"rae_darkwood_beam_1": "Darkwood beam 1m",
+	"rae_darkwood_beam_1_desc": "A short darkwood beam."
 }

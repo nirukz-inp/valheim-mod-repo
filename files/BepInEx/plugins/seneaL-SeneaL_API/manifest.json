@@ -1,0 +1,10 @@
+{
+  "name": "SeneaL_API",
+  "author_name": "seneaL",
+  "version_number": "1.2.0",
+  "website_url": "https://discord.gg/xPQkzYJYc",
+  "description": "Public API for Valheim UI mods: notices, dialogs and HUD elements, with a bridge that routes the game's own windows to any UI that registers as a provider.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2202"
+  ]
+}

@@ -334,5 +334,7 @@
 	"rae_BlackMarble_battlement_half_1m": "Muro ameado de mármore negro (½)",
 	"rae_BlackMarble_battlement_half_1m_desc": "Comprimento reduzido (1 m): muro ameado.",
 	"rae_BlackMarble_battlement_stair_2m": "Muro ameado de mármore negro (Escada)",
-	"rae_BlackMarble_battlement_stair_2m_desc": "Muro ameado que acompanha a inclinação da escada (1 de altura para 2 de comprimento)."
+	"rae_BlackMarble_battlement_stair_2m_desc": "Muro ameado que acompanha a inclinação da escada (1 de altura para 2 de comprimento).",
+	"rae_darkwood_beam_1": "Viga de madeira escura 1 m",
+	"rae_darkwood_beam_1_desc": "Uma viga curta de madeira escura."
 }

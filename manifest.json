@@ -1,7 +1,12 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-02T04:46:15.5189622Z",
+  "generatedAt": "2026-12-03T14:56:20.5733274Z",
   "files": [
+    {
+      "path": "BepInEx/config/adrian.valheim.marketplace.cfg",
+      "sha256": "af8152ede15723014834067435cc8a3c8520fc9012408b079f3ca7eb25db15ed",
+      "size": 6623
+    },
     {
       "path": "BepInEx/config/aedenthorn.CraftFromContainers.cfg",
       "sha256": "394f24c9edd0fadbb9c264ddffa562eb04f3e115240b5dbdb21f9abc607f9f82",
@@ -893,6 +898,16 @@
       "size": 5592
     },
     {
+      "path": "BepInEx/config/blacks7ar.GunzNBullets.cfg",
+      "sha256": "1a9baf5da7a59a8fec9338ceb21f89b0a409ad024141cda6ed0a060ffc87dd61",
+      "size": 88416
+    },
+    {
+      "path": "BepInEx/config/brom8.beyond.cfg",
+      "sha256": "bd953dafc303e1067636979825a6868a13dd111cbac0e5c6f84ae2e49c7da924",
+      "size": 7224
+    },
+    {
       "path": "BepInEx/config/Clan/emblems/bajjes.png",
       "sha256": "82fd20344272f2f9a893423a04516041d23bec4f038209bbd5f36b27ae94eac8",
       "size": 62410
@@ -1373,6 +1388,11 @@
       "size": 19860
     },
     {
+      "path": "BepInEx/config/CW_Jesse.BetterNetworking.cfg",
+      "sha256": "51c7e432d5335d6021af6cca9abb74546d9f6f16e4d9dc3bfc1b92afe2d388ec",
+      "size": 2705
+    },
+    {
       "path": "BepInEx/config/dev.crystal.pathfinder.cfg",
       "sha256": "faf382aaec8910b2620c72605bbb36aa9048889b3e55816247818e867d0c18bf",
       "size": 3499
@@ -1478,6 +1498,11 @@
       "size": 27311
     },
     {
+      "path": "BepInEx/config/goldenrevolver.quick_stack_store.cfg",
+      "sha256": "2c44c7da4eec2683acf98c04196524721f3acb942ea49fb2cb0c4fd2e163f231",
+      "size": 21737
+    },
+    {
       "path": "BepInEx/config/ishid4.mods.betterarchery.cfg",
       "sha256": "c0e8764c9818407323ab9bd5e5bcbc2b41606cd8e8fa4daaf72e1cacaa298437",
       "size": 8586
@@ -1489,13 +1514,23 @@
     },
     {
       "path": "BepInEx/config/kg.ValheimEnchantmentSystem.cfg",
-      "sha256": "cea35a5e2ed46862aa9dbdd4f66ad07c5b4bc20fdfb7d058346c7fe041c1c34b",
-      "size": 24650
+      "sha256": "c2a8323d49c09dc6229e4b48773ae9f2e2e1ac5f455c1cc9cb38533a5451b881",
+      "size": 24654
     },
     {
       "path": "BepInEx/config/local.valheim.azucraftyboxesbuildingonly.cfg",
       "sha256": "74ee786fe096f546a516fe9a039cc7d52367aa34860c497b80906c5b29a52c3a",
       "size": 2316
+    },
+    {
+      "path": "BepInEx/config/M2Valheim.SocialSystem.cfg",
+      "sha256": "557e1887d761ce8c408addc62fc12471e6810c25a3d8d3037607be19ef3deafc",
+      "size": 25074
+    },
+    {
+      "path": "BepInEx/config/Marketplace/Dedicated.dat",
+      "sha256": "3edc1e2d1b1566b85f1f5be51d77f53e8c0789266a962815a3df61a60fbabd3b",
+      "size": 48
     },
     {
       "path": "BepInEx/config/MarketplaceAndServerNPCs.Portuguese_Brazilian.yml",
@@ -1504,8 +1539,28 @@
     },
     {
       "path": "BepInEx/config/MidnightsFX.StarLevelSystem.cfg",
-      "sha256": "df10a63072d60f3fe7b3e1f40ddf2512ef6359158126327ef995b500371bc33b",
+      "sha256": "f0c8b3a9ea5ba329306fd8a0add87d382ae28a851028632c62101bb1e51c391d",
       "size": 48298
+    },
+    {
+      "path": "BepInEx/config/net.mtnewton.itemstacks.cfg",
+      "sha256": "08ff7e4d79bf2481f641efc6d578f1bdf477a2b6e1bedf83dedf21adcb3d2ef4",
+      "size": 233403
+    },
+    {
+      "path": "BepInEx/config/Raelaziel.OdinArchitect.cfg",
+      "sha256": "56233ccf19524921ed66dec19e3fa2454b209dcee5757ed143f53d3ba32a278b",
+      "size": 288722
+    },
+    {
+      "path": "BepInEx/config/Raelaziel.OdinHorse.cfg",
+      "sha256": "c8765dcbe2d9b078e7a8830adf659889eeb87f415b262bb9afe77253d549cbb2",
+      "size": 143563
+    },
+    {
+      "path": "BepInEx/config/Raelaziel.OdinHorse.MountSeats.yml",
+      "sha256": "5e07aa475f7079db8c1aa23c170abab12733511468fb3c813d063a654dd40eac",
+      "size": 1527
     },
     {
       "path": "BepInEx/config/randyknapp.mods.epicloot.cfg",
@@ -1514,7 +1569,7 @@
     },
     {
       "path": "BepInEx/config/randyknapp.mods.equipmentandquickslots.cfg",
-      "sha256": "4c11bf6ebfae5fccd7081f0ce2e728633bd506dcdbc71d17ebcae786b6e25575",
+      "sha256": "c2bf8b1b8d0e465cc712bdbb5454479c445c1e68eec0b46dcb59534970b800a7",
       "size": 13282
     },
     {
@@ -1524,8 +1579,8 @@
     },
     {
       "path": "BepInEx/config/RustyMods.Almanac.cfg",
-      "sha256": "13cd595bb73243cd1df55016d1d6b88e4b45407e3b13765c0db4f090b02ac06a",
-      "size": 14899
+      "sha256": "7e0ed307a91dfd2890999c440ec1230810ca1ee0db61ab4286a1b29936469ba8",
+      "size": 14935
     },
     {
       "path": "BepInEx/config/RustyMods.AlmanacClasses.cfg",
@@ -1551,6 +1606,11 @@
       "path": "BepInEx/config/shudnal.ConditionalConfigSync/ConditionalConfigSync.SyncPolicy.cfg",
       "sha256": "fb139d6562de749aa7a03a28719d50c247f4e7c4688f48b0be61fcb0470062af",
       "size": 348
+    },
+    {
+      "path": "BepInEx/config/shudnal.ProtectiveWards.cfg",
+      "sha256": "0878f098e82f804977e16215d669a49d8ac14eaab68dd7d63e7cc32c15145395",
+      "size": 41180
     },
     {
       "path": "BepInEx/config/sighsorry.Clan.cfg",
@@ -1788,6 +1848,16 @@
       "size": 2739
     },
     {
+      "path": "BepInEx/config/StarLevelSystem/SavedData/ServerRaidSavedData.Dedicated-c3ff9d76.yaml",
+      "sha256": "334c8b15ef40fa26a1119d95a8f25c6f0cf6670db209b87da582f4efb765b788",
+      "size": 98
+    },
+    {
+      "path": "BepInEx/config/TastyChickenLegs.AutomaticFuel.cfg",
+      "sha256": "606f2897af08a31b9cc87e5ab0ebcebf1796a99094ada0293021f1921a26c117",
+      "size": 25537
+    },
+    {
       "path": "BepInEx/config/Therzie.Armory.cfg",
       "sha256": "7e32c78d6b55feaaf036d666f5075e212620d25584e70472d1a9473c1a0b1ae2",
       "size": 169153
@@ -2004,6 +2074,16 @@
     },
     {
       "path": "BepInEx/config/TravsServerNPCs/data/Dedicated.TravsServerNPCs.json",
+      "sha256": "dadb617d5e9bfca458e35bb803c5c6b16cd191b87df278c827b255f2bad1524c",
+      "size": 448
+    },
+    {
+      "path": "BepInEx/config/TravsServerNPCs/data/Dedicated.TravsServerNPCs.json.bak1",
+      "sha256": "dadb617d5e9bfca458e35bb803c5c6b16cd191b87df278c827b255f2bad1524c",
+      "size": 448
+    },
+    {
+      "path": "BepInEx/config/TravsServerNPCs/data/Dedicated.TravsServerNPCs.json.bak2",
       "sha256": "a8d5fedd29be9dfbe6626fe2374dc7c61f07799ecf25283e57291d366e5be2ed",
       "size": 214
     },
@@ -2224,8 +2304,13 @@
     },
     {
       "path": "BepInEx/config/vapok.mods.adventurebackpacks.cfg",
-      "sha256": "3f6efe78e99bbfa5cf382dc422d5cb0d6798176c93325c5b94c022107430cdde",
-      "size": 74703
+      "sha256": "ce3dbea5131451252c1f2bd735f05343a9daf8d0bd6915dd4a79fff2bb527833",
+      "size": 74704
+    },
+    {
+      "path": "BepInEx/config/yay.spikehimself.xportal.cfg",
+      "sha256": "95deedd3f14b1b7e7999265e9c8c6b18d6b47d9a17fe82c6b20b28af58c5b271",
+      "size": 1351
     },
     {
       "path": "BepInEx/core/0Harmony.dll",
@@ -2318,6 +2403,31 @@
       "size": 78973
     },
     {
+      "path": "BepInEx/plugins/Advize-PlantEasily/Advize_PlantEasily.dll",
+      "sha256": "9d56dae0117798e504b0bae000e4c848aeaf8642648e19ce99e36d59fa173ecb",
+      "size": 84480
+    },
+    {
+      "path": "BepInEx/plugins/Advize-PlantEasily/CHANGELOG.md",
+      "sha256": "ef6b798bf7242af6a183bc11a47cf776fb9c1fedf0ba799164da1745ce0ac030",
+      "size": 12849
+    },
+    {
+      "path": "BepInEx/plugins/Advize-PlantEasily/icon.png",
+      "sha256": "d797e4b72b683632c8c546889f068f1d5437a8e2b0500775d56d726c6ebc90f8",
+      "size": 150557
+    },
+    {
+      "path": "BepInEx/plugins/Advize-PlantEasily/manifest.json",
+      "sha256": "a3cd6ded11cc7a271690af15a3e6fb8f55e5f8a634f15ea48ae240bc42ac5de9",
+      "size": 470
+    },
+    {
+      "path": "BepInEx/plugins/Advize-PlantEasily/README.md",
+      "sha256": "c769e6c1439df7f97118e9fc1158686eb4d0e92c69f7cf699dc2e4267cf5f9a4",
+      "size": 6932
+    },
+    {
       "path": "BepInEx/plugins/blacks7ar-GunzNBullets/CHANGELOG.md",
       "sha256": "0a397f5051d7fe9bfcc7aacf61833e55f3733795164863d2e74a6731931274fd",
       "size": 782
@@ -2348,34 +2458,115 @@
       "size": 944
     },
     {
-      "path": "BepInEx/plugins/Crystal-Pathfinder/CHANGELOG.md",
-      "sha256": "326386f5b3ea2c2474905167e6504efb1fccc53784addc0e5c64309b85a3dfa5",
-      "size": 2828
+      "path": "BepInEx/plugins/Brom8-Beyond/Beyond.Core.dll",
+      "sha256": "4a86e621d5a6be3bfeb4478d6507aef2cf52ec3a5cfbef72b9a5bb9eb10a9bb1",
+      "size": 1414144
     },
     {
-      "path": "BepInEx/plugins/Crystal-Pathfinder/ConfigSync_Readme.txt",
-      "sha256": "e00c5c84399192d8ff7064456ee752c6a709de1ad9d2bb601e4be342c69e459c",
-      "size": 1792
+      "path": "BepInEx/plugins/Brom8-Beyond/Beyond.dll",
+      "sha256": "d24ab2f0e45b020f3f0f2124e5c549adbef322d70f8877eb55ba1c47f18d2613",
+      "size": 155402752,
+      "url": "https://github.com/nirukz-inp/valheim-mod-repo/releases/download/mods-large/d24ab2f0e45b_Beyond.dll"
     },
     {
-      "path": "BepInEx/plugins/Crystal-Pathfinder/icon.png",
-      "sha256": "d6b8637c8d76f29a009b0fe1be29fe832b75dc90b0963009bdb1f57329dce35b",
-      "size": 198310
+      "path": "BepInEx/plugins/Brom8-Beyond/CHANGELOG.md",
+      "sha256": "3a1f4b3279101bd6af056e8c2a51a10cf487abdf8ce41faf2ec01a660ff3b691",
+      "size": 99901
     },
     {
-      "path": "BepInEx/plugins/Crystal-Pathfinder/manifest.json",
-      "sha256": "f9bbd8b8e04f5bc12c72ee060b1ff2567256068bfce2f88cab3858fdc2882017",
-      "size": 355
+      "path": "BepInEx/plugins/Brom8-Beyond/icon.png",
+      "sha256": "128bfc97ed4fe257ec4ef07e6679fc113cc8b8cbbf69b9c8d7372f681edf39b3",
+      "size": 152227
     },
     {
-      "path": "BepInEx/plugins/Crystal-Pathfinder/Pathfinder.dll",
-      "sha256": "e09a0a825c338e87ca558600504727eb8d2d3756e00a0bc711dc5b29fcba8ddf",
-      "size": 21504
+      "path": "BepInEx/plugins/Brom8-Beyond/Localization/English.json",
+      "sha256": "78a9f731b8e88404d5829bd6e6fd85e0b6591ce9b84526521e85eb38d5cdd5c2",
+      "size": 185306
     },
     {
-      "path": "BepInEx/plugins/Crystal-Pathfinder/README.md",
-      "sha256": "21086502d7e04fafa44bf3dd2bfd7044a748abdb9a72cf448e534aceebf86a43",
-      "size": 2099
+      "path": "BepInEx/plugins/Brom8-Beyond/Localization/French.json",
+      "sha256": "ef47d00c388986bbf2c41d45a3a52ae79913fed47505f3f070c9186d0bf30601",
+      "size": 216833
+    },
+    {
+      "path": "BepInEx/plugins/Brom8-Beyond/Localization/German.json",
+      "sha256": "77d804597c85b3bc63d51dfa7da21d0f646f61d7e7abe033fdbf47ce24c81370",
+      "size": 212088
+    },
+    {
+      "path": "BepInEx/plugins/Brom8-Beyond/Localization/Italian.json",
+      "sha256": "d42f2e5b28709d3d7323e5f884f8fd42dabb13ff388f66bbf171d3aa91155fde",
+      "size": 214599
+    },
+    {
+      "path": "BepInEx/plugins/Brom8-Beyond/Localization/Russian.json",
+      "sha256": "e5fb6080bcc9e3d9a35945cd14f1822570bdc7875eca6e7307e8132dbbee132d",
+      "size": 290119
+    },
+    {
+      "path": "BepInEx/plugins/Brom8-Beyond/Localization/Spanish.json",
+      "sha256": "6cbfc08b7659615c2afe1f3a972f76b62836624d1a53311a66d82e8c49adca0a",
+      "size": 211184
+    },
+    {
+      "path": "BepInEx/plugins/Brom8-Beyond/Localization/TRANSLATING.md",
+      "sha256": "d9db14b3a6fd02de2a9ef38e624418dc7d05d7fab0f97a66dc6de8f7ee7bf582",
+      "size": 4040
+    },
+    {
+      "path": "BepInEx/plugins/Brom8-Beyond/Localization/Ukrainian.json",
+      "sha256": "1a54ef6f8947a8dc44d67915c3086a5e90d38c3b21515b738367a0f83157f4f1",
+      "size": 288331
+    },
+    {
+      "path": "BepInEx/plugins/Brom8-Beyond/manifest.json",
+      "sha256": "c3a0627a03c34a4dd700efe4e7281857040037fd4f323d60c9239f603f6dc34e",
+      "size": 550
+    },
+    {
+      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/Doom Beyond the Stars.mp3",
+      "sha256": "ea02f28239150cca06d45eeedee8955f6b822119e8fa0af3cba2198af0db3d3d",
+      "size": 4784220
+    },
+    {
+      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/Echoes of the Beyond.mp3",
+      "sha256": "a6b2eb9f77245206b5a24c87d2537b32f5b43b8d9bea040078910aa793f313f9",
+      "size": 3477275
+    },
+    {
+      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/Lost Beyond the Void.mp3",
+      "sha256": "8b21a86cfdd82030974ee703b94594781a2f2dda548e046101872743eecf0ab2",
+      "size": 4519259
+    },
+    {
+      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/Majesty Beyond the Stars.mp3",
+      "sha256": "519d748380a81177ce42ace78a570eeeaef40da7d82c6c74b81b240fb1c78b6c",
+      "size": 2845983
+    },
+    {
+      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/Monuments Beyond.mp3",
+      "sha256": "76123522abb10b82926c2d1fc0346b64a627d27fb9f51d506745d758d5506bfc",
+      "size": 2818615
+    },
+    {
+      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/Shadows of the Beyond.mp3",
+      "sha256": "429fbfcb2c079036c65ae4d2f07bb5bda549fee6718bfb2f55c0b0660a70846d",
+      "size": 4378428
+    },
+    {
+      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/The Nebula Beyond.mp3",
+      "sha256": "f131b68ed5b398b356debad8e7efee429cb6e3bced99516a8677e5659a95c916",
+      "size": 3223544
+    },
+    {
+      "path": "BepInEx/plugins/Brom8-Beyond/music/trader/Deep Space Drift.mp3",
+      "sha256": "1a34c001290f98959126a80b3b30f45b49230b9b6f4fde02380de6231d9a9b5d",
+      "size": 4613846
+    },
+    {
+      "path": "BepInEx/plugins/Brom8-Beyond/README.md",
+      "sha256": "c23ae4beb1abc5fbb618d74b58d38f696ba007abe436751b2a8706bdd3591c01",
+      "size": 10332
     },
     {
       "path": "BepInEx/plugins/CW_Jesse-BetterNetworking_Valheim/CHANGELOG.md",
@@ -2403,99 +2594,29 @@
       "size": 4356
     },
     {
-      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/CHANGELOG.md",
-      "sha256": "304ad2359573b3e37b34f6cd9c81bbe47f340595faac2d9aad39a7238ca0f1be",
-      "size": 8710
+      "path": "BepInEx/plugins/friendly_neighbor-CraftFromContainers/CHANGELOG.md",
+      "sha256": "54346046bd88583585eda6cee9ca6d888b5366fd55abfc0c3e2b0c8f397887fe",
+      "size": 2494
     },
     {
-      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/Credits",
-      "sha256": "df3a3d701f7364f3b6cffd2f1dc53c9d764e0b381449b68d98868bedb9a868dd",
-      "size": 1236
+      "path": "BepInEx/plugins/friendly_neighbor-CraftFromContainers/CraftFromContainers/CraftFromContainers.dll",
+      "sha256": "98db063ee83078bed4a9fa4344da119741eecfaa510404ff4f1a43a20b6ad2b2",
+      "size": 69632
     },
     {
-      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/icon.png",
-      "sha256": "fab7d24ea73cd5194101f486150f5d110ea9a9fb63eecf52b10f4041c95b5b87",
-      "size": 58598
+      "path": "BepInEx/plugins/friendly_neighbor-CraftFromContainers/icon.png",
+      "sha256": "f13adc0abc38fa153934497d92ee4d0016cbd49e939d1df2523b1538fd8d8751",
+      "size": 174626
     },
     {
-      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/LICENSE",
-      "sha256": "11787fe389337c83955e7aae58a54c690788d6f89561cf14e87f31daf28e5235",
-      "size": 1092
+      "path": "BepInEx/plugins/friendly_neighbor-CraftFromContainers/manifest.json",
+      "sha256": "d80082a47701b3de5223ffb82529e8b14a8ff5ebaedf9efe5919daf8bfdb851d",
+      "size": 349
     },
     {
-      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/manifest.json",
-      "sha256": "f8e8be4a3e079c3205527514cb6b8adb295097ecb6e4d0b54751213fc731374d",
-      "size": 310
-    },
-    {
-      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/QuickStackStore.Chinese.json",
-      "sha256": "920a3f7dac53e42e45a36fbb0acaf186fc119f5724f78bbf05a50a19e36fd34c",
-      "size": 1479
-    },
-    {
-      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/QuickStackStore.dll",
-      "sha256": "71ccc644da95d4fa94897968d5d90331210a574a6c65129dc8ec6032e3cf6eeb",
-      "size": 541696
-    },
-    {
-      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/QuickStackStore.English.json",
-      "sha256": "c0e39e22afc2a2547ac6d36d838cec57ecfd8ad847c025295e56dcc3a05e462f",
-      "size": 1458
-    },
-    {
-      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/QuickStackStore.French.json",
-      "sha256": "79991f19fd67e32c9e07002b5d304554a6308b995d05cb6ce0e411378485da26",
-      "size": 1605
-    },
-    {
-      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/QuickStackStore.German.json",
-      "sha256": "5bae7e1b117d7806a28506d0fe5c86d1e4cf0697f83880b658d982ebe6dc6c1d",
-      "size": 1701
-    },
-    {
-      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/QuickStackStore.Italian.json",
-      "sha256": "635e6fb8df3b711541a112d7b37ff324e393dc583d95cea9a450964f859f6168",
-      "size": 1610
-    },
-    {
-      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/QuickStackStore.Korean.json",
-      "sha256": "2ac7dec1f85f47021c242fd83a98f3a75246f07940f65bafc825091cf3e696c7",
-      "size": 1752
-    },
-    {
-      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/QuickStackStore.Polish.json",
-      "sha256": "fc1aee697765cfe7facf7054f6f3802fdbe79fb8256d4d53fd6df82956b8fa98",
-      "size": 1670
-    },
-    {
-      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/QuickStackStore.Portuguese_Brazilian.json",
-      "sha256": "162e7127236a34c96e9edf225ad70f860d36719045bad18da99f2f296e2dc7ae",
-      "size": 1591
-    },
-    {
-      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/QuickStackStore.Russian.json",
-      "sha256": "fceeea57808fc8953fbd1954d5fc0bdb3e4adf7ebde32095b221fddaf0e47687",
-      "size": 2289
-    },
-    {
-      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/QuickStackStore.Spanish.json",
-      "sha256": "62af6d30f30edec862fe8b0b74150f0b30f9041622f8ee03634d504f829c8747",
-      "size": 1611
-    },
-    {
-      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/QuickStackStore.Swedish.json",
-      "sha256": "dd26f5bbb37370059a4abe440ed45ea287e0117215797dea5583014eac9f9608",
-      "size": 1520
-    },
-    {
-      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/QuickStackStore.Ukrainian.json",
-      "sha256": "ca801f39248ba0ab36fe476efb56e356e61205886113304e92caeedf7516f5de",
-      "size": 2150
-    },
-    {
-      "path": "BepInEx/plugins/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock/README.md",
-      "sha256": "0c1f3d127b0f1c9a757a373dbd240397a4ef91782f91434ec1ed4d64e222b311",
-      "size": 12559
+      "path": "BepInEx/plugins/friendly_neighbor-CraftFromContainers/README.md",
+      "sha256": "e1eeefe4a230158b16bf7d0dfbcc150414f1d4b986a7884a4b6893ff806de754",
+      "size": 15007
     },
     {
       "path": "BepInEx/plugins/ishid4-BetterArchery/BetterArchery.dll",
@@ -2558,29 +2679,29 @@
       "size": 45102
     },
     {
-      "path": "BepInEx/plugins/j1gA-WeaponArts/CHANGELOG.md",
-      "sha256": "e598ff1b12d4a083eedf2947476c817153c166b85c567472bc4e9182bf8efa13",
-      "size": 16910
+      "path": "BepInEx/plugins/M2Valheim-SocialSystem/CHANGELOG.md",
+      "sha256": "5028ac592f50d2508a683a24085dbb501e028c1ab300d2584fe85e29277df32f",
+      "size": 1990
     },
     {
-      "path": "BepInEx/plugins/j1gA-WeaponArts/icon.png",
-      "sha256": "fcd5740d35ac72cef3f8cb9b25c55ea185a73ee6c7bdf755413b2f6fd295bd2c",
-      "size": 122494
+      "path": "BepInEx/plugins/M2Valheim-SocialSystem/icon.png",
+      "sha256": "1fba853afa25bb0b22f620a27c206def183316b3e793e1a9544dc8ecd2522e3c",
+      "size": 152459
     },
     {
-      "path": "BepInEx/plugins/j1gA-WeaponArts/manifest.json",
-      "sha256": "5dc6bb7574be107ab250e700b7ce9e267ef9d84ec99121305c9aa6f8186380e5",
-      "size": 425
+      "path": "BepInEx/plugins/M2Valheim-SocialSystem/manifest.json",
+      "sha256": "74e95baa9c26f9317e519228fbacb06e99677a9a37b3c1cdf30e485752f858a5",
+      "size": 364
     },
     {
-      "path": "BepInEx/plugins/j1gA-WeaponArts/README.md",
-      "sha256": "84462018b99c63a8bc7fc9b9b874b8f908cd2b7d2f272c4290382bdc22fdd6ff",
-      "size": 6889
+      "path": "BepInEx/plugins/M2Valheim-SocialSystem/README.md",
+      "sha256": "59a980f55b7511610ff809c4db614d93495e17badcc21fd8478fb8541521d42a",
+      "size": 6042
     },
     {
-      "path": "BepInEx/plugins/j1gA-WeaponArts/WeaponArts.dll",
-      "sha256": "e7bbce5bb1ee29d932c1820a43f45a4e5919f6484887875b9af74f717ed08781",
-      "size": 102400
+      "path": "BepInEx/plugins/M2Valheim-SocialSystem/SocialSystem.dll",
+      "sha256": "a06661ba2079eded98678b0219d89c1103e2a86bdc458e532fe1de6a8a7edcc4",
+      "size": 868352
     },
     {
       "path": "BepInEx/plugins/MidnightMods-StarLevelSystem/CHANGELOG.md",
@@ -2633,9 +2754,34 @@
       "size": 3370
     },
     {
+      "path": "BepInEx/plugins/Northarun-Marketplace/CHANGELOG.md",
+      "sha256": "10c876e0386607b9f648f05b388bcb598ab50db14ff1d08b8f3ec151c652eff3",
+      "size": 4010
+    },
+    {
+      "path": "BepInEx/plugins/Northarun-Marketplace/icon.png",
+      "sha256": "fb99538609489da98acd8ad1aeef169c46eb424afe830448043fe71968ef3aa3",
+      "size": 17872
+    },
+    {
+      "path": "BepInEx/plugins/Northarun-Marketplace/manifest.json",
+      "sha256": "bfaf63b00b1f520b3f0c4f8f38502bd230ea9190ca1cc0e41e123f87e3678e29",
+      "size": 394
+    },
+    {
+      "path": "BepInEx/plugins/Northarun-Marketplace/Marketplace.dll",
+      "sha256": "af0ab0a17e3c22f1ccf9def1330f8a0b7ddc4118d4ab64f00e94c7041e426a96",
+      "size": 142336
+    },
+    {
+      "path": "BepInEx/plugins/Northarun-Marketplace/README.md",
+      "sha256": "06f91cb6fbd13c10a0f22e313061c2435ef7e014a44ebd28a13de51507023e4d",
+      "size": 9508
+    },
+    {
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/CHANGELOG.md",
-      "sha256": "8fad9c9cfc00abb4396702ade1694450f4110d9c1c3f5a74de1df987481dd02b",
-      "size": 11717
+      "sha256": "d64035a59afcd41ab9266fafe5a46587f3a72e1fb745ef1ed1781679d9150847",
+      "size": 11797
     },
     {
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/icon.png",
@@ -2644,7 +2790,7 @@
     },
     {
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/manifest.json",
-      "sha256": "5bb54b0de05766a228332978ac8609c59087c4fe54ba97beac25137e0a28f356",
+      "sha256": "08086832d460af87df44c960901292ac00ec331e5dd28f1a7c6d92996538c19b",
       "size": 402
     },
     {
@@ -2674,8 +2820,8 @@
     },
     {
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Chinese/pieces.json",
-      "sha256": "573c212ad9863925afedbe6f16fb41223d50462c25b7f53a8f9840af7387ca65",
-      "size": 16237
+      "sha256": "01ce3834f659259e10b5b4e98c1cefc33b261b035b18e9833e41b4917819b852",
+      "size": 16344
     },
     {
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Chinese/translations.json",
@@ -2709,8 +2855,8 @@
     },
     {
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/English/pieces.json",
-      "sha256": "fa4c39de5bc4ab0edb9eca20921980ac633d488b02a3cf27389c8343cd25748e",
-      "size": 17227
+      "sha256": "22d3fedab1585fb7c79d7804707d409244273ffce27e9a3774f1072ab426360f",
+      "size": 17328
     },
     {
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/English/translations.json",
@@ -2744,8 +2890,8 @@
     },
     {
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/French/pieces.json",
-      "sha256": "147304f7ba8fceba3dbcb7b30b19a7f35db8077a7f80c44c8a2e5e37e7ca86cb",
-      "size": 18444
+      "sha256": "c18176c058c16636a9c0e606539dfc579dd9b4dd8193e7e973b1e1aa1d8aa786",
+      "size": 18563
     },
     {
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/German/big.json",
@@ -2774,8 +2920,8 @@
     },
     {
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/German/pieces.json",
-      "sha256": "a2a8026f4a47abac1cad007f24a1554db63c1b33073d73877ea62ca7de7fc91e",
-      "size": 17662
+      "sha256": "30f2db108d4584edd9257ae127a5820fcf6e6932cd02cb81647801e8959e062d",
+      "size": 17771
     },
     {
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Italian/big.json",
@@ -2804,8 +2950,8 @@
     },
     {
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Italian/pieces.json",
-      "sha256": "04799c81fea985a30457deab37b6f7f8edcd29aaa0ff3de5a1f6de58ae319dcc",
-      "size": 18683
+      "sha256": "1f18b82594f3a4dc03df36671464977a510e2f43eb2a8a3f45e2ab5d4f7ee6a0",
+      "size": 18799
     },
     {
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Japanese/big.json",
@@ -2834,8 +2980,8 @@
     },
     {
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Japanese/pieces.json",
-      "sha256": "576bd648fdba194825eab4d6149c451f18e867c01808ea9f3f3cd6352f5ea39e",
-      "size": 17818
+      "sha256": "f565222e693edf3f8e64be43b09d7603b393d9bb04e23992844981831d697720",
+      "size": 17915
     },
     {
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Korean/big.json",
@@ -2864,8 +3010,8 @@
     },
     {
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Korean/pieces.json",
-      "sha256": "9ae48abffb8589a00adef561726821a143f28b89d5741f2d58237ffe1fa8397f",
-      "size": 17316
+      "sha256": "89923b92a5300d8241698060d5dc5358608c5d2c2bd3e2851d145a3b035e1fc6",
+      "size": 17414
     },
     {
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Polish/big.json",
@@ -2894,8 +3040,8 @@
     },
     {
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Polish/pieces.json",
-      "sha256": "7261bc0041e0c0b2fe767a2f01353272e675f034dd99b2698840da9f0c0a61ee",
-      "size": 19778
+      "sha256": "ae23a0377779e3f29c2c400a42aec457aa47b9920014feaccf45e39e547f1833",
+      "size": 19900
     },
     {
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Portuguese_Brazilian/big.json",
@@ -2924,8 +3070,8 @@
     },
     {
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Portuguese_Brazilian/pieces.json",
-      "sha256": "943051cf804886e8190eea78390c3e51d2628b866128f654ed5f042753448833",
-      "size": 18551
+      "sha256": "5b2c600716979df88f438c01cff791d6bcd195fc267fbfb3143080de0ede5033",
+      "size": 18671
     },
     {
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Russian/big.json",
@@ -2954,8 +3100,8 @@
     },
     {
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Russian/pieces.json",
-      "sha256": "b637aecd1f28f143ebc45b93100bf18886238cb7fb862d9d04a900508e540d1f",
-      "size": 25078
+      "sha256": "064d1da86cab30646b019709cda2e70aa8e8883712ac653490f5153cd7f293ed",
+      "size": 25248
     },
     {
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Spanish/big.json",
@@ -2984,98 +3130,18 @@
     },
     {
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/Assets/Translations/Spanish/pieces.json",
-      "sha256": "58aabeabe6e75fcea2e1eb5614a475c22974310b0d610c3d16c58a4d1c746486",
-      "size": 18541
+      "sha256": "61a8a4ffdcd8ae85fe7156d74efbe3070e9173c33d6af6c0f9e6fa7bb8035996",
+      "size": 18659
     },
     {
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/OdinArchitect/OdinArchitect.dll",
-      "sha256": "34bb1d55fcc9fb99223e74d07dd107890db757cd51dfbc565824d9610fecd30e",
-      "size": 21328384
+      "sha256": "0e7e9e2d8c661c4623d1a6fe5c607a548219a9cb06b854d29be86148b74b1292",
+      "size": 21382656
     },
     {
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/README.md",
-      "sha256": "daebd3397cdb4536efb762299a9bc8b17423bd7d6c88abba09bdf9b27ddf02a1",
-      "size": 4664
-    },
-    {
-      "path": "BepInEx/plugins/OdinPlus-OdinHorse/CHANGELOG.md",
-      "sha256": "b1dfcf51edab77780a523cbd178722d4a244c6b5473a563f23d4106a45cac8f6",
-      "size": 11637
-    },
-    {
-      "path": "BepInEx/plugins/OdinPlus-OdinHorse/icon.png",
-      "sha256": "cab9e25b2db6dbf11dd83f1f3a2dea66e5bf16a2bd89bc817ad108496a2b2a73",
-      "size": 90526
-    },
-    {
-      "path": "BepInEx/plugins/OdinPlus-OdinHorse/manifest.json",
-      "sha256": "f8dd2471bbfba4eff2c9ff6be16847aebbea504a5609b45a37bc5521b70e3a8c",
-      "size": 291
-    },
-    {
-      "path": "BepInEx/plugins/OdinPlus-OdinHorse/OdinHorse.dll",
-      "sha256": "c84f26225dba2a12edfc4515b420baede4c4c69da7e353537fd471d7c0721310",
-      "size": 15693312
-    },
-    {
-      "path": "BepInEx/plugins/OdinPlus-OdinHorse/README.md",
-      "sha256": "9db2dea263b07d51eea90f53f037ea800b4dc2ba624033b0c5252bbb0e15539e",
-      "size": 13457
-    },
-    {
-      "path": "BepInEx/plugins/OdinPlus-OdinHorse/SaddleAndTaming.md",
-      "sha256": "60676004932463fecbd312f66736c37b14c61769b2fb2473314e7851e2ce8088",
-      "size": 344
-    },
-    {
-      "path": "BepInEx/plugins/RandyKnapp-EpicLoot/CHANGELOG.md",
-      "sha256": "2d41505ddd30f5fb5e7693681a33c433797d1d443f49735170910c97bc924394",
-      "size": 82159
-    },
-    {
-      "path": "BepInEx/plugins/RandyKnapp-EpicLoot/EpicLoot.dll",
-      "sha256": "ba6bf2b203a420dd58b8ef4e70f85be154801361f03c8ae2ead7dd9d7908ba22",
-      "size": 55516160
-    },
-    {
-      "path": "BepInEx/plugins/RandyKnapp-EpicLoot/icon.png",
-      "sha256": "980debc28aab24184a820464d9eeba98793abc6721647521cc63de2a5998965a",
-      "size": 121546
-    },
-    {
-      "path": "BepInEx/plugins/RandyKnapp-EpicLoot/manifest.json",
-      "sha256": "1723489d294bd339de0b0682cd5f7af91a2a60f03f65c6f570f390a674bace46",
-      "size": 342
-    },
-    {
-      "path": "BepInEx/plugins/RandyKnapp-EpicLoot/README.md",
-      "sha256": "44be036fb070b5a3d7734043230f166ea072a089bc0aff766e25db6634b71753",
-      "size": 5967
-    },
-    {
-      "path": "BepInEx/plugins/RandyKnapp-EquipmentAndQuickSlots/CHANGELOG.md",
-      "sha256": "06244dedd56f9472fd6b4b8507440c330c20f24493330b0a19c42666af7e47b0",
-      "size": 8685
-    },
-    {
-      "path": "BepInEx/plugins/RandyKnapp-EquipmentAndQuickSlots/EquipmentAndQuickSlots.dll",
-      "sha256": "e36bfaf94faac4da71930c2fab7a2a5cb210eb855b1ab461c34f6b8a62cd6761",
-      "size": 672768
-    },
-    {
-      "path": "BepInEx/plugins/RandyKnapp-EquipmentAndQuickSlots/icon.png",
-      "sha256": "a122a01220fc6ed8da76b05bb370135a186e6837d15fd17b7df0513db687ee4e",
-      "size": 92159
-    },
-    {
-      "path": "BepInEx/plugins/RandyKnapp-EquipmentAndQuickSlots/manifest.json",
-      "sha256": "721b9ffe55e40624761e52cf649ad7081a939087594950789c4e39da50042e74",
-      "size": 383
-    },
-    {
-      "path": "BepInEx/plugins/RandyKnapp-EquipmentAndQuickSlots/README.md",
-      "sha256": "49ab1ce6ffcaa62a9b7e1058c8e4fa50c1807c12b2d098d624541f3e9cb1ad7f",
-      "size": 5196
+      "sha256": "168e30b4a74b9ad9e24feba1485d858bb62d3f97394e888935526bf3b5ad80a9",
+      "size": 4522
     },
     {
       "path": "BepInEx/plugins/ReefTeam-ReefCharacters/CHANGELOG.md",
@@ -3131,6 +3197,276 @@
       "path": "BepInEx/plugins/RustyMods-Almanac/README.md",
       "sha256": "2d9434380f8a178ac6d2ec3661c20f72f67fed73932818b92c07901316b5e303",
       "size": 21253
+    },
+    {
+      "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/CHANGELOG.md",
+      "sha256": "1d9ed05e8600d8edcb228b2608383b187ca1cf1c6e6903a7642e259aa26715c1",
+      "size": 33687
+    },
+    {
+      "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/Does it work with a gamepad.md",
+      "sha256": "b6db0b57a5f3f877694cd06767618a5ba53ef10606e3dc6dc581254f0d70675c",
+      "size": 713
+    },
+    {
+      "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/How do I make tooltips show faster.md",
+      "sha256": "da34e0579f0bd9ff88bcaca4cfec414c5c1bce02cad2f1d4349a6ad1bd8cb841",
+      "size": 647
+    },
+    {
+      "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/How do I report a problem.md",
+      "sha256": "90eece65a4f7e33a7b837140df8244437a7cfb06e30781885c6ce93908cc0956",
+      "size": 349
+    },
+    {
+      "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/How do I switch off one part that causes problems.md",
+      "sha256": "da3963d20191ac40ec14f1bcf5beb19db28484f40b5f2acb492c2e568f414b01",
+      "size": 889
+    },
+    {
+      "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/I had SeneaLUI_PovSkills installed. Is anything wrong with the new package.md",
+      "sha256": "869b7fcdfe49701bde0251ac44069a8dd9205ae46cb1fd103cc925aa0d041a8b",
+      "size": 531
+    },
+    {
+      "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/I play on a server and the bridge is refused or limited.md",
+      "sha256": "cf765304e295d41993ded6ead318649aa9bf997f97819cb75e193b47d3310b1e",
+      "size": 396
+    },
+    {
+      "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/I switched SeneaL UI\u0027s tooltips off and the bridge\u0027s windows have none.md",
+      "sha256": "24c60b9cd562412a67485a92616dab5bfb25f5b202d5ee1358800b8b6af2f264",
+      "size": 770
+    },
+    {
+      "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/icon.png",
+      "sha256": "952561e39a6d5c612ee39f35227e9b6d3c123648d4b5819fdff789993fa8d9ef",
+      "size": 61310
+    },
+    {
+      "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/LICENSE",
+      "sha256": "9975c10ba5c83ae40075b22413812d11ef34775ef95ce3ab01d8b57a0589d7a9",
+      "size": 1068
+    },
+    {
+      "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/manifest.json",
+      "sha256": "e16e203106fe79f63a789affa8cda60c474701b5a9f39759ffc637528378a556",
+      "size": 413
+    },
+    {
+      "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/Part of the interface is missing after an update of the game, SeneaL UI or Path.md",
+      "sha256": "ff1ad0a087b620cb665281eac8564d45dc45f33ae08c1dcfc2f3267fa4e80039",
+      "size": 880
+    },
+    {
+      "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/README.md",
+      "sha256": "b8fa99e9ba4a9e1906ea3718484153c689715861731ca21f34b145f64fc5fb80",
+      "size": 15935
+    },
+    {
+      "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/Replaces SeneaLUI_PovSkills.md",
+      "sha256": "74064dc09f7473c4fa8d290f5534e623ad84f4e5100448f5112d4d1b534c8476",
+      "size": 167
+    },
+    {
+      "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/SeneaLUI.PovSkills.dll",
+      "sha256": "cff5267b865f153ad47728012707f967336c15cfd14c4a030c2c609b2215f22c",
+      "size": 473088
+    },
+    {
+      "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/Sockets are drawn twice, or a socket ring stays in an empty cell.md",
+      "sha256": "ccf47cdd639278429b4bc218df0be3a7764038418795da53c3832daa618aded8",
+      "size": 340
+    },
+    {
+      "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/The item tooltip is missing Path of Valheiman\u0027s details (crit chance, item level.md",
+      "sha256": "c6f8e897e9597503bd9dccdc0bc79a282a64b0b22488050ea1aa7b5e7df8c58a",
+      "size": 978
+    },
+    {
+      "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/The minion panel is missing, or the pets panel disappeared after I logged in.md",
+      "sha256": "4cc7b5d2980b44b220931d611e340d41767f2b0e73d8240efc7215430d79c124",
+      "size": 609
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_API/CHANGELOG.md",
+      "sha256": "c0cbdf99ca5c2c0fbf7f9fd61e50d1d1d9416353d9210926a9e5e8dc770185b7",
+      "size": 8987
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_API/icon.png",
+      "sha256": "6f4e64942ec23243057e813e21690f903a085c638799b53e3f44ac53a561a4b0",
+      "size": 26459
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_API/manifest.json",
+      "sha256": "278f26f1060a1c1fcdd1530d1e2c44cc05f617ae6e4d5dc75ea3aa14f64e91ff",
+      "size": 377
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_API/README.md",
+      "sha256": "20d67a4a1a46fce9d48d4539bda43251cd5406ed57b1b678cd776aefefcdb7c6",
+      "size": 33269
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_API/SeneaL-API/SeneaL-API.dll",
+      "sha256": "2ef9eb8dd3ab7dc72e7f3a908eff843c4c7fad19570cb46c3565bc36841e3574",
+      "size": 89600
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/CHANGELOG.md",
+      "sha256": "fe88d2aa596844dd32efc0f2b9b5c345f6e9f3083730c56841d9ad8b3cd5ec94",
+      "size": 88426
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/icon.png",
+      "sha256": "224155b233428421d29e89b7258f9c2c9621a2d1ca82987dd2abdd48011efd60",
+      "size": 4673
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/manifest.json",
+      "sha256": "5b27b4c84cbbdccf58cf1b3ac76fc592a53499560d787d1503fed6a6738aecfd",
+      "size": 443
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/README.md",
+      "sha256": "eaf3309ec2dc833af3bcc7832ebfca0cc8d0965e02a9c439e1851069725257d0",
+      "size": 90251
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/Languages/cs.png",
+      "sha256": "ebe4b94544bf0c96558676ecdd6f371b38ec3a23a0db02c849319788214a9c2b",
+      "size": 811
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/Languages/cs.txt",
+      "sha256": "d590fd61e2aa4f9176cf5b2ecccd7011083cd1e8fd7a604fd985d2db3313c94d",
+      "size": 58891
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/Languages/de.png",
+      "sha256": "80ed7401cef555fcd9994926dfb5c870903b7953655fc191179fa661703941f4",
+      "size": 248
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/Languages/de.txt",
+      "sha256": "0efb9b785c80ffe5620a34cddb853b53308c7a74b60f9bb2f558ca4d3d34598b",
+      "size": 102408
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/Languages/en.png",
+      "sha256": "574962223dd14d3c0673eefaba270c0c25f01d1a18b9e7e91ebfea2c7322dd86",
+      "size": 2351
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/Languages/en.txt",
+      "sha256": "be79ae7fc725c0b06237058d156661592c5c0c31e4c42b54e66efbd84d884be7",
+      "size": 92286
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/Languages/es.png",
+      "sha256": "3bea0f323bf70e0a7d4ecc6fcee639b34d49dadd4118ca91b5c699026f7b872a",
+      "size": 286
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/Languages/es.txt",
+      "sha256": "f5d48d593c487a988f868f845124a6cf23d27b6fa38b65c0eadc2292d6c8d7b9",
+      "size": 99712
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/Languages/fr.png",
+      "sha256": "ae70b4743f972bbe145db7f82011f84bf03d1e8d971ff7c335ed4b759dcdf4aa",
+      "size": 300
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/Languages/fr.txt",
+      "sha256": "424eb611ef6af92ddf50136e79408eab178800c789716938413bf37b41e2a66e",
+      "size": 104879
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/Languages/ko.png",
+      "sha256": "97d3a1cf6457c9893e2cbe281c99c5e729896d1661ae33afdd44d179d927ac34",
+      "size": 1812
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/Languages/ko.txt",
+      "sha256": "dac31132e1dc8892dc11425589a69b2e4667b82609c82c9984adc42ca79a3c6f",
+      "size": 68537
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/Languages/pt-br.png",
+      "sha256": "042bcc3506ec710550ebae3195248fdf41959e9fb86f003f8a15daab4bb70638",
+      "size": 1805
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/Languages/pt-br.txt",
+      "sha256": "26694d8811da24e6792ffbdf3b48b2376938090533b0a343700baf791e7777ad",
+      "size": 96686
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/Languages/ru.png",
+      "sha256": "576e76a4def5cd72bdc1c50e6c667caadf0ca758ad673e6752d8d16e715ba6ee",
+      "size": 283
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/Languages/ru.txt",
+      "sha256": "1bc71ece19e8533c3c8d5fd364a6a1b1398a7995ddd42b688d15e25f42272913",
+      "size": 146617
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/Languages/sk.png",
+      "sha256": "0645bbadb077ef3c5c5ea81d10a2e58e7f4da59828901e1db0702742f68f8e10",
+      "size": 1020
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/Languages/sk.txt",
+      "sha256": "50bf76bfb8205f8273db75457293285824a7fdd27dbf3c919a293bd3c2371c99",
+      "size": 58956
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/Languages/tr.png",
+      "sha256": "6b5bae64061ca3ce63ba53def03f92ee8535c8e7acb4c069448a1134749304d1",
+      "size": 1087
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/Languages/tr.txt",
+      "sha256": "112ae4b928f06284d77d4d0fc97798c2846f3c4f6d06be6f10fda637cc0755ca",
+      "size": 97717
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/Languages/uk.png",
+      "sha256": "516c4a29f334727141d34d6011f76d0bb9f9050e6f2dcf2a70694c7cbc34633d",
+      "size": 275
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/Languages/uk.txt",
+      "sha256": "06ec9c714a5d99267b2d84504cab34d24f12e14bad87b9b380462a0f9a7eb861",
+      "size": 86170
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/Languages/vi.png",
+      "sha256": "90ed4fb192b4b13ffa74f96aaeb0d03ab77de156907d05c7af35f709c59edc24",
+      "size": 734
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/Languages/vi.txt",
+      "sha256": "49e64cacf3fb6da5b59a3df3a1f20cb11b4ad4a9b6860e491c29a488687c037c",
+      "size": 109079
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/Languages/zh.png",
+      "sha256": "34898d7b1081a28a2e7b3304f14f7fdeb1194a1bcf256800b6274c71c51dd905",
+      "size": 899
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/Languages/zh.txt",
+      "sha256": "f7ece43d4034b52961835078edabf7807d5303246fbad060fd400d1473f188b5",
+      "size": 87169
+    },
+    {
+      "path": "BepInEx/plugins/seneaL-SeneaL_UI/SeneaL-UI/SeneaL-UI.dll",
+      "sha256": "a2c809cbc290919165095def3bf3374d76a11754f183e4e5ad79d61a75bd73a4",
+      "size": 4970496
     },
     {
       "path": "BepInEx/plugins/shudnal-ConditionalConfigSync/CHANGELOG.md",
@@ -3198,36 +3534,6 @@
       "size": 26037
     },
     {
-      "path": "BepInEx/plugins/sighsorry-Clan/CHANGELOG.md",
-      "sha256": "9d173f64b59d029d8b5f3ee6087f3ecd73f080dfe741ccef7465a43ad09509b6",
-      "size": 12535
-    },
-    {
-      "path": "BepInEx/plugins/sighsorry-Clan/Clan.dll",
-      "sha256": "284a246390c8db6661c0266f800ae06e37985095fb5f70915d2b77311cf1911c",
-      "size": 828928
-    },
-    {
-      "path": "BepInEx/plugins/sighsorry-Clan/Clan.English.yml",
-      "sha256": "a2d62d93f617c2b9d54f2065da039969d0c8d7f059ef677d7d3aa67608348784",
-      "size": 16854
-    },
-    {
-      "path": "BepInEx/plugins/sighsorry-Clan/icon.png",
-      "sha256": "bd21b4c82734e3252d09b6c4eafdef66c776aa3bdafec2ecdadc6c2c810edb50",
-      "size": 103213
-    },
-    {
-      "path": "BepInEx/plugins/sighsorry-Clan/manifest.json",
-      "sha256": "75fbfbc217c5d7c00acc4cfc24dacc1ae036368efb1d0846477c979076dd47e9",
-      "size": 441
-    },
-    {
-      "path": "BepInEx/plugins/sighsorry-Clan/README.md",
-      "sha256": "196baf6408530118da105621eb1a76d9b8a2cf61d1f32ae5f5408387fb0683b9",
-      "size": 4738
-    },
-    {
       "path": "BepInEx/plugins/sighsorry-Valheim_Enchantment_System/CHANGELOG.md",
       "sha256": "2ca7841bfe142cbc8d4069eab2b267dd466ec033496cfe0adc34e6f1d2e34657",
       "size": 15254
@@ -3256,96 +3562,6 @@
       "path": "BepInEx/plugins/sighsorry-Valheim_Enchantment_System/README.md",
       "sha256": "59f7dfa8873a5cab217a5ce15c9dc5c999de1e0f45a90d285d866a7aea542914",
       "size": 331
-    },
-    {
-      "path": "BepInEx/plugins/SpikeHimself-XPortal/CHANGELOG.md",
-      "sha256": "016241f6d4242476921cc83f25ea8702a0c8f3fa706f09eace49334efb5ffd3b",
-      "size": 6649
-    },
-    {
-      "path": "BepInEx/plugins/SpikeHimself-XPortal/icon.png",
-      "sha256": "f9d93684f1469de17447d8583e6fe9f58ea6fdcd97c2a61461d4f05a5e213cb7",
-      "size": 37685
-    },
-    {
-      "path": "BepInEx/plugins/SpikeHimself-XPortal/manifest.json",
-      "sha256": "b91fd225c7a8d9cefaeeaf7f62a62796ef580c29cdf610cf9d0283637afa1fb7",
-      "size": 415
-    },
-    {
-      "path": "BepInEx/plugins/SpikeHimself-XPortal/README.md",
-      "sha256": "7e4dc726f8acc557db043407e70ba5f7b896110122e538e3e025958adb85881a",
-      "size": 8647
-    },
-    {
-      "path": "BepInEx/plugins/SpikeHimself-XPortal/XPortal/Translations/Chinese/xportal-translation-chinese.json",
-      "sha256": "8931e588bf322a7a8ceab49ff494eb2bd9241a053761dfc038082796856d205e",
-      "size": 373
-    },
-    {
-      "path": "BepInEx/plugins/SpikeHimself-XPortal/XPortal/Translations/Dutch/xportal-translations-dutch.json",
-      "sha256": "ec632b470d90f1466548ae8f7099f604084460681dfe18294823fe958ee83df2",
-      "size": 359
-    },
-    {
-      "path": "BepInEx/plugins/SpikeHimself-XPortal/XPortal/Translations/English/xportal-translations-english.json",
-      "sha256": "38c9b0d469b18cc51feb3b84cbb60445b262f5f74709e5a3c5d4cf967d553929",
-      "size": 355
-    },
-    {
-      "path": "BepInEx/plugins/SpikeHimself-XPortal/XPortal/Translations/French/xportal-translations-french.json",
-      "sha256": "3549282fe06d9e24b027e2f8974f07736892948b72b3af82cc219b4516240ee3",
-      "size": 366
-    },
-    {
-      "path": "BepInEx/plugins/SpikeHimself-XPortal/XPortal/Translations/German/xportal-translations-german.json",
-      "sha256": "0b4c95250d7262fea38aa4c5cdd289d87be857578daccd495c41dabe29a894d7",
-      "size": 368
-    },
-    {
-      "path": "BepInEx/plugins/SpikeHimself-XPortal/XPortal/Translations/Italian/xportal-translations-italian.json",
-      "sha256": "9aca740196380462d575f3c1f71d14cb8373520cad5cf91f862e0147bcaee7d6",
-      "size": 370
-    },
-    {
-      "path": "BepInEx/plugins/SpikeHimself-XPortal/XPortal/Translations/Japanese/xportal-translations-japanese.json",
-      "sha256": "a8e2afaafe4a8e9cdf9bccee9fe4c2b7d3d777aa7ddd641bec02e333a02e2ead",
-      "size": 369
-    },
-    {
-      "path": "BepInEx/plugins/SpikeHimself-XPortal/XPortal/Translations/Korean/xportal-translations-korean.json",
-      "sha256": "2635d2c7445de9fc663763c5ceaf1b3e73a81318dba20c9ff675cd5082938780",
-      "size": 361
-    },
-    {
-      "path": "BepInEx/plugins/SpikeHimself-XPortal/XPortal/Translations/Polish/xportal-translations-polish.json",
-      "sha256": "66bfd72bca72ba82e9b2f46ea6a95581d73efa61d4b9f79ea8cec31818379773",
-      "size": 379
-    },
-    {
-      "path": "BepInEx/plugins/SpikeHimself-XPortal/XPortal/Translations/Portuguese_Brazilian/xportal-translations-portuguese_brazillian.json",
-      "sha256": "130917fdcfb8abff8ce5a462cca4fbaa44bf0f844b7bfbcd940cb128700f0ddc",
-      "size": 353
-    },
-    {
-      "path": "BepInEx/plugins/SpikeHimself-XPortal/XPortal/Translations/Russian/xportal-translations-russian.json",
-      "sha256": "808337c876814385cd87cdc7732a86dc3f821185796ef93cab969f2e2acd060e",
-      "size": 469
-    },
-    {
-      "path": "BepInEx/plugins/SpikeHimself-XPortal/XPortal/Translations/Spanish/xportal-translations-spanish.json",
-      "sha256": "49c49fc9e42e31dada26ddb65e8b793b413b19632e8a6a91bf61c0d51e2f32a2",
-      "size": 363
-    },
-    {
-      "path": "BepInEx/plugins/SpikeHimself-XPortal/XPortal/Translations/Ukrainian/xportal-translations-ukrainian.json",
-      "sha256": "fbd4a99b0e00474fe57f896b777cb12ddfbaa1b5ba133a833860cb31da69789a",
-      "size": 490
-    },
-    {
-      "path": "BepInEx/plugins/SpikeHimself-XPortal/XPortal/XPortal.dll",
-      "sha256": "955e39351e0aa5c90a1a9ff6f4487983b5fa75bcd2a0e4503517604425ae7ebe",
-      "size": 55296
     },
     {
       "path": "BepInEx/plugins/TastyChickenLegs-AutomaticFuel/AutomaticFuel.dll",
@@ -3480,31 +3696,6 @@
       "url": "https://github.com/nirukz-inp/valheim-mod-repo/releases/download/mods-large/8d9699efa0aa_Warfare.dll"
     },
     {
-      "path": "BepInEx/plugins/Travio-Travs_Valheim_Server_NPCs_and_Marketplace/CHANGELOG.md",
-      "sha256": "64ecf8fc449ae0b9faeb13a84574490fc684e4dff9cac25cf080f979d5846309",
-      "size": 5299
-    },
-    {
-      "path": "BepInEx/plugins/Travio-Travs_Valheim_Server_NPCs_and_Marketplace/icon.png",
-      "sha256": "7fcb48b755b6550d86a1edc0b71eafd729bd3c01deacc7c5f70692ff731ff8c8",
-      "size": 13619
-    },
-    {
-      "path": "BepInEx/plugins/Travio-Travs_Valheim_Server_NPCs_and_Marketplace/manifest.json",
-      "sha256": "07ef879b24d91675927120d3b533df79df14ad161543b7097e74e88cc70e7252",
-      "size": 554
-    },
-    {
-      "path": "BepInEx/plugins/Travio-Travs_Valheim_Server_NPCs_and_Marketplace/README.md",
-      "sha256": "b3c465b10ff0739231667a098a824f8fcead939490314f056bf9d21aff9c8e70",
-      "size": 12311
-    },
-    {
-      "path": "BepInEx/plugins/Travio-Travs_Valheim_Server_NPCs_and_Marketplace/TravsServerNPCs/TravsServerNPCs.dll",
-      "sha256": "96bbe3386321dac2632c5a1b509729ad40caab6cc6b7077ce8a5eea663bb94a8",
-      "size": 517632
-    },
-    {
       "path": "BepInEx/plugins/treextr-PathOfValheiman/CHANGELOG.md",
       "sha256": "679e7d7b0dc21f0194ab4f0f0c0dffaa17b2a585a90d2b3ee94a7faab1d67ded",
       "size": 98515
@@ -3584,31 +3775,6 @@
       "path": "BepInEx/plugins/treextr-PathOfValheiman/README.md",
       "sha256": "911f9843b9e39d4bcce5ee7000e59a088876e271eaee840804cbbb582824dd02",
       "size": 1893
-    },
-    {
-      "path": "BepInEx/plugins/UnderHeiz-CraftFromContainers/CHANGELOG.md",
-      "sha256": "5cc0227177172fdb527f19d0a3ca819f445007ef0824bdf449d3c9d2dff084be",
-      "size": 5024
-    },
-    {
-      "path": "BepInEx/plugins/UnderHeiz-CraftFromContainers/CraftFromContainers.dll",
-      "sha256": "7b7edd90d44542bcdd29de3c7ca69d4a1c40bba576b361d3ab005f5500a3fcdd",
-      "size": 44032
-    },
-    {
-      "path": "BepInEx/plugins/UnderHeiz-CraftFromContainers/icon.png",
-      "sha256": "4a6b949a20a9fab02b7c6210fd09d10512ad6943e3619f7aa685b527146493c5",
-      "size": 64215
-    },
-    {
-      "path": "BepInEx/plugins/UnderHeiz-CraftFromContainers/manifest.json",
-      "sha256": "6d635177f3e8d5eef58504ecf027d0a4d444fc35e1ac1a05c4ad22c77771dccc",
-      "size": 307
-    },
-    {
-      "path": "BepInEx/plugins/UnderHeiz-CraftFromContainers/README.md",
-      "sha256": "37dcd56329a2f4e958a89cbc28dd4a02dae68875483b4c7e68001a759a7df78d",
-      "size": 3905
     },
     {
       "path": "BepInEx/plugins/ValheimModding-Jotunn/CHANGELOG.md",
@@ -3711,214 +3877,104 @@
       "size": 6656
     },
     {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/AdventureBackpacks.dll",
-      "sha256": "57f5907fae555c1e575087722539bbc028e7383acf93c1b38b599407357c956b",
-      "size": 12663808
+      "path": "BepInEx/plugins/Vapok-XPortalNetworks/CHANGELOG.md",
+      "sha256": "c5d66e071f8ecb2c90373106ac075bc488e50942f6b4ed16f170e78dbda91d50",
+      "size": 6531
     },
     {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/AdventureBackpacks.xml",
-      "sha256": "6e8655165ba9f1d7af4e2330ce76a15dfe7cc8441975e9a64ab156633bba23ad",
-      "size": 40296
+      "path": "BepInEx/plugins/Vapok-XPortalNetworks/icon.png",
+      "sha256": "7c54845102500ab3a5325d41588c56ec72734ff62af8324c4a62f39d896a7a2b",
+      "size": 93772
     },
     {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/CHANGELOG.md",
-      "sha256": "be208f9b862431eb7542fecde458a621f6e0a92b7f4af934e82f65fa95935b24",
-      "size": 35811
+      "path": "BepInEx/plugins/Vapok-XPortalNetworks/LICENSE",
+      "sha256": "81cbae84a29ce7e770bf2bc7b178e50bda0ce8de6067aba661b0bc7b05b562f8",
+      "size": 35821
     },
     {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/icon.png",
-      "sha256": "9338bf9dcacd5f9e0c4ec935fe638aacd56dc74a062070b620eba85938009698",
-      "size": 138985
+      "path": "BepInEx/plugins/Vapok-XPortalNetworks/LICENSE.md",
+      "sha256": "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b",
+      "size": 35148
     },
     {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/LICENSE.md",
-      "sha256": "bbe8165a2cde56244ae35f10ae147746aa7a26022d00d4434d849f89ecaffba2",
-      "size": 1103
+      "path": "BepInEx/plugins/Vapok-XPortalNetworks/manifest.json",
+      "sha256": "aa2032b3f2bc181539da0a60a9a28b14772aeabb8e031b3824d99440aac18eca",
+      "size": 402
     },
     {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/manifest.json",
-      "sha256": "ca4f108d6f463509aed79d377ed535e145090a14dba036c1c891058ad614982e",
-      "size": 433
+      "path": "BepInEx/plugins/Vapok-XPortalNetworks/README.md",
+      "sha256": "a31547984844245dd93716e25a003e693aaf53d65f8580acd9a3cf7c7910d9f8",
+      "size": 13522
     },
     {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/README.md",
-      "sha256": "9ae4faae1e2f3e5de2aa5be814fc36cd1cb94713abbe57abb6274b6c003138b6",
-      "size": 22043
+      "path": "BepInEx/plugins/Vapok-XPortalNetworks/Translations/Chinese/xportal-translation-chinese.json",
+      "sha256": "33b611b3c734d4ee76c7520552fc12416de4bf53f5eb926fa6b823ed680c856d",
+      "size": 898
     },
     {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Abenaki.json",
-      "sha256": "83d19d153ddc3ab046cb358ace227be94193e02954899d0a946f269108f112ef",
-      "size": 2847
+      "path": "BepInEx/plugins/Vapok-XPortalNetworks/Translations/Dutch/xportal-translations-dutch.json",
+      "sha256": "1ebac83f5a0bad49e12219877d24d40c382b44f96a76116fe2251dc84f3d6422",
+      "size": 882
     },
     {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Bulgarian.json",
-      "sha256": "42f690974989eb5ccb0aacdb00b590745b61e635851c279e92afa8d4b7ac5e57",
-      "size": 4402
+      "path": "BepInEx/plugins/Vapok-XPortalNetworks/Translations/English/xportal-translations-english.json",
+      "sha256": "2890c08ad968dd02c5496216bd048fafb6fb0e91c51d460ae318e7578bcd1631",
+      "size": 860
     },
     {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Chinese.json",
-      "sha256": "7de6b4456d640db0f9e57a4f127ce2d4c858119ee1e3a013b6f703f41e3bd897",
-      "size": 3117
+      "path": "BepInEx/plugins/Vapok-XPortalNetworks/Translations/French/xportal-translations-french.json",
+      "sha256": "52388405650c3aa7ff2b134e2c1efb911649087a2c77a2015344b847e07b49e8",
+      "size": 924
     },
     {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Chinese_Trad.json",
-      "sha256": "8013273e0e2a2c7a5e2491f449db26d23b456162276ec50522203bd6c6d3ea4e",
-      "size": 3170
+      "path": "BepInEx/plugins/Vapok-XPortalNetworks/Translations/German/xportal-translations-german.json",
+      "sha256": "50d42702781e9ab792d182189d2228c495147cd26f11c30161fbeae6ba344970",
+      "size": 897
     },
     {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Croatian.json",
-      "sha256": "8a9ef126edd42a8860a6da40351a379e43bd5ac3561151ea2ad6c301f5fe9d1a",
-      "size": 3206
+      "path": "BepInEx/plugins/Vapok-XPortalNetworks/Translations/Italian/xportal-translations-italian.json",
+      "sha256": "29a77686261e7943af2914fffeedfccfbe29da2da2a844960a765531c9133205",
+      "size": 902
     },
     {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Czech.json",
-      "sha256": "ac57ca72b6d14695af3c1496ab9de426668ff2dd8c04d06010808ad200b76d89",
-      "size": 3204
+      "path": "BepInEx/plugins/Vapok-XPortalNetworks/Translations/Japanese/xportal-translations-japanese.json",
+      "sha256": "2a6ef54c63cfd216b55f1fe119ee0057a970fcc8eaa34354b5a3f078420a5e56",
+      "size": 1032
     },
     {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Danish.json",
-      "sha256": "752ba6bb0dff9cb4889280265a5eef23a26bdf527587f02547b989213b14a178",
-      "size": 3193
+      "path": "BepInEx/plugins/Vapok-XPortalNetworks/Translations/Korean/xportal-translations-korean.json",
+      "sha256": "59610e1f78ca15feaa327096f62c37a2cc53c02e6906939b8891a3bf53577322",
+      "size": 904
     },
     {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Dutch.json",
-      "sha256": "cbe17fe126c882ba646d5a2868a918a5d29669b53be8ad7c862ec00b44f6d88b",
-      "size": 3281
+      "path": "BepInEx/plugins/Vapok-XPortalNetworks/Translations/Polish/xportal-translations-polish.json",
+      "sha256": "4fae495e97738486b926b62d9163cce3048649a81c0d5e739ea124efc43dfdec",
+      "size": 923
     },
     {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.English.json",
-      "sha256": "9cd6e995c3a1a3b403b19b064023d841fa1b553bf8ea7ba53890fb61da7e632e",
-      "size": 3147
+      "path": "BepInEx/plugins/Vapok-XPortalNetworks/Translations/Portuguese_Brazilian/xportal-translations-portuguese_brazillian.json",
+      "sha256": "4bfb0a213c8a9fa105d4fa25aaea55506604c9472f4e5f9b45c307fc08478a46",
+      "size": 885
     },
     {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Finnish.json",
-      "sha256": "2762ccbfa206b9d60c672b96a7070bb4c73666cd5ba1b16519385b13ec1d2f04",
-      "size": 3203
+      "path": "BepInEx/plugins/Vapok-XPortalNetworks/Translations/Russian/xportal-translations-russian.json",
+      "sha256": "5a37ea8722a01be9c0dd54b8e09e3eb76282c2dac8595940dc8e54d363fdf96c",
+      "size": 1169
     },
     {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.French.json",
-      "sha256": "352828e05f2ba1944a9333fc40aea415fb37b831cfe3deb9468301935359aac3",
-      "size": 3532
+      "path": "BepInEx/plugins/Vapok-XPortalNetworks/Translations/Spanish/xportal-translations-spanish.json",
+      "sha256": "095bf38f5630cb453081597d7425b9aaea16a389e07a8faeb1e45396d7c8a9bd",
+      "size": 906
     },
     {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Georgian.json",
-      "sha256": "bf37bc60267efad5085e89ecf17908bc995d4ae0e1742e1a0e23365014b1dd99",
-      "size": 5960
+      "path": "BepInEx/plugins/Vapok-XPortalNetworks/Translations/Ukrainian/xportal-translations-ukrainian.json",
+      "sha256": "914bf080b7422536a7db07c72898dd8de40376d83484373dfcbe0fab969f1103",
+      "size": 1160
     },
     {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.German.json",
-      "sha256": "0b9879b9d6164ffbea0f3d1759f6ef18568ae95aaac40d6228579cb4fb74e6ac",
-      "size": 3390
-    },
-    {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Greek.json",
-      "sha256": "c4346beb68246a0ab62293cb23fa68b6e668d19fb80ab5dd3aafe15370b77e47",
-      "size": 4755
-    },
-    {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Hindi.json",
-      "sha256": "ae261256c8ce0c895a3f4e53e9c659a9ad70139c888466eb05fe1e8353b18cab",
-      "size": 5364
-    },
-    {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Hungarian.json",
-      "sha256": "8191b18df76aeb456d9a029a1a4352e27ac455d769d8b614ae43f54a6e828938",
-      "size": 3392
-    },
-    {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Icelandic.json",
-      "sha256": "120fbd1d93f810618eb629aa873cc3637d27c3a9aea932843dc26155a5c01d86",
-      "size": 3287
-    },
-    {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Italian.json",
-      "sha256": "0dfb838ae1dd7af450408a15c1bfe04ea03f64e6e1798f10b2e67b47345415aa",
-      "size": 3314
-    },
-    {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Japanese.json",
-      "sha256": "c3340d0872915b84146cf398d255837458ad55f5f5b6c96b61f3c1d8f21ff7d5",
-      "size": 3993
-    },
-    {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Korean.json",
-      "sha256": "9062e5e88aea4508e4b282cc73c18cb64902a04e6cd4a09e86b13aaf1394970d",
-      "size": 3653
-    },
-    {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Lithuanian.json",
-      "sha256": "2c3bd025eec077d80242cb4e31404fd18d3ae0a88615ecf30f46d8cca4d543b6",
-      "size": 3279
-    },
-    {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Macedonian.json",
-      "sha256": "994241cd3191bf60bd0452cfd89ca9c17f899f8cb517e211f6979fce5fadd41a",
-      "size": 4371
-    },
-    {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Norwegian.json",
-      "sha256": "6f8f0299c963e5f33f9b43716b116de409b59dd011ca426d690e654f4b84ab77",
-      "size": 3129
-    },
-    {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Polish.json",
-      "sha256": "f86d4040339e6cdc8b695cc2f717a64ff9712a457dee07717592ea88405b7de0",
-      "size": 3299
-    },
-    {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Portuguese_Brazilian.json",
-      "sha256": "8bb51d27b9632a8b7e49ee5f7f92bc919ddb8ad6c371ccb1a6c0d605ab687b98",
-      "size": 3367
-    },
-    {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Portuguese_European.json",
-      "sha256": "3c5223517e17f2681418bb5ba0dd84548ceb0861117a804fdcaafde62b8159db",
-      "size": 3358
-    },
-    {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Romanian.json",
-      "sha256": "f2bb1d478daa46cc7aae534965ec462b332d66d574668087cbbdd369c17d8afe",
-      "size": 3341
-    },
-    {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Russian.json",
-      "sha256": "50aca6f2417086b4949813254b1dad90df44fbea8dbf63879f6883f1873b16e8",
-      "size": 4455
-    },
-    {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Serbian.json",
-      "sha256": "a515910f859bebee351258cabc2aaedd11039aa4cdd698cddeb7dccaa0eac490",
-      "size": 4268
-    },
-    {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Slovak.json",
-      "sha256": "f3b4368b6ace04c678f2989f0f721b207df488c44808cc9afc24afdb8fdb4ca4",
-      "size": 3202
-    },
-    {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Spanish.json",
-      "sha256": "671a0d2bdb7b365520475e3a365c2a5b3aa287b563409b85d23ac946f3913b63",
-      "size": 3311
-    },
-    {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Swedish.json",
-      "sha256": "0240931fbcb0490034515cce42dedc3ea9591ead1cb8a044ecaa9f8664dd244c",
-      "size": 3253
-    },
-    {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Thai.json",
-      "sha256": "b25692146047c906b836939d9661690e47f80acc72ad3099f8b6a08ad47ba9a9",
-      "size": 5726
-    },
-    {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Turkish.json",
-      "sha256": "ced192bc5f410dc7f1769ec4e4f9207acdb8d70b00e68a77df94e56e00f56fd1",
-      "size": 3528
-    },
-    {
-      "path": "BepInEx/plugins/Vapok-AdventureBackpacks/Translations/AdventureBackpacks.Ukrainian.json",
-      "sha256": "3d97f341302a6134e7873a38a37986fd3b8f1fca864537aea76308233d4cfa15",
-      "size": 4543
+      "path": "BepInEx/plugins/Vapok-XPortalNetworks/XPortalNetworks.dll",
+      "sha256": "ac03b057e8bf4e00da5297e31567f5089ddda7d1a26ce3050a1f5cd63f9ee0c8",
+      "size": 523264
     },
     {
       "path": "doorstop_config.ini",

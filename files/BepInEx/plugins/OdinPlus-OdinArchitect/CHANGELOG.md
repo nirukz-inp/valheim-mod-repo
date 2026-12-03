@@ -1,5 +1,8 @@
 # Changelog
 
+### 1.9.6 (Update brought to you by GraveBear)
+- Added rae_darkwood_beam_1m
+
 ### 1.9.5 (Update brought to you by GraveBear)
 - Fixed Stone Battlements SFX
 

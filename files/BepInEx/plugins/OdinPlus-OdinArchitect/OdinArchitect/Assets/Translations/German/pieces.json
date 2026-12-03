@@ -334,5 +334,7 @@
 	"rae_BlackMarble_battlement_half_1m": "Zinnenmauer aus schwarzem Marmor (½)",
 	"rae_BlackMarble_battlement_half_1m_desc": "Halbe Länge (1 m): Zinnenmauer.",
 	"rae_BlackMarble_battlement_stair_2m": "Zinnenmauer aus schwarzem Marmor (Treppe)",
-	"rae_BlackMarble_battlement_stair_2m_desc": "Zinnenmauer, folgt der Neigung der Treppe (1 Höhe auf 2 Länge)."
+	"rae_BlackMarble_battlement_stair_2m_desc": "Zinnenmauer, folgt der Neigung der Treppe (1 Höhe auf 2 Länge).",
+	"rae_darkwood_beam_1": "Dunkelholzbalken 1 m",
+	"rae_darkwood_beam_1_desc": "Ein kurzer Dunkelholzbalken."
 }

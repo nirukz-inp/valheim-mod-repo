@@ -1,0 +1,9 @@
+{
+  "name": "SocialSystem",
+  "description": "Friends, parties and guilds for multiplayer. Chat with friends, group up with a party HUD and health bars, grow a guild or clan together and vote for its leader. Full controller support.",
+  "version_number": "2.0.0",
+  "website_url": "",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2360"
+  ]
+}

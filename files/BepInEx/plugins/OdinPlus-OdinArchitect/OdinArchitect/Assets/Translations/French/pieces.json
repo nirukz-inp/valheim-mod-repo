@@ -334,5 +334,7 @@
 	"rae_BlackMarble_battlement_half_1m": "Mur crénelé en marbre noir (½)",
 	"rae_BlackMarble_battlement_half_1m_desc": "Longueur réduite (1 m) : mur crénelé.",
 	"rae_BlackMarble_battlement_stair_2m": "Mur crénelé en marbre noir (Escalier)",
-	"rae_BlackMarble_battlement_stair_2m_desc": "Mur crénelé qui suit la pente de l'escalier (1 de hauteur pour 2 de longueur)."
+	"rae_BlackMarble_battlement_stair_2m_desc": "Mur crénelé qui suit la pente de l'escalier (1 de hauteur pour 2 de longueur).",
+	"rae_darkwood_beam_1": "Poutre en bois sombre 1 m",
+	"rae_darkwood_beam_1_desc": "Une courte poutre en bois sombre."
 }

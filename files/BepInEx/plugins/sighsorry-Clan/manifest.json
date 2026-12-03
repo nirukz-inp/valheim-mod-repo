@@ -1,9 +1,0 @@
-{
-  "name": "Clan",
-  "version_number": "1.1.6",
-  "website_url": "https://discord.gg/jkcJCq2sK5",
-  "description": "A social mod for clans and persistent groups with a searchable clan directory, applications, invitations and custom emblems. Check your party's health on a movable HUD, filter chat by channel and share animated GIF emoji in private clan chat.",
-  "dependencies": [
-    "denikson-BepInExPack_Valheim-5.4.2360"
-  ]
-}

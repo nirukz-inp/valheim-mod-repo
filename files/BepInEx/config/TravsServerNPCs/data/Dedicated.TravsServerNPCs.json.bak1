@@ -1,0 +1,20 @@
+{
+  "Version": 1,
+  "NextListingId": 1,
+  "Players": {},
+  "Listings": [],
+  "TraderStock": {},
+  "LastWeeklyResetUtc": "0001-01-01T00:00:00",
+  "BossLedger": {
+    "defeated_eikthyr": {
+      "FirstKillUtc": "2026-12-03T11:25:39.1545387Z",
+      "FirstPlayers": []
+    },
+    "defeated_gdking": {
+      "FirstKillUtc": "2026-12-03T11:25:39.1555348Z",
+      "FirstPlayers": []
+    }
+  },
+  "NextWritId": 1,
+  "PendingWrits": []
+}

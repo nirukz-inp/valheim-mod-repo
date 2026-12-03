@@ -334,5 +334,7 @@
 	"rae_BlackMarble_battlement_half_1m": "Зубчатая стена из чёрного мрамора (½)",
 	"rae_BlackMarble_battlement_half_1m_desc": "Уменьшенная длина (1 м): зубчатая стена.",
 	"rae_BlackMarble_battlement_stair_2m": "Зубчатая стена из чёрного мрамора (Лестница)",
-	"rae_BlackMarble_battlement_stair_2m_desc": "Зубчатая стена повторяет наклон лестницы (1 по высоте на 2 по длине)."
+	"rae_BlackMarble_battlement_stair_2m_desc": "Зубчатая стена повторяет наклон лестницы (1 по высоте на 2 по длине).",
+	"rae_darkwood_beam_1": "Балка из тёмного дерева 1 м",
+	"rae_darkwood_beam_1_desc": "Короткая балка из тёмного дерева."
 }

@@ -334,5 +334,7 @@
 	"rae_BlackMarble_battlement_half_1m": "黑色大理石垛口墙 (½)",
 	"rae_BlackMarble_battlement_half_1m_desc": "缩短长度（1米）：垛口墙。",
 	"rae_BlackMarble_battlement_stair_2m": "黑色大理石垛口墙 (楼梯)",
-	"rae_BlackMarble_battlement_stair_2m_desc": "垛口墙，沿楼梯坡度倾斜（每2长度升高1）。"
+	"rae_BlackMarble_battlement_stair_2m_desc": "垛口墙，沿楼梯坡度倾斜（每2长度升高1）。",
+	"rae_darkwood_beam_1": "黑木横梁 1米",
+	"rae_darkwood_beam_1_desc": "一根短的黑木横梁。"
 }
