@@ -1,11 +1,11 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-04T03:40:14.0461377Z",
+  "generatedAt": "2026-12-04T04:41:52.579958Z",
   "files": [
     {
       "path": "BepInEx/config/adrian.valheim.marketplace.cfg",
-      "sha256": "af8152ede15723014834067435cc8a3c8520fc9012408b079f3ca7eb25db15ed",
-      "size": 6623
+      "sha256": "c07be5fcf0f97cba60f91ea33cdfc50cc88a6941312b3a86bae2d7f971145ac7",
+      "size": 6555
     },
     {
       "path": "BepInEx/config/aedenthorn.CraftFromContainers.cfg",
@@ -1524,8 +1524,8 @@
     },
     {
       "path": "BepInEx/config/M2Valheim.SocialSystem.cfg",
-      "sha256": "557e1887d761ce8c408addc62fc12471e6810c25a3d8d3037607be19ef3deafc",
-      "size": 25074
+      "sha256": "91c49f2b7cc39d62105b8d69d55fb549d0057e9b3819aea16b2b86ee35e4a84b",
+      "size": 24832
     },
     {
       "path": "BepInEx/config/Marketplace/Dedicated.dat",
@@ -3092,6 +3092,12 @@
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/README.md",
       "sha256": "168e30b4a74b9ad9e24feba1485d858bb62d3f97394e888935526bf3b5ad80a9",
       "size": 4522
+    },
+    {
+      "path": "BepInEx/plugins/plugins.rar",
+      "sha256": "086a15f95d2f9cda968faac697ca1f7c3625f124b7bb8a1df44ca00449c86bb2",
+      "size": 750133211,
+      "url": "https://github.com/nirukz-inp/valheim-mod-repo/releases/download/mods-large/086a15f95d2f_plugins.rar"
     },
     {
       "path": "BepInEx/plugins/ReefTeam-ReefCharacters/CHANGELOG.md",
