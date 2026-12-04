@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-04T04:41:52.579958Z",
+  "generatedAt": "2026-12-04T04:48:39.4875602Z",
   "files": [
     {
       "path": "BepInEx/config/adrian.valheim.marketplace.cfg",
@@ -3092,12 +3092,6 @@
       "path": "BepInEx/plugins/OdinPlus-OdinArchitect/README.md",
       "sha256": "168e30b4a74b9ad9e24feba1485d858bb62d3f97394e888935526bf3b5ad80a9",
       "size": 4522
-    },
-    {
-      "path": "BepInEx/plugins/plugins.rar",
-      "sha256": "086a15f95d2f9cda968faac697ca1f7c3625f124b7bb8a1df44ca00449c86bb2",
-      "size": 750133211,
-      "url": "https://github.com/nirukz-inp/valheim-mod-repo/releases/download/mods-large/086a15f95d2f_plugins.rar"
     },
     {
       "path": "BepInEx/plugins/ReefTeam-ReefCharacters/CHANGELOG.md",
