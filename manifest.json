@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-03T15:12:08.6006643Z",
+  "generatedAt": "2026-12-04T03:40:14.0461377Z",
   "files": [
     {
       "path": "BepInEx/config/adrian.valheim.marketplace.cfg",
@@ -2704,31 +2704,6 @@
       "size": 6058496
     },
     {
-      "path": "BepInEx/plugins/mtnewton-ItemStacks/icon.png",
-      "sha256": "a1bdcf20b2ea27751912acc28b18666c3cf430ad548a2e0444598b15f0305911",
-      "size": 141873
-    },
-    {
-      "path": "BepInEx/plugins/mtnewton-ItemStacks/ItemStacks.dll",
-      "sha256": "843d259adc5e6138f5e31d4ab48be9c7ae59e78c0cae0af911f6a15c2d59cc75",
-      "size": 10240
-    },
-    {
-      "path": "BepInEx/plugins/mtnewton-ItemStacks/LICENSE",
-      "sha256": "6f1e622c82a380075843bb084a7ec3b1f1d12a4a02526d75e78b0924a860aa75",
-      "size": 35184
-    },
-    {
-      "path": "BepInEx/plugins/mtnewton-ItemStacks/manifest.json",
-      "sha256": "30e6f505696016d196d31d4f6fa2888cdee8ab4ca278f9fe29b84b66b9e1356a",
-      "size": 292
-    },
-    {
-      "path": "BepInEx/plugins/mtnewton-ItemStacks/README.md",
-      "sha256": "5262c2264c14bc352dbf857db0b1476cfa3117e5727160de4bffde5af3a6fc2c",
-      "size": 3370
-    },
-    {
       "path": "BepInEx/plugins/Northarun-Marketplace/CHANGELOG.md",
       "sha256": "10c876e0386607b9f648f05b388bcb598ab50db14ff1d08b8f3ec151c652eff3",
       "size": 4010
@@ -3479,6 +3454,31 @@
       "size": 40696
     },
     {
+      "path": "BepInEx/plugins/shudnal-ItemStacksItemWeights/CHANGELOG.md",
+      "sha256": "8a7b6f910b75d26c9ad0a41af15322d934e19ae443513d7a7b630e19d967e62f",
+      "size": 1489
+    },
+    {
+      "path": "BepInEx/plugins/shudnal-ItemStacksItemWeights/icon.png",
+      "sha256": "fb1b52737e1ac3576bc01304dcb959a2adf17a9d20031ecdc6212c88fd6a9ddf",
+      "size": 119108
+    },
+    {
+      "path": "BepInEx/plugins/shudnal-ItemStacksItemWeights/ItemStacksItemWeights.dll",
+      "sha256": "b3d4c02795a22a06444d524247ab5985d7b166981607413731711bba137ed781",
+      "size": 31744
+    },
+    {
+      "path": "BepInEx/plugins/shudnal-ItemStacksItemWeights/manifest.json",
+      "sha256": "6fefbb1203c800c1f3015d9e6805befb2d921c6240fca1eacdfc240badc04bb0",
+      "size": 427
+    },
+    {
+      "path": "BepInEx/plugins/shudnal-ItemStacksItemWeights/README.md",
+      "sha256": "727883251d68836a90c8cc7d6b1b955ede553b6b10620ac7c23e7d6238b9d18b",
+      "size": 3495
+    },
+    {
       "path": "BepInEx/plugins/shudnal-ProtectiveWards/CHANGELOG.md",
       "sha256": "4d5607b27943068aac505f65453d4e2634cdaac3e2611d13d6aa207dbce68cb0",
       "size": 14829
@@ -3750,31 +3750,6 @@
       "path": "BepInEx/plugins/treextr-PathOfValheiman/README.md",
       "sha256": "911f9843b9e39d4bcce5ee7000e59a088876e271eaee840804cbbb582824dd02",
       "size": 1893
-    },
-    {
-      "path": "BepInEx/plugins/UnderHeiz-CraftFromContainers/CHANGELOG.md",
-      "sha256": "5cc0227177172fdb527f19d0a3ca819f445007ef0824bdf449d3c9d2dff084be",
-      "size": 5024
-    },
-    {
-      "path": "BepInEx/plugins/UnderHeiz-CraftFromContainers/CraftFromContainers.dll",
-      "sha256": "7b7edd90d44542bcdd29de3c7ca69d4a1c40bba576b361d3ab005f5500a3fcdd",
-      "size": 44032
-    },
-    {
-      "path": "BepInEx/plugins/UnderHeiz-CraftFromContainers/icon.png",
-      "sha256": "4a6b949a20a9fab02b7c6210fd09d10512ad6943e3619f7aa685b527146493c5",
-      "size": 64215
-    },
-    {
-      "path": "BepInEx/plugins/UnderHeiz-CraftFromContainers/manifest.json",
-      "sha256": "6d635177f3e8d5eef58504ecf027d0a4d444fc35e1ac1a05c4ad22c77771dccc",
-      "size": 307
-    },
-    {
-      "path": "BepInEx/plugins/UnderHeiz-CraftFromContainers/README.md",
-      "sha256": "37dcd56329a2f4e958a89cbc28dd4a02dae68875483b4c7e68001a759a7df78d",
-      "size": 3905
     },
     {
       "path": "BepInEx/plugins/ValheimModding-Jotunn/CHANGELOG.md",
