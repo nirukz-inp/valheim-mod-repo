@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-05T14:32:50.5510581Z",
+  "generatedAt": "2026-12-05T15:54:04.4244446Z",
   "files": [
     {
       "path": "BepInEx/config/adrian.valheim.marketplace.cfg",
@@ -1649,7 +1649,7 @@
     },
     {
       "path": "BepInEx/config/server_devcommands.cfg",
-      "sha256": "683be4388b95678d3240ef0b95ba0576f62f861dd32bb6f82a6d9dd6a455c439",
+      "sha256": "b40188ed9105c5b63ab74db95039cd8c5c4c5e68cb15f9111991ce92fa7ee387",
       "size": 9788
     },
     {
@@ -1679,8 +1679,8 @@
     },
     {
       "path": "BepInEx/config/shudnal.ItemStacksItemWeights/Items stacks and weights.txt",
-      "sha256": "0fe7770ee8cd3504d4c074c6758d92142253c444291880f9ac3c25f909049688",
-      "size": 448937
+      "sha256": "19aa7dc2004ab780618320c10a76a72922438f8fa352af1367d779e46605790f",
+      "size": 414953
     },
     {
       "path": "BepInEx/config/shudnal.ItemStacksItemWeights/shudnal.ItemStacksItemWeights.yml",
@@ -2349,8 +2349,8 @@
     },
     {
       "path": "BepInEx/config/treextr.pathofvalheiman.cfg",
-      "sha256": "916221e869a7693e5794ba18af04bd7bf089929d5004d508502cf3da4caaa69f",
-      "size": 212331
+      "sha256": "c1e7bbc40ca7fc1648b402dc18de0550c7e8188881125d4807d9e41eda981d7d",
+      "size": 209454
     },
     {
       "path": "BepInEx/config/ValheimEnchantmentSystem/EnchantmentChances_Armor.yml",
@@ -2578,117 +2578,6 @@
       "size": 944
     },
     {
-      "path": "BepInEx/plugins/Brom8-Beyond/Beyond.Core.dll.old",
-      "sha256": "c5b22dcbb8468fb05b3f18827f4fc9edfbab47e0687c256739d3c663b39d5e06",
-      "size": 1414144
-    },
-    {
-      "path": "BepInEx/plugins/Brom8-Beyond/Beyond.dll.old",
-      "sha256": "ad56a6e6532ec783a79b385d682f17b14485672bf7cab9a4e0d3fa53e9a62a0d",
-      "size": 155403776,
-      "url": "https://github.com/nirukz-inp/valheim-mod-repo/releases/download/mods-large/ad56a6e6532e_Beyond.dll.old"
-    },
-    {
-      "path": "BepInEx/plugins/Brom8-Beyond/CHANGELOG.md.old",
-      "sha256": "ffb9f47497cf90d49b8db45986854088e98e6842a21fdf9905ac5d92e5c3418f",
-      "size": 99980
-    },
-    {
-      "path": "BepInEx/plugins/Brom8-Beyond/icon.png.old",
-      "sha256": "128bfc97ed4fe257ec4ef07e6679fc113cc8b8cbbf69b9c8d7372f681edf39b3",
-      "size": 152227
-    },
-    {
-      "path": "BepInEx/plugins/Brom8-Beyond/Localization/English.json.old",
-      "sha256": "78a9f731b8e88404d5829bd6e6fd85e0b6591ce9b84526521e85eb38d5cdd5c2",
-      "size": 185306
-    },
-    {
-      "path": "BepInEx/plugins/Brom8-Beyond/Localization/French.json.old",
-      "sha256": "ef47d00c388986bbf2c41d45a3a52ae79913fed47505f3f070c9186d0bf30601",
-      "size": 216833
-    },
-    {
-      "path": "BepInEx/plugins/Brom8-Beyond/Localization/German.json.old",
-      "sha256": "77d804597c85b3bc63d51dfa7da21d0f646f61d7e7abe033fdbf47ce24c81370",
-      "size": 212088
-    },
-    {
-      "path": "BepInEx/plugins/Brom8-Beyond/Localization/Italian.json.old",
-      "sha256": "d42f2e5b28709d3d7323e5f884f8fd42dabb13ff388f66bbf171d3aa91155fde",
-      "size": 214599
-    },
-    {
-      "path": "BepInEx/plugins/Brom8-Beyond/Localization/Russian.json.old",
-      "sha256": "e5fb6080bcc9e3d9a35945cd14f1822570bdc7875eca6e7307e8132dbbee132d",
-      "size": 290119
-    },
-    {
-      "path": "BepInEx/plugins/Brom8-Beyond/Localization/Spanish.json.old",
-      "sha256": "6cbfc08b7659615c2afe1f3a972f76b62836624d1a53311a66d82e8c49adca0a",
-      "size": 211184
-    },
-    {
-      "path": "BepInEx/plugins/Brom8-Beyond/Localization/TRANSLATING.md.old",
-      "sha256": "d9db14b3a6fd02de2a9ef38e624418dc7d05d7fab0f97a66dc6de8f7ee7bf582",
-      "size": 4040
-    },
-    {
-      "path": "BepInEx/plugins/Brom8-Beyond/Localization/Ukrainian.json.old",
-      "sha256": "1a54ef6f8947a8dc44d67915c3086a5e90d38c3b21515b738367a0f83157f4f1",
-      "size": 288331
-    },
-    {
-      "path": "BepInEx/plugins/Brom8-Beyond/manifest.json.old",
-      "sha256": "ff2e07bc29a8e5d98590f3d4c0488a20e7eec43ab14cd9bab892bc97fc1b18df",
-      "size": 550
-    },
-    {
-      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/Doom Beyond the Stars.mp3.old",
-      "sha256": "ea02f28239150cca06d45eeedee8955f6b822119e8fa0af3cba2198af0db3d3d",
-      "size": 4784220
-    },
-    {
-      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/Echoes of the Beyond.mp3.old",
-      "sha256": "a6b2eb9f77245206b5a24c87d2537b32f5b43b8d9bea040078910aa793f313f9",
-      "size": 3477275
-    },
-    {
-      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/Lost Beyond the Void.mp3.old",
-      "sha256": "8b21a86cfdd82030974ee703b94594781a2f2dda548e046101872743eecf0ab2",
-      "size": 4519259
-    },
-    {
-      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/Majesty Beyond the Stars.mp3.old",
-      "sha256": "519d748380a81177ce42ace78a570eeeaef40da7d82c6c74b81b240fb1c78b6c",
-      "size": 2845983
-    },
-    {
-      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/Monuments Beyond.mp3.old",
-      "sha256": "76123522abb10b82926c2d1fc0346b64a627d27fb9f51d506745d758d5506bfc",
-      "size": 2818615
-    },
-    {
-      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/Shadows of the Beyond.mp3.old",
-      "sha256": "429fbfcb2c079036c65ae4d2f07bb5bda549fee6718bfb2f55c0b0660a70846d",
-      "size": 4378428
-    },
-    {
-      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/The Nebula Beyond.mp3.old",
-      "sha256": "f131b68ed5b398b356debad8e7efee429cb6e3bced99516a8677e5659a95c916",
-      "size": 3223544
-    },
-    {
-      "path": "BepInEx/plugins/Brom8-Beyond/music/trader/Deep Space Drift.mp3.old",
-      "sha256": "1a34c001290f98959126a80b3b30f45b49230b9b6f4fde02380de6231d9a9b5d",
-      "size": 4613846
-    },
-    {
-      "path": "BepInEx/plugins/Brom8-Beyond/README.md.old",
-      "sha256": "c23ae4beb1abc5fbb618d74b58d38f696ba007abe436751b2a8706bdd3591c01",
-      "size": 10332
-    },
-    {
       "path": "BepInEx/plugins/ChangosOF-DropCleaner/DropCleaner/DropCleaner.dll",
       "sha256": "b3aa3237b3730ee11c2d582550b9c7efb912be64f1ab397ea37dbe78e93a26c4",
       "size": 11264
@@ -2735,8 +2624,8 @@
     },
     {
       "path": "BepInEx/plugins/JereKuusela-Server_devcommands/CHANGELOG.md",
-      "sha256": "4e9d39f5e344d7044c6a042e2fa85e3077b3212f6c389cd936b5e06975808216",
-      "size": 3188
+      "sha256": "ddb337cc1236c990c44d2791d065a930d60e7761d2d23c06e38198d758af5583",
+      "size": 3299
     },
     {
       "path": "BepInEx/plugins/JereKuusela-Server_devcommands/icon.png",
@@ -2745,7 +2634,7 @@
     },
     {
       "path": "BepInEx/plugins/JereKuusela-Server_devcommands/manifest.json",
-      "sha256": "e47e87cb5b58e6c6e87504bc97f72b2c5c919e8bfabcc5e5822737196135c4f5",
+      "sha256": "51ad47e0b8de8b6a745f25a8401a4cb1f25ec83a9c57d5af6bf158be510e5203",
       "size": 265
     },
     {
@@ -2755,8 +2644,8 @@
     },
     {
       "path": "BepInEx/plugins/JereKuusela-Server_devcommands/ServerDevcommands.dll",
-      "sha256": "3f582143057724f4ecae798f3eddcb5994ee8f2ce0dfddbf68d12299e5bdc0af",
-      "size": 604160
+      "sha256": "1730bb8858b68dc6d197ca081365bede3c0990974f8ff9976daf638a14e6e0ce",
+      "size": 605696
     },
     {
       "path": "BepInEx/plugins/M2Valheim-SocialSystem/CHANGELOG.md",
@@ -3776,169 +3665,83 @@
       "url": "https://github.com/nirukz-inp/valheim-mod-repo/releases/download/mods-large/8d9699efa0aa_Warfare.dll"
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/CHANGELOG.md.old",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/CHANGELOG.md",
       "sha256": "679e7d7b0dc21f0194ab4f0f0c0dffaa17b2a585a90d2b3ee94a7faab1d67ded",
       "size": 98515
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/icon.png.old",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/icon.png",
       "sha256": "27737f003949bf0a633e04307690416b16052b3065c4c3bf7254fb0aef5cddb7",
       "size": 89077
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/LICENSE.md.old",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/LICENSE.md",
       "sha256": "77e7116f55bb37294234d5e12df63cd7533d6f35925f63c3f58c1bafbb355c69",
       "size": 1749
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/manifest.json.old",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/manifest.json",
       "sha256": "0712f0bac8a0dc1478202f8375a27d0db4c74ec32f14df695aad72aa3ce0dfc1",
       "size": 411
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/english-for-translators.txt.old",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/english-for-translators.txt",
       "sha256": "3941b78d2347e21c8e9157919342841d297b917cf9ab4b87f0feb9be5bd79a89",
       "size": 721008
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/english.txt.old",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/english.txt",
       "sha256": "d52f26e33ce20790ee95fd4c909e82c101d4b9fd7906ea1cfb09006a43cf1e73",
       "size": 1788225
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/french.txt.old",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/french.txt",
       "sha256": "feb2e7d1803fa838e2504de37b8cc70623208f18d0da1fce248e3137ebabaf36",
       "size": 2017692
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/portuguese_brazilian.txt.old",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/portuguese_brazilian.txt",
       "sha256": "e68a519c8006deb24f00e2eddc1f0ff12f7cea82e555de9056b23ec92b2ac263",
       "size": 1946192
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/portuguese_european.txt.old",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/portuguese_european.txt",
       "sha256": "245220d91810c2c89003ed2a152d2c6e31bb83fe1bb807e4657e42fa28971158",
       "size": 1953426
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/russian.txt.old",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/russian.txt",
       "sha256": "6b294dd72402675b6a21933db884ba08a1c7277a222c9ae01c7951d21f5622bb",
       "size": 2017911
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/spanish.txt.old",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/spanish.txt",
       "sha256": "c990cdf832c46a1514c33de9393accab038298f76abef47a349159049b0606b8",
       "size": 1979046
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/template.txt.old",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/template.txt",
       "sha256": "3fff5331659088424a2a51dbcebfdcf9cd2b6819f4bb836214bf149df701a498",
       "size": 300837
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/turkish.txt.old",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/turkish.txt",
       "sha256": "c885f048e0bd258a2952168b2ff7f36471f87aecd50c526b821a9d1929a83325",
       "size": 2726734
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/vietnamese.txt.old",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/vietnamese.txt",
       "sha256": "f8ac011ba3245066b21e8260c1d7fe4af83f21583e9febaf2280994bb0662c59",
       "size": 1836378
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/PathOfValheiman.dll.old",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/PathOfValheiman.dll",
       "sha256": "ee9454b56868fcc17fcc12b667c739ab33a35d364b40b4aaf551d76ef5fc27ed",
       "size": 243887104,
-      "url": "https://github.com/nirukz-inp/valheim-mod-repo/releases/download/mods-large/ee9454b56868_PathOfValheiman.dll.old"
+      "url": "https://github.com/nirukz-inp/valheim-mod-repo/releases/download/mods-large/ee9454b56868_PathOfValheiman.dll"
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/README.md.old",
-      "sha256": "911f9843b9e39d4bcce5ee7000e59a088876e271eaee840804cbbb582824dd02",
-      "size": 1893
-    },
-    {
-      "path": "BepInEx/plugins/Unknown-PathOfValheiman/CHANGELOG.md",
-      "sha256": "1df2b523af873610eca267551c32028a6288b1cb0931b70b7bb46672ab400d52",
-      "size": 98879
-    },
-    {
-      "path": "BepInEx/plugins/Unknown-PathOfValheiman/icon.png",
-      "sha256": "27737f003949bf0a633e04307690416b16052b3065c4c3bf7254fb0aef5cddb7",
-      "size": 89077
-    },
-    {
-      "path": "BepInEx/plugins/Unknown-PathOfValheiman/LICENSE.md",
-      "sha256": "431de460ed875d12621ece8b460e9207ccac5537cc77db912a3331ffad7c24ea",
-      "size": 2326
-    },
-    {
-      "path": "BepInEx/plugins/Unknown-PathOfValheiman/manifest.json",
-      "sha256": "636d3e5ca491599af9e172b94b8f32e1c8563a9b8b45040a33c246ff69c307dc",
-      "size": 410
-    },
-    {
-      "path": "BepInEx/plugins/Unknown-PathOfValheiman/mm_v2_manifest.json",
-      "sha256": "58867c5010b086696f86210565fae00cd00ab4314e6295c7a72b4759d8d91aab",
-      "size": 670
-    },
-    {
-      "path": "BepInEx/plugins/Unknown-PathOfValheiman/PathOfValheiman/Localization/english-for-translators.txt",
-      "sha256": "b54623be52abb704cdea48b09126cb1f59359a5a033ccc0c9d249075f1486546",
-      "size": 800110
-    },
-    {
-      "path": "BepInEx/plugins/Unknown-PathOfValheiman/PathOfValheiman/Localization/english.txt",
-      "sha256": "61881ce45ccf317baae93f1104af6c562273043dc9127537c0a4bd59dc3e7e1d",
-      "size": 1933783
-    },
-    {
-      "path": "BepInEx/plugins/Unknown-PathOfValheiman/PathOfValheiman/Localization/french.txt",
-      "sha256": "f5c88f3ffa49e1c631eaaacb4b7874fa51eb8f2ea2c55ff638d92bcd8ef2f48d",
-      "size": 2181543
-    },
-    {
-      "path": "BepInEx/plugins/Unknown-PathOfValheiman/PathOfValheiman/Localization/portuguese_brazilian.txt",
-      "sha256": "a62ef73a2c1efdd675db49db2e4f8d9fb21f483f9a91acd496c56cc3288b12fe",
-      "size": 2098580
-    },
-    {
-      "path": "BepInEx/plugins/Unknown-PathOfValheiman/PathOfValheiman/Localization/portuguese_european.txt",
-      "sha256": "cf8467c4fd74693eba55aca53f8505ba34edb87967927d4c82634ac935dc5edd",
-      "size": 2107181
-    },
-    {
-      "path": "BepInEx/plugins/Unknown-PathOfValheiman/PathOfValheiman/Localization/russian.txt",
-      "sha256": "d47723776c46ab4449019c56f09a6345ff6be03b502d1190f30d5fcbfeeffcc8",
-      "size": 2255347
-    },
-    {
-      "path": "BepInEx/plugins/Unknown-PathOfValheiman/PathOfValheiman/Localization/spanish.txt",
-      "sha256": "b2cd658b770a35739067506d28d5ef29820fd1dd7731d232f56724e9d49728bd",
-      "size": 2134174
-    },
-    {
-      "path": "BepInEx/plugins/Unknown-PathOfValheiman/PathOfValheiman/Localization/template.txt",
-      "sha256": "b389d08cd6080f197f78881af564f4c59a55427376ffc095dcac698384181d0c",
-      "size": 319047
-    },
-    {
-      "path": "BepInEx/plugins/Unknown-PathOfValheiman/PathOfValheiman/Localization/turkish.txt",
-      "sha256": "beaf17e18c45bcb8cb87bdcdc74ca23e2a96b84ff67e7a592f494da1543b235b",
-      "size": 2817688
-    },
-    {
-      "path": "BepInEx/plugins/Unknown-PathOfValheiman/PathOfValheiman/Localization/vietnamese.txt",
-      "sha256": "2221c1902e4433ef244fac4c9b7e085e93faa32b7eb05ec456ac289f31c011ee",
-      "size": 1830447
-    },
-    {
-      "path": "BepInEx/plugins/Unknown-PathOfValheiman/PathOfValheiman/PathOfValheiman.dll",
-      "sha256": "805f04291813b4d8b527e1cda97f07c40e20686cba87dc7a6150448cf2ae1caf",
-      "size": 271344128,
-      "url": "https://github.com/nirukz-inp/valheim-mod-repo/releases/download/mods-large/805f04291813_PathOfValheiman.dll"
-    },
-    {
-      "path": "BepInEx/plugins/Unknown-PathOfValheiman/README.md",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/README.md",
       "sha256": "911f9843b9e39d4bcce5ee7000e59a088876e271eaee840804cbbb582824dd02",
       "size": 1893
     },
