@@ -1,4 +1,4 @@
-Path of Valheiman 6.0 ships a gem board, a character sheet, a loot filter, a Runic Anvil, enchanting, merchants and a Book of the Halls. SeneaL UI replaces the inventory, crafting panel and HUD those windows are attached to, so most of them end up hidden or out of reach. This bridge gives them a place to live: each Path of Valheiman window is drawn inside SeneaL UI, using SeneaL's panels, fonts, tooltips and layout.
+Path of Valheiman ships a gem board, a character sheet, a loot filter, a Runic Anvil, enchanting, merchants and a Book of the Halls. SeneaL UI replaces the inventory, crafting panel and HUD those windows are attached to, so most of them end up hidden or out of reach. This bridge gives them a place to live: each Path of Valheiman window is drawn inside SeneaL UI, using SeneaL's panels, fonts, tooltips and layout.
 
 **Path of Valheiman keeps doing the work.** The numbers, rules, costs and messages are its own. The bridge only shows them.
 
@@ -41,6 +41,7 @@ Path of Valheiman's own window stays open out of sight behind each of these and 
 - **Rune vault** (Runic Chest). Its cells are drawn as SeneaL slots (part `RuneVaultCells`). Right-click a rune in the vault, then click the item placed in it, and the rune is applied.
 - **Quick stack.** With Path of Valheiman's Tidy Pack mastery, SeneaL UI's quick stack also stores runes in rune vaults and the dust, alloys and glyphs a Runic Anvil already holds, up to 35 m away (part `QuickStackStations`).
 - **Gem cutting.** Right-click an uncut gem and Path of Valheiman's choices show in a SeneaL dialog (part `GemCutting`).
+- **Looking-Glass Anvil** (Path of Valheiman 7.1). The Rare and Unique cells, odds, waves, Strike and the level, with the two items' SeneaL cards under the page; click a framed property on the Unique's card, or press A on it, to pick it (part `LookingGlassAnvil`).
 - **Book of the Halls.** The board, details of the hovered cell, Pack the map and New board, then the packed map with its modifiers, plan and Launch. Click a cell with a room on the cursor to place it, right-click to take it back.
 
 ## Item tooltips
@@ -54,6 +55,7 @@ The tooltip follows Path of Valheiman's own item card, laid out in two columns.
 - **Shift** over an item you could swap in shows the one you wear in that place beside it.
 - Sockets, and the sigils inside them, are drawn on item icons.
 - With a rune or a boss Mark on the cursor, the items it cannot be used on are faded, and influenced items show their background, mist and sparks, as on Path of Valheiman's own inventory (part `CellEffects`).
+- On Path of Valheiman 7.1 a Legendary item's tooltip carries Path of Valheiman's light along its frame (part `LegendaryGlow`).
 - Materials, alloys and meads are one panel; weapons and armour keep two columns.
 - A set's effect is listed once, on the right, in Path of Valheiman's wording and colours.
 
@@ -61,7 +63,9 @@ The tooltip follows Path of Valheiman's own item card, laid out in two columns.
 
 - **Minion panel.** Path of Valheiman's minions appear under SeneaL's hotbar: a skeleton trophy, a count badge and one life bar per minion (up to 20). Summons from other mods that follow you (MagicPlugin, staff summons) join that panel. Tamed pets and companions that follow you get a second panel with a wolf trophy. In SeneaL's HUD editor the panel is one element, **Minions**, which can be moved even with none alive. The bridge also fixes a Path of Valheiman fault where the life bars stayed missing after a relog.
 - **Boss modifiers.** A boss's Path of Valheiman modifier icons sit under the right end of its bar on SeneaL's boss card, and follow the card when the Boss panel is moved or resized in the HUD editor. With CreatureManager installed, its combined row of both mods' icons is shown there instead. Part `BossModifiers`.
-- **Equipment cells.** Path of Valheiman's quiver and arrow cells, and the belt lantern cell once you have taken that node, sit among SeneaL's equipment cells.
+- **Effect strip.** Path of Valheiman's effects show in SeneaL's style as a HUD element you can move in SeneaL's HUD editor, and SeneaL's status pills leave out what it shows, so each effect shows once. Switch the element off or to Vanilla and Path of Valheiman's own strip comes back (part `EffectStrip`).
+- **Equipment cells.** Path of Valheiman's quiver and arrow cells, and the belt lantern cell once you have taken that node, sit among SeneaL's equipment cells. Ring cells Path of Valheiman has not opened are hidden, as on its own sheet. The empty Demister, Wishbone and belt lantern cells have their own icons, and other mods' Earring and Tome slots that bring no icon get earrings and a tome (part `CellIcons`).
+- **Hunter Legacy (optional).** Its quivers go in Path of Valheiman's quiver cell with 3 arrow cells, one quiver is worn at a time, and Hunter Legacy's second Quiver cell is not shown (part `HunterLegacyInPovQuiverCell`).
 - **Map pins.** Path of Valheiman's own artwork for its pins (Halls gates, burial ships, Ragn, the wanderer, Sigrid) on SeneaL's map.
 - **Ballista count.** The "Ballistas n/m" line in SeneaL's build panel.
 - **PvP tab.** A shield icon while PvP is off, SeneaL's sword while it is on.
@@ -71,8 +75,10 @@ The tooltip follows Path of Valheiman's own item card, laid out in two columns.
 
 ## Requirements and compatibility
 
-- [SeneaL UI](https://valheim.hexium.gg/mods/seneaL/SeneaL_UI) 1.2.8 or later and Path of Valheiman 6.0.16 or later, with BepInEx. **Install SeneaL UI yourself:** the package does not list it as a dependency, because mod managers then installed SeneaL API a second time when SeneaL UI came from the other download site. Without SeneaL UI the bridge does not load.
-- Tested in game on SeneaL UI 1.2.10, Path of Valheiman 6.0.16 and Beyond 0.130.18, on Valheim 1.0.31, in single player. Later builds have not been played with this version; if one changes something the bridge uses, only that part turns off.
+- [SeneaL UI](https://valheim.hexium.gg/mods/seneaL/SeneaL_UI) 1.2.8 or later and Path of Valheiman 7.0.0 or later, with BepInEx. **Install SeneaL UI yourself:** the package does not list it as a dependency, because mod managers then installed SeneaL API a second time when SeneaL UI came from the other download site. Without SeneaL UI the bridge does not load.
+- One download works on Path of Valheiman 7.0 and 7.1. Path of Valheiman 6.x is no longer supported: use bridge 4.6.1 with it.
+- Tested in game on SeneaL UI 1.2.10 with Path of Valheiman 7.1.0, on Valheim 1.0.32, in single player; on 7.0.1 the bridge was started to the main menu. Later builds have not been played with this version; if one changes something the bridge uses, only that part turns off.
+- On Path of Valheiman 7, Beyond needs its own 0.132 update or later. The bridge's Beyond windows have not been checked against that version yet.
 - **Gamepad.** The bridge's windows, the Runic Anvil, the Enchant tab, the rune vault and the Skill gem board can be used with a gamepad: A is the left click, X the right click, B closes the window. On the Skill gem board, LB and RB hand the pad to the bag and back. Tested with simulated button presses, not with a controller in hand.
 - **Languages.** English, French, Spanish, Russian, Turkish and Portuguese (Brazilian). The bridge has no translation files of its own: it shows Path of Valheiman's and SeneaL UI's texts, and these are the languages both of them cover. In any other language of the game, the texts one of the two lacks show in English.
 - **Worldhalla (optional).** Its New World dialog is drawn as a SeneaL UI dialog: generator choice, generator settings, the map preview and the full map with locations. Riverheim appears among the generators when Worldhalla has registered it. Without this part SeneaL UI shows its own name-and-seed dialog, which cannot choose a generator.
@@ -84,7 +90,7 @@ The tooltip follows Path of Valheiman's own item card, laid out in two columns.
 
 ## Settings and troubleshooting
 
-Every part has its own switch in the `[Parts]` section of `BepInEx/config/avesatanas.senealui.povskills.cfg`, with a note on what stops being shown. Changes apply the next time the game starts.
+Every part has its own switch in the `[Parts]` section of `BepInEx/config/avesatanas.senealui.povskills.cfg`, with a note on what stops being shown. Changes apply the next time the game starts. The same switches are in SeneaL UI's Settings window, Mods tab, under "SeneaL PoV Bridge parts · after a restart", and the two settings below under "SeneaL PoV Bridge" (part `SettingsRows`).
 
 Two settings are not switches: `ShowDelay` in `[Tooltips]` (the wait before a tooltip shows; default 0.03 seconds, SeneaL UI's own is 0.12) and `StationRange` in `[QuickStack]` (how far quick stack reaches for Runic Anvils and rune vaults; default 35 m). Both change at once.
 

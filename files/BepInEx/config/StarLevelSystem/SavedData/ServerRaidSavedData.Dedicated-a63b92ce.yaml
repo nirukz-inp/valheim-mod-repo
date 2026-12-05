@@ -1,0 +1,4 @@
+WorldName: Dedicated
+NextRaidCheckTime: 3540
+CooldownClock: WorldTime
+Players: {}

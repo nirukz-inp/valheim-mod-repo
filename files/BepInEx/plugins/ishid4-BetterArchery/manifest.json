@@ -1,7 +1,0 @@
-{
-  "name": "BetterArchery",
-  "version_number": "2.0.5",
-  "website_url": "",
-  "description": "Adds many features and changes to bow gameplay.",
-  "dependencies": ["denikson-BepInExPack_Valheim-5.4.1501"]
-}

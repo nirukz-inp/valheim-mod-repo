@@ -1,0 +1,10 @@
+{
+  "name": "PathOfValheiman",
+  "version_number": "7.1.0",
+  "website_url": "https://discord.gg/XZsYRF2YtQ",
+  "description": "Reforge Valheim: two passive trees for combat and crafting with 6,000+ nodes. Discover deep loot and crafting systems, world events, new bosses and quality-of-life upgrades.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2333",
+    "ValheimModding-Jotunn-2.30.2"
+  ]
+}

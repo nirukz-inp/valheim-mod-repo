@@ -1,0 +1,6 @@
+WeightMultiplier:
+  Global: 0.5
+WeightAmount: {}
+StackMultiplier:
+  Global: 5
+StackSize: {}

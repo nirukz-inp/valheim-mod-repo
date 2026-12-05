@@ -1,0 +1,10 @@
+{
+    "name": "DropCleaner",
+    "version_number": "1.1.0",
+    "website_url": "https://github.com/yourname/DropCleaner",
+    "description": "Automatically cleans dropped items in Valheim with trophy and valuable item filters, EpicLoot rarity filtering, and auto-tuning cleanup intervals.",
+    "dependencies": [
+        "denikson-BepInExPack_Valheim-5.4.2105",
+        "ValheimModding-Jotunn-2.12.0"
+    ]
+}

@@ -1,16 +1,26 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-04T04:51:30.3645627Z",
+  "generatedAt": "2026-12-05T14:32:50.5510581Z",
   "files": [
     {
       "path": "BepInEx/config/adrian.valheim.marketplace.cfg",
-      "sha256": "c07be5fcf0f97cba60f91ea33cdfc50cc88a6941312b3a86bae2d7f971145ac7",
-      "size": 6555
+      "sha256": "d2253cffe09428c309ff32cdc43b9c9836e3756d56eeffc0f632f4b270796c4c",
+      "size": 6623
+    },
+    {
+      "path": "BepInEx/config/advize.PlantEasily.cfg",
+      "sha256": "211a06e215b68245d0582c8af11663bca3b809f4165fd4e1869fad25599fbc85",
+      "size": 10529
     },
     {
       "path": "BepInEx/config/aedenthorn.CraftFromContainers.cfg",
       "sha256": "394f24c9edd0fadbb9c264ddffa562eb04f3e115240b5dbdb21f9abc607f9f82",
       "size": 4439
+    },
+    {
+      "path": "BepInEx/config/alias.yaml",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
     },
     {
       "path": "BepInEx/config/Almanac/Achievements/Alchemist.yml",
@@ -883,6 +893,11 @@
       "size": 4299
     },
     {
+      "path": "BepInEx/config/avesatanas.senealui.povskills.cfg",
+      "sha256": "7e4e9d02ec06929c0c5c15514c91130c04a9dcb38d61a1c3014555e665f92b7e",
+      "size": 19393
+    },
+    {
       "path": "BepInEx/config/Azumatt.AzuCraftyBoxes.cfg",
       "sha256": "ba0e7f0361d7828c975b5f558a5710e284042f34b7b9640944523fc35a8dd1c4",
       "size": 13081
@@ -893,9 +908,24 @@
       "size": 9585
     },
     {
+      "path": "BepInEx/config/balrond.astafaraios.BalrondSecondChance.cfg",
+      "sha256": "676737717999fb61747c3895543416fd86575bebec17e96dc45d9684c7f0a852",
+      "size": 2663
+    },
+    {
+      "path": "BepInEx/config/BalrondSecondChance-translation/English.json",
+      "sha256": "96bd779b8fbaa7ef67f90c28b896db6a209d2ba11f6b510064962283bea16fb6",
+      "size": 1688
+    },
+    {
       "path": "BepInEx/config/BepInEx.cfg",
-      "sha256": "3d460196bb8f993fc71048efc6d1bbc21b5364eefac778df61955138c83cc677",
-      "size": 5592
+      "sha256": "973c6f57fbdc00e22bb61d2d08e274a366a1003a69b4520d038e1cb6f130d0ba",
+      "size": 5802
+    },
+    {
+      "path": "BepInEx/config/binds.yaml",
+      "sha256": "5831bc4bc184dd28484600a236d01b101b91aaa61bfdde43c035e28a969d09c2",
+      "size": 11
     },
     {
       "path": "BepInEx/config/blacks7ar.GunzNBullets.cfg",
@@ -1388,6 +1418,16 @@
       "size": 19860
     },
     {
+      "path": "BepInEx/config/com.orianaventure.mod.LocationReset.cfg",
+      "sha256": "861c6ce1513547de30ec0ff3a9c29c84e54943efd6682427ad7a37e1ac154f35",
+      "size": 4744
+    },
+    {
+      "path": "BepInEx/config/com.yourname.dropcleaner.cfg",
+      "sha256": "1ec4a04b10d156166f6b83287150f84a2daf252a4e15dd976acde6780b02f1ed",
+      "size": 765
+    },
+    {
       "path": "BepInEx/config/CW_Jesse.BetterNetworking.cfg",
       "sha256": "51c7e432d5335d6021af6cca9abb74546d9f6f16e4d9dc3bfc1b92afe2d388ec",
       "size": 2705
@@ -1524,8 +1564,8 @@
     },
     {
       "path": "BepInEx/config/M2Valheim.SocialSystem.cfg",
-      "sha256": "91c49f2b7cc39d62105b8d69d55fb549d0057e9b3819aea16b2b86ee35e4a84b",
-      "size": 24832
+      "sha256": "3fd2d3c3f24fcce4add62bdb2bb84793d45cd37d7a031cebc99e7a42f86d3173",
+      "size": 25093
     },
     {
       "path": "BepInEx/config/Marketplace/Dedicated.dat",
@@ -1539,13 +1579,18 @@
     },
     {
       "path": "BepInEx/config/MidnightsFX.StarLevelSystem.cfg",
-      "sha256": "f0c8b3a9ea5ba329306fd8a0add87d382ae28a851028632c62101bb1e51c391d",
+      "sha256": "2da82bb37f2013143ab133df0e7c536f587a0ca01f211da7d329b3d09947a9e3",
       "size": 48298
     },
     {
       "path": "BepInEx/config/net.mtnewton.itemstacks.cfg",
       "sha256": "08ff7e4d79bf2481f641efc6d578f1bdf477a2b6e1bedf83dedf21adcb3d2ef4",
       "size": 233403
+    },
+    {
+      "path": "BepInEx/config/permissions.yaml",
+      "sha256": "0673725d9d8cd7063e03093d24f9e3e041b82a774fbfa329d84de9c94790e8f1",
+      "size": 52
     },
     {
       "path": "BepInEx/config/Raelaziel.OdinArchitect.cfg",
@@ -1588,6 +1633,26 @@
       "size": 116210
     },
     {
+      "path": "BepInEx/config/seneaL.valheim.api.cfg",
+      "sha256": "09f0e453766b59c9ce4a33ca2a028cad9ec737147761622a7ed7e4b2a60196b4",
+      "size": 1558
+    },
+    {
+      "path": "BepInEx/config/seneaL.valheim.ui.cfg",
+      "sha256": "8c658280616e26e3704f9ec5d3650d7773c157d48ebcf3d22d35524cd052ea4d",
+      "size": 302489
+    },
+    {
+      "path": "BepInEx/config/seneaL.valheim.ui.server.cfg",
+      "sha256": "272db41eb28da591cb32a493478d65a6d2d525ba0012af5d9486b5281897b6a0",
+      "size": 13158
+    },
+    {
+      "path": "BepInEx/config/server_devcommands.cfg",
+      "sha256": "683be4388b95678d3240ef0b95ba0576f62f861dd32bb6f82a6d9dd6a455c439",
+      "size": 9788
+    },
+    {
       "path": "BepInEx/config/shudnal.ConditionalConfigSync/ConditionalConfigSync.Debug.cfg",
       "sha256": "932b5732e3e61db7722fe5689c0a4ce51dea8598e4cbadefc4fe62fd95c303ee",
       "size": 128
@@ -1606,6 +1671,21 @@
       "path": "BepInEx/config/shudnal.ConditionalConfigSync/ConditionalConfigSync.SyncPolicy.cfg",
       "sha256": "fb139d6562de749aa7a03a28719d50c247f4e7c4688f48b0be61fcb0470062af",
       "size": 348
+    },
+    {
+      "path": "BepInEx/config/shudnal.ItemStacksItemWeights.cfg",
+      "sha256": "c24bd6ee97774e6c4fe8808b9a161a5dac3c3737bed0b5bf2da99f4e21584bd1",
+      "size": 1066
+    },
+    {
+      "path": "BepInEx/config/shudnal.ItemStacksItemWeights/Items stacks and weights.txt",
+      "sha256": "0fe7770ee8cd3504d4c074c6758d92142253c444291880f9ac3c25f909049688",
+      "size": 448937
+    },
+    {
+      "path": "BepInEx/config/shudnal.ItemStacksItemWeights/shudnal.ItemStacksItemWeights.yml",
+      "sha256": "1faf555dbba66074bebfbf8af317cf3f6be61f980c7ef57abbb414370d9a0cdc",
+      "size": 98
     },
     {
       "path": "BepInEx/config/shudnal.ProtectiveWards.cfg",
@@ -1836,6 +1916,11 @@
       "path": "BepInEx/config/StarLevelSystem/RaidSettings.yaml",
       "sha256": "0e509069d711732683e463971e8a85c01f8cccd17b35946a2634def3a9ef129b",
       "size": 18350
+    },
+    {
+      "path": "BepInEx/config/StarLevelSystem/SavedData/ServerRaidSavedData.Dedicated-a63b92ce.yaml",
+      "sha256": "5683c670af2b343dcb403075623c8559ffc9bb22c833621f0a1789735f804eb7",
+      "size": 86
     },
     {
       "path": "BepInEx/config/StarLevelSystem/SavedData/ServerRaidSavedData.Dedicated-b7927089.yaml",
@@ -2264,8 +2349,8 @@
     },
     {
       "path": "BepInEx/config/treextr.pathofvalheiman.cfg",
-      "sha256": "df496bd94c037d25bd794d78e45af1f7280be8ccb2aa785421efc65bdbdf4dd6",
-      "size": 209172
+      "sha256": "916221e869a7693e5794ba18af04bd7bf089929d5004d508502cf3da4caaa69f",
+      "size": 212331
     },
     {
       "path": "BepInEx/config/ValheimEnchantmentSystem/EnchantmentChances_Armor.yml",
@@ -2306,6 +2391,16 @@
       "path": "BepInEx/config/vapok.mods.adventurebackpacks.cfg",
       "sha256": "ce3dbea5131451252c1f2bd735f05343a9daf8d0bd6915dd4a79fff2bb527833",
       "size": 74704
+    },
+    {
+      "path": "BepInEx/config/vapok.mods.xportalnetworks.cfg",
+      "sha256": "6e9af4c816da19f7664a9559295c027b3b1074721c169e094a46696c1c97171a",
+      "size": 2731
+    },
+    {
+      "path": "BepInEx/config/XPortalNetworks/xportal_networks.json",
+      "sha256": "b901b645d925c20dbdd5e8dd9618bbb24b48d6ca4e9cc06adfe80a31440d265c",
+      "size": 896
     },
     {
       "path": "BepInEx/config/yay.spikehimself.xportal.cfg",
@@ -2428,6 +2523,31 @@
       "size": 6932
     },
     {
+      "path": "BepInEx/plugins/Balrond-balrond_secondchance/BalrondSecondChance.dll",
+      "sha256": "62e7c4a8c172be1264953fc6d9178146f120de674c9b9d9154542890e4334e97",
+      "size": 186880
+    },
+    {
+      "path": "BepInEx/plugins/Balrond-balrond_secondchance/CHANGELOG.md",
+      "sha256": "8bd0bd7f12f9ba27facab7a335fd214b60b988fadaa2060017fa06def22af468",
+      "size": 3878
+    },
+    {
+      "path": "BepInEx/plugins/Balrond-balrond_secondchance/icon.png",
+      "sha256": "dc7f7603fb13a936bba04788899ee3b27ed7c167e6fe018d55e94416d22c4aae",
+      "size": 90914
+    },
+    {
+      "path": "BepInEx/plugins/Balrond-balrond_secondchance/manifest.json",
+      "sha256": "44bfda5b6f7eda262d26aa50ee3ee7f7d9ea0dc820cbab0ac5acf02a584ea597",
+      "size": 224
+    },
+    {
+      "path": "BepInEx/plugins/Balrond-balrond_secondchance/README.md",
+      "sha256": "38c6d03d34a7a4c764b2f790150059fe7f53a747d020c58bb00da2b0b28a6f16",
+      "size": 12464
+    },
+    {
       "path": "BepInEx/plugins/blacks7ar-GunzNBullets/CHANGELOG.md",
       "sha256": "0a397f5051d7fe9bfcc7aacf61833e55f3733795164863d2e74a6731931274fd",
       "size": 782
@@ -2458,115 +2578,135 @@
       "size": 944
     },
     {
-      "path": "BepInEx/plugins/Brom8-Beyond/Beyond.Core.dll",
-      "sha256": "4a86e621d5a6be3bfeb4478d6507aef2cf52ec3a5cfbef72b9a5bb9eb10a9bb1",
+      "path": "BepInEx/plugins/Brom8-Beyond/Beyond.Core.dll.old",
+      "sha256": "c5b22dcbb8468fb05b3f18827f4fc9edfbab47e0687c256739d3c663b39d5e06",
       "size": 1414144
     },
     {
-      "path": "BepInEx/plugins/Brom8-Beyond/Beyond.dll",
-      "sha256": "d24ab2f0e45b020f3f0f2124e5c549adbef322d70f8877eb55ba1c47f18d2613",
-      "size": 155402752,
-      "url": "https://github.com/nirukz-inp/valheim-mod-repo/releases/download/mods-large/d24ab2f0e45b_Beyond.dll"
+      "path": "BepInEx/plugins/Brom8-Beyond/Beyond.dll.old",
+      "sha256": "ad56a6e6532ec783a79b385d682f17b14485672bf7cab9a4e0d3fa53e9a62a0d",
+      "size": 155403776,
+      "url": "https://github.com/nirukz-inp/valheim-mod-repo/releases/download/mods-large/ad56a6e6532e_Beyond.dll.old"
     },
     {
-      "path": "BepInEx/plugins/Brom8-Beyond/CHANGELOG.md",
-      "sha256": "3a1f4b3279101bd6af056e8c2a51a10cf487abdf8ce41faf2ec01a660ff3b691",
-      "size": 99901
+      "path": "BepInEx/plugins/Brom8-Beyond/CHANGELOG.md.old",
+      "sha256": "ffb9f47497cf90d49b8db45986854088e98e6842a21fdf9905ac5d92e5c3418f",
+      "size": 99980
     },
     {
-      "path": "BepInEx/plugins/Brom8-Beyond/icon.png",
+      "path": "BepInEx/plugins/Brom8-Beyond/icon.png.old",
       "sha256": "128bfc97ed4fe257ec4ef07e6679fc113cc8b8cbbf69b9c8d7372f681edf39b3",
       "size": 152227
     },
     {
-      "path": "BepInEx/plugins/Brom8-Beyond/Localization/English.json",
+      "path": "BepInEx/plugins/Brom8-Beyond/Localization/English.json.old",
       "sha256": "78a9f731b8e88404d5829bd6e6fd85e0b6591ce9b84526521e85eb38d5cdd5c2",
       "size": 185306
     },
     {
-      "path": "BepInEx/plugins/Brom8-Beyond/Localization/French.json",
+      "path": "BepInEx/plugins/Brom8-Beyond/Localization/French.json.old",
       "sha256": "ef47d00c388986bbf2c41d45a3a52ae79913fed47505f3f070c9186d0bf30601",
       "size": 216833
     },
     {
-      "path": "BepInEx/plugins/Brom8-Beyond/Localization/German.json",
+      "path": "BepInEx/plugins/Brom8-Beyond/Localization/German.json.old",
       "sha256": "77d804597c85b3bc63d51dfa7da21d0f646f61d7e7abe033fdbf47ce24c81370",
       "size": 212088
     },
     {
-      "path": "BepInEx/plugins/Brom8-Beyond/Localization/Italian.json",
+      "path": "BepInEx/plugins/Brom8-Beyond/Localization/Italian.json.old",
       "sha256": "d42f2e5b28709d3d7323e5f884f8fd42dabb13ff388f66bbf171d3aa91155fde",
       "size": 214599
     },
     {
-      "path": "BepInEx/plugins/Brom8-Beyond/Localization/Russian.json",
+      "path": "BepInEx/plugins/Brom8-Beyond/Localization/Russian.json.old",
       "sha256": "e5fb6080bcc9e3d9a35945cd14f1822570bdc7875eca6e7307e8132dbbee132d",
       "size": 290119
     },
     {
-      "path": "BepInEx/plugins/Brom8-Beyond/Localization/Spanish.json",
+      "path": "BepInEx/plugins/Brom8-Beyond/Localization/Spanish.json.old",
       "sha256": "6cbfc08b7659615c2afe1f3a972f76b62836624d1a53311a66d82e8c49adca0a",
       "size": 211184
     },
     {
-      "path": "BepInEx/plugins/Brom8-Beyond/Localization/TRANSLATING.md",
+      "path": "BepInEx/plugins/Brom8-Beyond/Localization/TRANSLATING.md.old",
       "sha256": "d9db14b3a6fd02de2a9ef38e624418dc7d05d7fab0f97a66dc6de8f7ee7bf582",
       "size": 4040
     },
     {
-      "path": "BepInEx/plugins/Brom8-Beyond/Localization/Ukrainian.json",
+      "path": "BepInEx/plugins/Brom8-Beyond/Localization/Ukrainian.json.old",
       "sha256": "1a54ef6f8947a8dc44d67915c3086a5e90d38c3b21515b738367a0f83157f4f1",
       "size": 288331
     },
     {
-      "path": "BepInEx/plugins/Brom8-Beyond/manifest.json",
-      "sha256": "c3a0627a03c34a4dd700efe4e7281857040037fd4f323d60c9239f603f6dc34e",
+      "path": "BepInEx/plugins/Brom8-Beyond/manifest.json.old",
+      "sha256": "ff2e07bc29a8e5d98590f3d4c0488a20e7eec43ab14cd9bab892bc97fc1b18df",
       "size": 550
     },
     {
-      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/Doom Beyond the Stars.mp3",
+      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/Doom Beyond the Stars.mp3.old",
       "sha256": "ea02f28239150cca06d45eeedee8955f6b822119e8fa0af3cba2198af0db3d3d",
       "size": 4784220
     },
     {
-      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/Echoes of the Beyond.mp3",
+      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/Echoes of the Beyond.mp3.old",
       "sha256": "a6b2eb9f77245206b5a24c87d2537b32f5b43b8d9bea040078910aa793f313f9",
       "size": 3477275
     },
     {
-      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/Lost Beyond the Void.mp3",
+      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/Lost Beyond the Void.mp3.old",
       "sha256": "8b21a86cfdd82030974ee703b94594781a2f2dda548e046101872743eecf0ab2",
       "size": 4519259
     },
     {
-      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/Majesty Beyond the Stars.mp3",
+      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/Majesty Beyond the Stars.mp3.old",
       "sha256": "519d748380a81177ce42ace78a570eeeaef40da7d82c6c74b81b240fb1c78b6c",
       "size": 2845983
     },
     {
-      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/Monuments Beyond.mp3",
+      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/Monuments Beyond.mp3.old",
       "sha256": "76123522abb10b82926c2d1fc0346b64a627d27fb9f51d506745d758d5506bfc",
       "size": 2818615
     },
     {
-      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/Shadows of the Beyond.mp3",
+      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/Shadows of the Beyond.mp3.old",
       "sha256": "429fbfcb2c079036c65ae4d2f07bb5bda549fee6718bfb2f55c0b0660a70846d",
       "size": 4378428
     },
     {
-      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/The Nebula Beyond.mp3",
+      "path": "BepInEx/plugins/Brom8-Beyond/music/dungeon/The Nebula Beyond.mp3.old",
       "sha256": "f131b68ed5b398b356debad8e7efee429cb6e3bced99516a8677e5659a95c916",
       "size": 3223544
     },
     {
-      "path": "BepInEx/plugins/Brom8-Beyond/music/trader/Deep Space Drift.mp3",
+      "path": "BepInEx/plugins/Brom8-Beyond/music/trader/Deep Space Drift.mp3.old",
       "sha256": "1a34c001290f98959126a80b3b30f45b49230b9b6f4fde02380de6231d9a9b5d",
       "size": 4613846
     },
     {
-      "path": "BepInEx/plugins/Brom8-Beyond/README.md",
+      "path": "BepInEx/plugins/Brom8-Beyond/README.md.old",
       "sha256": "c23ae4beb1abc5fbb618d74b58d38f696ba007abe436751b2a8706bdd3591c01",
       "size": 10332
+    },
+    {
+      "path": "BepInEx/plugins/ChangosOF-DropCleaner/DropCleaner/DropCleaner.dll",
+      "sha256": "b3aa3237b3730ee11c2d582550b9c7efb912be64f1ab397ea37dbe78e93a26c4",
+      "size": 11264
+    },
+    {
+      "path": "BepInEx/plugins/ChangosOF-DropCleaner/icon.png",
+      "sha256": "28dfd14ee248fb545259065356ad5408313c818909275039a02f4bd3deea7ae3",
+      "size": 42619
+    },
+    {
+      "path": "BepInEx/plugins/ChangosOF-DropCleaner/manifest.json",
+      "sha256": "b73ab71f2020978e1e0b944a48be09e9d5077f13cc99bc0be198beb8b780ae45",
+      "size": 408
+    },
+    {
+      "path": "BepInEx/plugins/ChangosOF-DropCleaner/README.md",
+      "sha256": "2c4da6bdfd2f7b13f534ec342b249ff871b0b49d1cc05db68d31b86a528e3263",
+      "size": 902
     },
     {
       "path": "BepInEx/plugins/CW_Jesse-BetterNetworking_Valheim/CHANGELOG.md",
@@ -2594,64 +2734,29 @@
       "size": 4356
     },
     {
-      "path": "BepInEx/plugins/ishid4-BetterArchery/BetterArchery.dll",
-      "sha256": "86d9594c2151e2afe56b609e34cb398d27ea2e6bcba6ff360c12568bf1285c54",
-      "size": 1286144
+      "path": "BepInEx/plugins/JereKuusela-Server_devcommands/CHANGELOG.md",
+      "sha256": "4e9d39f5e344d7044c6a042e2fa85e3077b3212f6c389cd936b5e06975808216",
+      "size": 3188
     },
     {
-      "path": "BepInEx/plugins/ishid4-BetterArchery/BetterArcheryRecipes.json",
-      "sha256": "f52015368c59c23062ce3ba2471f2dc9cf3891d122f504bb6c56857543167995",
-      "size": 2076
+      "path": "BepInEx/plugins/JereKuusela-Server_devcommands/icon.png",
+      "sha256": "34a7487c980c49a20c9f4ccf81ceaf3ed1d76febd19d74c09afaa98c03568a8e",
+      "size": 95290
     },
     {
-      "path": "BepInEx/plugins/ishid4-BetterArchery/betterarchery_translations.json",
-      "sha256": "bcd0c6e2ea95d4454ad33fe1237759d1023f817ff909566706a73fdac212197a",
-      "size": 1102
+      "path": "BepInEx/plugins/JereKuusela-Server_devcommands/manifest.json",
+      "sha256": "e47e87cb5b58e6c6e87504bc97f72b2c5c919e8bfabcc5e5822737196135c4f5",
+      "size": 265
     },
     {
-      "path": "BepInEx/plugins/ishid4-BetterArchery/icon.png",
-      "sha256": "ad1bc331275f3796d82c564b35781b6c8c597d01b6c862acc5876d35b536d4fd",
-      "size": 94934
+      "path": "BepInEx/plugins/JereKuusela-Server_devcommands/README.md",
+      "sha256": "b6e84cd563bf39a50469a23ff8b4da8e4b887c9c1a3bbb2d090b470dcd58c4fd",
+      "size": 703
     },
     {
-      "path": "BepInEx/plugins/ishid4-BetterArchery/manifest.json",
-      "sha256": "8495d646455f245b261955c0c91a1830d3d38714c0db366814e26a66501ebd20",
-      "size": 216
-    },
-    {
-      "path": "BepInEx/plugins/ishid4-BetterArchery/README.md",
-      "sha256": "40872ee2bbbfcf76f45caf2f1a19c620efb26ca4e54defcf349de67188e758f9",
-      "size": 4504
-    },
-    {
-      "path": "BepInEx/plugins/ishid4-BetterArchery/SFX/exhale/exhale_1.wav",
-      "sha256": "c715fa858cda248b53ec86ccd895b45424f5680a1156bff0317d2c10b1d89be4",
-      "size": 65582
-    },
-    {
-      "path": "BepInEx/plugins/ishid4-BetterArchery/SFX/exhale/exhale_2.wav",
-      "sha256": "756fcb3a72bfa8a663bf61db53a6296a8dcc64451cb4c550e7d802f38d62778c",
-      "size": 57390
-    },
-    {
-      "path": "BepInEx/plugins/ishid4-BetterArchery/SFX/exhale/exhale_3.wav",
-      "sha256": "0c04cdbd9271e77c9aa08674bdcc242cb0bc2298bcb28c9d250990e70e8b5082",
-      "size": 61486
-    },
-    {
-      "path": "BepInEx/plugins/ishid4-BetterArchery/SFX/inhale/inhale_1.wav",
-      "sha256": "f3ea81472e9c8082875c3d6795ec1651c4bb7d94c56703969eb9fa90dc28e598",
-      "size": 41006
-    },
-    {
-      "path": "BepInEx/plugins/ishid4-BetterArchery/SFX/inhale/inhale_2.wav",
-      "sha256": "09065dfdac9f17b8f0a836f7517f73688ec8897dedf80bd9385987ba0781cc03",
-      "size": 49198
-    },
-    {
-      "path": "BepInEx/plugins/ishid4-BetterArchery/SFX/inhale/inhale_3.wav",
-      "sha256": "d031a5ceb2d2fa396bb49c5c2da2801270e3d5b775bdf4d99477c6dc3a6f8b6d",
-      "size": 45102
+      "path": "BepInEx/plugins/JereKuusela-Server_devcommands/ServerDevcommands.dll",
+      "sha256": "3f582143057724f4ecae798f3eddcb5994ee8f2ce0dfddbf68d12299e5bdc0af",
+      "size": 604160
     },
     {
       "path": "BepInEx/plugins/M2Valheim-SocialSystem/CHANGELOG.md",
@@ -2680,8 +2785,8 @@
     },
     {
       "path": "BepInEx/plugins/MidnightMods-StarLevelSystem/CHANGELOG.md",
-      "sha256": "5f9b8087ea082cb6c6ff07c87459cc9dc94c5bf346fbc68c800ad9d67423a9b3",
-      "size": 68855
+      "sha256": "89bb2d62c4c96451b11df46cbf74f792bf4038e826472e8b7ac47d1f845b0abb",
+      "size": 69004
     },
     {
       "path": "BepInEx/plugins/MidnightMods-StarLevelSystem/icon.png",
@@ -2690,18 +2795,18 @@
     },
     {
       "path": "BepInEx/plugins/MidnightMods-StarLevelSystem/manifest.json",
-      "sha256": "2e4b3322b84332aa4dfe580743cafa762184b03381e865fee80336de96f5327a",
+      "sha256": "6a3e839ed0e74afd01bed4e59664a62382facbe7779cc746ed72e84e2ac39592",
       "size": 324
     },
     {
       "path": "BepInEx/plugins/MidnightMods-StarLevelSystem/README.md",
-      "sha256": "4a2774be3242b8ad87a2386938a02050d893a96419bea9f4aa95e19c485deb8b",
-      "size": 24667
+      "sha256": "80b57b5ece50636a06e4fd1d32be1b41f76541e251df176c0621d35f4335b91d",
+      "size": 24697
     },
     {
       "path": "BepInEx/plugins/MidnightMods-StarLevelSystem/StarLevelSystem.dll",
-      "sha256": "0b1e33a3780175499c35c5bbd8734322e23326401d2f82c168aed439a9e0cdc1",
-      "size": 6058496
+      "sha256": "5e40af9cdab2c928421c7821cd2bb1cf3b8d6a718e7950f6806845fed10075e3",
+      "size": 6059520
     },
     {
       "path": "BepInEx/plugins/Northarun-Marketplace/CHANGELOG.md",
@@ -3150,8 +3255,8 @@
     },
     {
       "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/CHANGELOG.md",
-      "sha256": "1d9ed05e8600d8edcb228b2608383b187ca1cf1c6e6903a7642e259aa26715c1",
-      "size": 33687
+      "sha256": "ad8d89b04264fee9d07559ea38c344332296630f50d258b9a022c2cba9fac8ab",
+      "size": 37275
     },
     {
       "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/Does it work with a gamepad.md",
@@ -3170,8 +3275,8 @@
     },
     {
       "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/How do I switch off one part that causes problems.md",
-      "sha256": "da3963d20191ac40ec14f1bcf5beb19db28484f40b5f2acb492c2e568f414b01",
-      "size": 889
+      "sha256": "eeaf34b57bd46c9b403e3da4688c73690815b79c81639ab81ef01c92888e3242",
+      "size": 1345
     },
     {
       "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/I had SeneaLUI_PovSkills installed. Is anything wrong with the new package.md",
@@ -3200,18 +3305,18 @@
     },
     {
       "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/manifest.json",
-      "sha256": "e16e203106fe79f63a789affa8cda60c474701b5a9f39759ffc637528378a556",
-      "size": 413
+      "sha256": "40f574153e0726ce3d933830efa2d00398d6b5b00b76b455b260bf4528ea543d",
+      "size": 433
     },
     {
       "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/Part of the interface is missing after an update of the game, SeneaL UI or Path.md",
-      "sha256": "ff1ad0a087b620cb665281eac8564d45dc45f33ae08c1dcfc2f3267fa4e80039",
-      "size": 880
+      "sha256": "1cf51d759ea79a7b7df304a0b4f55e8d27d6a2b08f3e4dc1eb07f7a0090072b7",
+      "size": 886
     },
     {
       "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/README.md",
-      "sha256": "b8fa99e9ba4a9e1906ea3718484153c689715861731ca21f34b145f64fc5fb80",
-      "size": 15935
+      "sha256": "71c405d9527d3c6afc28e013bee0ff0194bcf61c60bdaf79f9e0e44a0a5eff8f",
+      "size": 17603
     },
     {
       "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/Replaces SeneaLUI_PovSkills.md",
@@ -3220,8 +3325,8 @@
     },
     {
       "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/SeneaLUI.PovSkills.dll",
-      "sha256": "cff5267b865f153ad47728012707f967336c15cfd14c4a030c2c609b2215f22c",
-      "size": 473088
+      "sha256": "c13453e8bcc59aa7b73d0f9d449a2b75645bfab337cbdc6165d4a76754cf59b6",
+      "size": 544768
     },
     {
       "path": "BepInEx/plugins/SatanicPanic-SeneaL_PoV_Bridge/Sockets are drawn twice, or a socket ring stays in an empty cell.md",
@@ -3671,83 +3776,169 @@
       "url": "https://github.com/nirukz-inp/valheim-mod-repo/releases/download/mods-large/8d9699efa0aa_Warfare.dll"
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/CHANGELOG.md",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/CHANGELOG.md.old",
       "sha256": "679e7d7b0dc21f0194ab4f0f0c0dffaa17b2a585a90d2b3ee94a7faab1d67ded",
       "size": 98515
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/icon.png",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/icon.png.old",
       "sha256": "27737f003949bf0a633e04307690416b16052b3065c4c3bf7254fb0aef5cddb7",
       "size": 89077
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/LICENSE.md",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/LICENSE.md.old",
       "sha256": "77e7116f55bb37294234d5e12df63cd7533d6f35925f63c3f58c1bafbb355c69",
       "size": 1749
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/manifest.json",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/manifest.json.old",
       "sha256": "0712f0bac8a0dc1478202f8375a27d0db4c74ec32f14df695aad72aa3ce0dfc1",
       "size": 411
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/english-for-translators.txt",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/english-for-translators.txt.old",
       "sha256": "3941b78d2347e21c8e9157919342841d297b917cf9ab4b87f0feb9be5bd79a89",
       "size": 721008
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/english.txt",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/english.txt.old",
       "sha256": "d52f26e33ce20790ee95fd4c909e82c101d4b9fd7906ea1cfb09006a43cf1e73",
       "size": 1788225
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/french.txt",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/french.txt.old",
       "sha256": "feb2e7d1803fa838e2504de37b8cc70623208f18d0da1fce248e3137ebabaf36",
       "size": 2017692
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/portuguese_brazilian.txt",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/portuguese_brazilian.txt.old",
       "sha256": "e68a519c8006deb24f00e2eddc1f0ff12f7cea82e555de9056b23ec92b2ac263",
       "size": 1946192
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/portuguese_european.txt",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/portuguese_european.txt.old",
       "sha256": "245220d91810c2c89003ed2a152d2c6e31bb83fe1bb807e4657e42fa28971158",
       "size": 1953426
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/russian.txt",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/russian.txt.old",
       "sha256": "6b294dd72402675b6a21933db884ba08a1c7277a222c9ae01c7951d21f5622bb",
       "size": 2017911
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/spanish.txt",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/spanish.txt.old",
       "sha256": "c990cdf832c46a1514c33de9393accab038298f76abef47a349159049b0606b8",
       "size": 1979046
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/template.txt",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/template.txt.old",
       "sha256": "3fff5331659088424a2a51dbcebfdcf9cd2b6819f4bb836214bf149df701a498",
       "size": 300837
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/turkish.txt",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/turkish.txt.old",
       "sha256": "c885f048e0bd258a2952168b2ff7f36471f87aecd50c526b821a9d1929a83325",
       "size": 2726734
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/vietnamese.txt",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/Localization/vietnamese.txt.old",
       "sha256": "f8ac011ba3245066b21e8260c1d7fe4af83f21583e9febaf2280994bb0662c59",
       "size": 1836378
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/PathOfValheiman.dll",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/PathOfValheiman/PathOfValheiman.dll.old",
       "sha256": "ee9454b56868fcc17fcc12b667c739ab33a35d364b40b4aaf551d76ef5fc27ed",
       "size": 243887104,
-      "url": "https://github.com/nirukz-inp/valheim-mod-repo/releases/download/mods-large/ee9454b56868_PathOfValheiman.dll"
+      "url": "https://github.com/nirukz-inp/valheim-mod-repo/releases/download/mods-large/ee9454b56868_PathOfValheiman.dll.old"
     },
     {
-      "path": "BepInEx/plugins/treextr-PathOfValheiman/README.md",
+      "path": "BepInEx/plugins/treextr-PathOfValheiman/README.md.old",
+      "sha256": "911f9843b9e39d4bcce5ee7000e59a088876e271eaee840804cbbb582824dd02",
+      "size": 1893
+    },
+    {
+      "path": "BepInEx/plugins/Unknown-PathOfValheiman/CHANGELOG.md",
+      "sha256": "1df2b523af873610eca267551c32028a6288b1cb0931b70b7bb46672ab400d52",
+      "size": 98879
+    },
+    {
+      "path": "BepInEx/plugins/Unknown-PathOfValheiman/icon.png",
+      "sha256": "27737f003949bf0a633e04307690416b16052b3065c4c3bf7254fb0aef5cddb7",
+      "size": 89077
+    },
+    {
+      "path": "BepInEx/plugins/Unknown-PathOfValheiman/LICENSE.md",
+      "sha256": "431de460ed875d12621ece8b460e9207ccac5537cc77db912a3331ffad7c24ea",
+      "size": 2326
+    },
+    {
+      "path": "BepInEx/plugins/Unknown-PathOfValheiman/manifest.json",
+      "sha256": "636d3e5ca491599af9e172b94b8f32e1c8563a9b8b45040a33c246ff69c307dc",
+      "size": 410
+    },
+    {
+      "path": "BepInEx/plugins/Unknown-PathOfValheiman/mm_v2_manifest.json",
+      "sha256": "58867c5010b086696f86210565fae00cd00ab4314e6295c7a72b4759d8d91aab",
+      "size": 670
+    },
+    {
+      "path": "BepInEx/plugins/Unknown-PathOfValheiman/PathOfValheiman/Localization/english-for-translators.txt",
+      "sha256": "b54623be52abb704cdea48b09126cb1f59359a5a033ccc0c9d249075f1486546",
+      "size": 800110
+    },
+    {
+      "path": "BepInEx/plugins/Unknown-PathOfValheiman/PathOfValheiman/Localization/english.txt",
+      "sha256": "61881ce45ccf317baae93f1104af6c562273043dc9127537c0a4bd59dc3e7e1d",
+      "size": 1933783
+    },
+    {
+      "path": "BepInEx/plugins/Unknown-PathOfValheiman/PathOfValheiman/Localization/french.txt",
+      "sha256": "f5c88f3ffa49e1c631eaaacb4b7874fa51eb8f2ea2c55ff638d92bcd8ef2f48d",
+      "size": 2181543
+    },
+    {
+      "path": "BepInEx/plugins/Unknown-PathOfValheiman/PathOfValheiman/Localization/portuguese_brazilian.txt",
+      "sha256": "a62ef73a2c1efdd675db49db2e4f8d9fb21f483f9a91acd496c56cc3288b12fe",
+      "size": 2098580
+    },
+    {
+      "path": "BepInEx/plugins/Unknown-PathOfValheiman/PathOfValheiman/Localization/portuguese_european.txt",
+      "sha256": "cf8467c4fd74693eba55aca53f8505ba34edb87967927d4c82634ac935dc5edd",
+      "size": 2107181
+    },
+    {
+      "path": "BepInEx/plugins/Unknown-PathOfValheiman/PathOfValheiman/Localization/russian.txt",
+      "sha256": "d47723776c46ab4449019c56f09a6345ff6be03b502d1190f30d5fcbfeeffcc8",
+      "size": 2255347
+    },
+    {
+      "path": "BepInEx/plugins/Unknown-PathOfValheiman/PathOfValheiman/Localization/spanish.txt",
+      "sha256": "b2cd658b770a35739067506d28d5ef29820fd1dd7731d232f56724e9d49728bd",
+      "size": 2134174
+    },
+    {
+      "path": "BepInEx/plugins/Unknown-PathOfValheiman/PathOfValheiman/Localization/template.txt",
+      "sha256": "b389d08cd6080f197f78881af564f4c59a55427376ffc095dcac698384181d0c",
+      "size": 319047
+    },
+    {
+      "path": "BepInEx/plugins/Unknown-PathOfValheiman/PathOfValheiman/Localization/turkish.txt",
+      "sha256": "beaf17e18c45bcb8cb87bdcdc74ca23e2a96b84ff67e7a592f494da1543b235b",
+      "size": 2817688
+    },
+    {
+      "path": "BepInEx/plugins/Unknown-PathOfValheiman/PathOfValheiman/Localization/vietnamese.txt",
+      "sha256": "2221c1902e4433ef244fac4c9b7e085e93faa32b7eb05ec456ac289f31c011ee",
+      "size": 1830447
+    },
+    {
+      "path": "BepInEx/plugins/Unknown-PathOfValheiman/PathOfValheiman/PathOfValheiman.dll",
+      "sha256": "805f04291813b4d8b527e1cda97f07c40e20686cba87dc7a6150448cf2ae1caf",
+      "size": 271344128,
+      "url": "https://github.com/nirukz-inp/valheim-mod-repo/releases/download/mods-large/805f04291813_PathOfValheiman.dll"
+    },
+    {
+      "path": "BepInEx/plugins/Unknown-PathOfValheiman/README.md",
       "sha256": "911f9843b9e39d4bcce5ee7000e59a088876e271eaee840804cbbb582824dd02",
       "size": 1893
     },
@@ -3950,6 +4141,31 @@
       "path": "BepInEx/plugins/Vapok-XPortalNetworks/XPortalNetworks.dll",
       "sha256": "ac03b057e8bf4e00da5297e31567f5089ddda7d1a26ce3050a1f5cd63f9ee0c8",
       "size": 523264
+    },
+    {
+      "path": "BepInEx/plugins/VentureValheim-Venture_Location_Reset/CHANGELOG.md",
+      "sha256": "bd665697acc8356e51796d8a4bdfd60fb642328f0b81cc403add2953c8e9b620",
+      "size": 7051
+    },
+    {
+      "path": "BepInEx/plugins/VentureValheim-Venture_Location_Reset/icon.png",
+      "sha256": "0386301c0480d03a371b80e07962069192549a100f0a9f662b0a4230b0510f8c",
+      "size": 81647
+    },
+    {
+      "path": "BepInEx/plugins/VentureValheim-Venture_Location_Reset/manifest.json",
+      "sha256": "842386482caa786808507ba03e80f5e71417b715748e793422025bc4a4e37c44",
+      "size": 422
+    },
+    {
+      "path": "BepInEx/plugins/VentureValheim-Venture_Location_Reset/README.md",
+      "sha256": "f56cd7f6d58d6769169208a4e606245b6d11bac8dc00d8d58d25bd820ed19a56",
+      "size": 11251
+    },
+    {
+      "path": "BepInEx/plugins/VentureValheim-Venture_Location_Reset/VentureValheim.LocationReset.dll",
+      "sha256": "f8a92a53e07e7df44466851c1e48d6b20b9b0beb97c792a81c8ae006292f3c8e",
+      "size": 43520
     },
     {
       "path": "doorstop_config.ini",

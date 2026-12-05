@@ -1,0 +1,10 @@
+{
+    "name": "Venture_Location_Reset",
+    "version_number": "1.1.2",
+    "website_url": "https://github.com/OrianaVenture/VentureValheim",
+    "description": "Automatically reset Dungeons, Locations, and Leviathans with a customizable in-game day rate. Inspired by DungeonReset mod by Tekla.",
+    "dependencies": [
+        "denikson-BepInExPack_Valheim-5.4.2351",
+        "ValheimModding-Jotunn-2.30.2"
+    ]
+}

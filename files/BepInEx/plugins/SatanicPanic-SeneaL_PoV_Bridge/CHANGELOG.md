@@ -1,3 +1,56 @@
+# 4.7.0
+
+## Path of Valheiman 7.1
+
+- Made for Path of Valheiman 7.1 and 7.0 (played on 7.1.0). Needs Path of Valheiman 7.0.0 or later: 6.x is no longer supported.
+- `LookingGlassAnvil` (new part): the Looking-Glass Anvil is a page in SeneaL UI's crafting panel, with the Rare and Unique cells, odds, waves, Strike and the level.
+- Two SeneaL item cards hang under that page, the Rare's on the left and the Unique's on the right. Click a framed property (or press A on it) to pick it, as in Path of Valheiman's window.
+- `EffectStrip` (new part): Path of Valheiman's effect strip is drawn in SeneaL's style as a HUD element you can move, and each effect shows once. Switch the element off or to Vanilla in SeneaL's HUD editor and Path of Valheiman's own strip comes back.
+- `LegendaryGlow` (new part): a Legendary item's tooltip, and the compare tooltip, carry Path of Valheiman's light along the frame.
+
+## Gem cutting
+
+- `GemCutting`: the dialog works like Path of Valheiman 7.1's window: choose a gem, then Cut, with its categories and search.
+- A mouse click never cuts by itself, and Path of Valheiman's hidden window can no longer cut a gem behind the dialog.
+- Path of Valheiman 7.1's gem lessons point at the bridge's dialog, board and badge.
+
+## Stats and tooltips
+
+- `StatsWindow`: hovers read Path of Valheiman's own explanations, and the rows it dims show in SeneaL's Ash colour.
+- Item tooltips show Path of Valheiman's Inactive note above Corrupted and its Reflected mark; a Reflected affix's name shows in Legendary red.
+- `RunicAnvil`: the dust chips count dust in nearby chests, as Path of Valheiman's do with chest repair on.
+
+## Equipment
+
+- `EquipmentCells`: ring cells Path of Valheiman has not opened are hidden, as on its own sheet.
+- `CellIcons` (new part): the empty Demister, Wishbone and belt lantern cells get their own icons, and other mods' Earring and Tome slots that bring no icon of their own get earrings and a tome.
+- `HunterLegacyInPovQuiverCell` (new part): with Hunter Legacy, its quivers go in Path of Valheiman's quiver cell with 3 arrow cells, one quiver is worn at a time, and its second Quiver cell no longer shows the same quiver.
+- The empty quiver cell's tooltip credits Path of Valheiman.
+
+## Settings
+
+- `SettingsRows` (new part): the part switches and the two sliders are in SeneaL UI's Settings window, Mods tab, under two SeneaL PoV Bridge headings.
+
+## Fixes
+
+- `SeneaLRelogSafety`: after using a gamepad with the inventory open, logging into another world no longer floods the log with SeneaL UI's "gamepad navigation failed".
+
+# 4.6.1
+
+## Path of Valheiman 7.0
+
+- Works with Path of Valheiman 7.0, and still with 6.0.16: one download for both.
+- `GemCutting`: the cutting window lists the same gems as Path of Valheiman's (retired and granted gems left out), and the preview shows a skill gem at its real level.
+- `RunicAnvil`: at an anvil with endless stock, the dust costs show as covered, as in Path of Valheiman's window.
+- `SkillsWindow`: the window makes room for the cells a granted gem adds under the board, and they answer the gamepad like the board's own.
+- `HallsBook`: secret rooms in the Book of the Halls are marked as in Path of Valheiman's Book.
+- Path of Valheiman 7.0 shows an "Interface mods" notice naming SeneaL UI the first time the tree opens each launch. With the bridge installed, Path of Valheiman's windows are shown in SeneaL UI, so it can be closed.
+- Beyond does not run on Path of Valheiman 7.0 until Beyond's own update.
+
+## Under the hood
+
+- Path of Valheiman's texts are read through its public API.
+
 # 4.6.0
 
 ## Beyond Market
