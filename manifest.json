@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-05T15:54:04.4244446Z",
+  "generatedAt": "2026-12-06T08:07:03.994847Z",
   "files": [
     {
       "path": "BepInEx/config/adrian.valheim.marketplace.cfg",
@@ -1640,7 +1640,8 @@
     {
       "path": "BepInEx/config/seneaL.valheim.ui.cfg",
       "sha256": "8c658280616e26e3704f9ec5d3650d7773c157d48ebcf3d22d35524cd052ea4d",
-      "size": 302489
+      "size": 302489,
+      "preserve": true
     },
     {
       "path": "BepInEx/config/seneaL.valheim.ui.server.cfg",
@@ -2350,7 +2351,8 @@
     {
       "path": "BepInEx/config/treextr.pathofvalheiman.cfg",
       "sha256": "c1e7bbc40ca7fc1648b402dc18de0550c7e8188881125d4807d9e41eda981d7d",
-      "size": 209454
+      "size": 209454,
+      "preserve": true
     },
     {
       "path": "BepInEx/config/ValheimEnchantmentSystem/EnchantmentChances_Armor.yml",
