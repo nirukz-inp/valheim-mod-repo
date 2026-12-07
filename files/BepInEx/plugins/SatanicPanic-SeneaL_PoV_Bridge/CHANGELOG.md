@@ -1,3 +1,66 @@
+# 4.9.0
+
+## Crafting and building
+
+- `ChestCount` (new part): crafting and building requirement chips show materials in nearby chests (and the chest icon) when unlocked through Path of Valheiman's per-category chest talents (building, weapons, armour, ammo, cooking, brewing), while SeneaL UI does not count chests itself.
+
+## Equipment
+
+- `CapeSlotFixes` (new part): quivers and other custom-slot shoulder items (Hunter Legacy) no longer displace the cape SeneaL UI holds beside an Adventure Backpack.
+- `CapeSlotFixes`: the cape held beside an Adventure Backpack counts toward armour set bonuses, and set effects refresh when it changes.
+
+# 4.8.3
+
+## Effects
+
+- `EffectStrip`: Path of Valheiman's effects show as SeneaL circles again on Path of Valheiman 7.2.1; before, the part turned itself off.
+
+# 4.8.2
+
+## Beyond
+
+- `BeyondStoneWindow`: the Beyond menu (F8) shows in SeneaL's style again on Beyond 0.131.29 and later; before, it fell back to Beyond's own look.
+- Beyond's chat setting ("Beyond chat: Always / Inside Beyond") sits beside Restore defaults in the menu's Settings.
+
+# 4.8.1
+
+## Windows
+
+- One dialog at a time: SeneaL's Appearance button closes an open Skill gem, Skills or Stats window, and the bridge's tabs close Appearance.
+- The Skill gems page in the Appearance window lights the Appearance tab, and its title reads "Appearance — Skill gems".
+- The Skill gems button in the Appearance window is always offered.
+
+## Performance
+
+- Dimming bag cells for the gem filter and the Rune of Insight does far less work each frame.
+- The Skill gem window beside a crafting station is placed only when something moved.
+
+## Compatibility
+
+- The README notes PoV-UI 0.1.1: beside SeneaL UI and the bridge the one change seen is a bigger bag (48 slots), which Path of Valheiman keeps in your save.
+
+# 4.8.0
+
+## Path of Valheiman 7.2
+
+- Made for Path of Valheiman 7.2 (played on 7.2.0); still works on 7.0 and 7.1.
+- `HotbarGemMarks` (new part): a gem bound to a hotbar key shows Path of Valheiman's small mark on SeneaL's hotbar slot, just above the durability bar. A gem the item cannot use shows dimmed with the no-fit badge.
+- The mark stays at full strength on a bound empty slot, and is hidden while SeneaL's "Hide empty slots" folds that slot away.
+- `GemLooksPage` (new part): a Skill gems button in the Appearance window opens Path of Valheiman's gem looks page. Switch an aura's visual effects off or on; each gem keeps its setting.
+
+## Skill gems
+
+- `GemFilter` (new part): a search box and eight categories over the Skill gem board. Gems that do not match are dimmed in the bag; chest cells are never dimmed.
+- Typing in the search box never triggers game keys, and Escape clears the box without closing the bag.
+- Binding a gem to the hotbar works on SeneaL's bag cells: Path of Valheiman's bind squares show and take the click (part `PovHotbarBindCells`).
+- Path of Valheiman's gem lessons count and finish as they do in its own window.
+
+## Fixes
+
+- Enemy bosses' modifier icons sit under the right end of SeneaL's boss bar again.
+- Switching from Appearance to another window no longer leaves two tabs lit.
+- The Skill gem window and the bag's cell effects do less work each frame.
+
 # 4.7.0
 
 ## Path of Valheiman 7.1

@@ -1,5 +1,49 @@
 # Changelog
 
+## 7.3.0
+
+Patch notes: https://valheiman.com/patches/7.3/
+
+## 7.2.1
+
+Patch notes: https://valheiman.com/patches/7.2.1/
+
+## 7.2.0
+
+Patch notes: https://valheiman.com/patches/7.2/
+
+## 7.1.2
+
+Patch notes: https://valheiman.com/patches/7.1.2/
+
+## 7.1.1
+
+Patch notes: https://valheiman.com/patches/7.1.1/
+
+## 7.1.0
+
+Patch notes: https://valheiman.com/patches/7.1/
+
+## 7.0.3
+
+Patch notes: https://valheiman.com/patches/7.0.3/
+
+## 7.0.2
+
+Patch notes: https://valheiman.com/patches/7.0.2/
+
+## 7.0.1
+
+Patch notes: https://valheiman.com/patches/7.0.1/
+
+## 7.0.0
+
+Patch notes: https://valheiman.com/patches/7.0/
+
+## 6.0.17
+
+Patch notes: https://valheiman.com/patches/6.0.17/
+
 ## 6.0.16
 
 Patch notes: https://valheiman.com/patches/6.0.16/
@@ -773,11 +817,5 @@ Patch notes: https://valheiman.com/patches/4.13.1/
 - **"Resources saved" and "nothing to return" answer to the same switch.** One sat under combat notices, the other under crafting; turning crafting off left you watching resources being saved with no word about why a dismantled build gave nothing back.
 
 - **The third attribute is called Intelligence, and it is translated.** It was the only place left calling it "Intellect", a word from its old name, and no language had a line for it. Fifty-three more strings that showed in English on every language are translated too - wiki articles on projectile chain, elements, thorns and the low/full thresholds, the sleeping-node lines, deed names.
-
-## 4.8.13
-
-- **"Update tree" works again, and the nodes it put to sleep wake up.** When the tree waiting behind the button was the one that came inside the update itself, pressing the button did nothing at all: a check meant to keep an older shelf tree from overwriting a newer build was skipping the button's own tree, because it recognised the button by a line of Russian text that had since been translated. Anyone who updated the mod was left with sleeping nodes holding their points, and the only way out was deleting the tree file from the config folder. The button is recognised by what it is now, not by what it says.
-
-- **The refund price says when you cannot pay it.** Marking a whole build for refund and pressing the button simply did nothing when there were not enough greydwarf eyes in the pack; the explanation flashed in the middle of the screen where it is easy to miss. The price line now turns red and says how many you are short.
 
 _Older entries are kept in the mod's repository._

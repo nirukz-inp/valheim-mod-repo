@@ -17,6 +17,9 @@ Not granted:
 5. **Re-publishing.** Do not publish this mod, or a modified version of it, under a different author
    or a different name, on Thunderstore, Nexus, or anywhere else, without the author's written
    permission. Fixes and additions are welcome as a pull request or a patch instead.
+6. **Paid access.** Early-access classes and name styles are opened by a pass that the mod's server
+   signs for supporters. Do not remove, patch or bypass that check, in your own copy or any other, and
+   do not share copies, patches, files or instructions that do it. Clause 4 does not cover this.
 
 The mod is provided "as is", without warranty of any kind. The author is not liable for lost saves,
 worlds, or characters.
@@ -32,4 +35,5 @@ drawn for it.
 
 Можно играть, ставить на сервер, класть в модпак (с указанием автора и ссылкой), читать код и брать
 из него куски в свои проекты с указанием источника, править мод для себя. Нельзя выкладывать мод или
-его переделку под своим именем. Вся графика мода нарисована для него.
+его переделку под своим именем. Нельзя снимать или обходить проверку платного доступа (классы раннего
+доступа, оформление ника) и раздавать копии, патчи или файлы, которые это делают. Вся графика мода нарисована для него.

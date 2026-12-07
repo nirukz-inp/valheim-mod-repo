@@ -1,7 +1,7 @@
 {
   "name": "SeneaL_PoV_Bridge",
   "description": "SeneaL PoV Bridge: Path of Valheiman's UI inside SeneaL UI. Gem board, stats, loot filter, merchants, Book of the Halls, Runic Anvil, Enchant, Salvage, item tooltips, Looking-Glass Anvil and effect strip. Needs PoV 7.0+.",
-  "version_number":  "4.7.0",
+  "version_number": "4.9.0",
   "website_url": "",
   "dependencies": [
     "denikson-BepInExPack_Valheim-5.4.2202",

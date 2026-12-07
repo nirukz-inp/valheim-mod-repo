@@ -1936,7 +1936,6 @@
 Массовая посадка: зажми {0} — сажается грядка целиком. С {0} колесо поворачивает грядку, с {0} и Alt — меняет шаг между растениями	Trồng hàng loạt: giữ {0} để trồng cả luống cùng lúc. Với {0}, con lăn xoay luống; với {0} và Alt, đổi khoảng cách giữa các cây
 Металлоискатель, как у дужки: с киркой в руках пищит, когда рядом рудная жила, - чем ближе, тем чаще	Máy dò quặng, giống Vegvisir xương đòn: khi cầm cuốc chim sẽ kêu bíp khi có mạch quặng gần đó - càng gần càng kêu dồn dập
 Можно есть сырое мясо и рыбу: такая пища даёт 60% сытности и эффекта своего жареного вида	Có thể ăn thịt và cá sống: loại thức ăn này cho 60% độ no và hiệu ứng so với dạng đã nấu chín
-Можно уснуть сидя у огня: ни кровати, ни крыши не нужно, и ночь пропускается, даже если на сервере кто-то не лёг	Có thể ngủ khi ngồi bên lửa: không cần giường hay mái che, và đêm vẫn trôi qua dù trên máy chủ có người chưa đi ngủ
 Молния бьёт разом по всем мокрым под облаком	Sét đánh cùng lúc vào mọi mục tiêu bị ướt dưới đám mây
 Облако под ногами бьёт молниями; чем выше полёт, тем шире гроза	Đám mây dưới chân bạn phóng sét; bay càng cao, cơn bão càng rộng
 Облако проливается дождём и мочит всех под собой	Đám mây đổ mưa và làm ướt mọi thứ bên dưới
@@ -5160,7 +5159,6 @@ execute	kết liễu
 кухня	bếp
 лесоруб	tiều phu
 ливень	mưa rào
-ловкость	tinh xảo
 логово	hang ổ
 луки, когти, кулаки, топоры, копья, арбалеты, ножи	cung, vuốt, nắm đấm, rìu, giáo, nỏ, dao
 луки, топоры, копья, арбалеты, ножи	cung, rìu, giáo, nỏ, dao
@@ -5272,7 +5270,6 @@ execute	kết liễu
 связка	liên hoàn
 серия	liên hoàn
 серп	lưỡi hái
-сила	uy lực
 скорая рука	tay nhanh
 скорости корабля за своим штурвалом	tốc độ thuyền khi bạn cầm lái
 скорость	tốc độ
@@ -5956,9 +5953,9 @@ execute	kết liễu
 @attr.ArrowSaveChance.gen	tỷ lệ không tiêu hao mũi tên
 @attr.AttackSpeedPct.gen	tốc độ đánh
 @attr.AttackStaminaPct.gen	tiêu hao thể lực khi tấn công
-@attr.AttrFinesse.gen	Khéo léo
-@attr.AttrMight.gen	Sức mạnh
-@attr.AttrSpirit.gen	Trí tuệ
+@attr.AttrDexterity.gen	Khéo léo
+@attr.AttrStrength.gen	Sức mạnh
+@attr.AttrIntelligence.gen	Trí tuệ
 @attr.BackstabPct.gen	sát thương đánh lén
 @attr.BareHandDamagePct.gen	sát thương tay không
 @attr.BareHandStaminaPct.gen	tiêu hao thể lực khi đánh tay không
@@ -6144,8 +6141,6 @@ execute	kết liễu
 @attr.ElementalDamagePct.gen	sát thương nguyên tố
 @attr.ElementalResistPct.gen	kháng nguyên tố
 @attr.EquipmentMovePenaltyReductionPct.gen	độ thoải mái của trang bị
-@attr.ExecuteCritChance.gen	tỷ lệ chí mạng lên kẻ địch ít máu
-@attr.ExecutePct.gen	sát thương lên kẻ địch ít máu
 @attr.ExploreRadiusPct.gen	bán kính khám phá bản đồ
 @attr.ExtraArrows.gen	số mũi tên mỗi phát bắn cung
 @attr.ExtraArrowsKeystone.gen	số mũi tên mỗi phát bắn cung
@@ -6182,7 +6177,6 @@ execute	kết liễu
 @attr.FrostDurationPct.gen	thời gian đóng băng
 @attr.FrostPotencyPct.gen	hiệu lực và thời gian đóng băng
 @attr.FrostResistPct.gen	kháng băng giá
-@attr.FullHpDamagePct.gen	sát thương khi đầy máu
 @attr.GatherCritChance.gen	tỷ lệ chí mạng lên cây và quặng
 @attr.GatheringSpeedPct.gen	tốc độ công cụ
 @attr.GlancingChance.gen	tỷ lệ đòn sượt
@@ -6404,7 +6398,6 @@ execute	kết liễu
 @cond.CritRecent	sau khi vừa gây chí mạng
 @cond.Fed	khi no bụng
 @cond.FullEitr	khi đầy Eitr
-@cond.FullHealth	khi đầy máu
 @cond.FullShield	khi đầy khiên rune
 @cond.FullStamina	khi đầy thể lực
 @cond.Gathered	sau khi hái cây hoặc nhặt tài nguyên trên mặt đất
@@ -6412,7 +6405,6 @@ execute	kết liễu
 @cond.InWater	khi ở dưới nước
 @cond.KilledRecent	sau khi vừa hạ gục
 @cond.LowEitr	khi ít Eitr
-@cond.LowHealth	khi ít máu
 @cond.LowShield	khi khiên rune yếu
 @cond.LowStamina	khi ít thể lực
 @cond.Night	vào ban đêm
@@ -6439,9 +6431,9 @@ execute	kết liễu
 @stat.ArrowSaveChance.fmt	{0} tỷ lệ không tiêu hao mũi tên
 @stat.AttackSpeedPct.fmt	{0} tốc độ đánh
 @stat.AttackStaminaPct.fmt	{0} thể lực tiêu hao khi đánh
-@stat.AttrFinesse.fmt	{0} Khéo léo
-@stat.AttrMight.fmt	{0} Sức mạnh
-@stat.AttrSpirit.fmt	{0} Trí tuệ
+@stat.AttrDexterity.fmt	{0} Khéo léo
+@stat.AttrStrength.fmt	{0} Sức mạnh
+@stat.AttrIntelligence.fmt	{0} Trí tuệ
 @stat.AutoRefuel.ability	Tự nạp nhiên liệu
 @stat.AutoRefuel.fmt	Đèn tự lấy nhiên liệu từ các rương gần đó
 @stat.BackstabPct.fmt	{0} sát thương đánh lén
@@ -6677,8 +6669,6 @@ execute	kết liễu
 @stat.ElementalDamagePct.fmt	{0} sát thương nguyên tố
 @stat.ElementalResistPct.fmt	{0} kháng nguyên tố
 @stat.EquipmentMovePenaltyReductionPct.fmt	{0} giảm phạt tốc độ di chuyển do trang bị
-@stat.ExecuteCritChance.fmt	{0} tỷ lệ chí mạng lên kẻ địch ít máu
-@stat.ExecutePct.fmt	{0} sát thương lên kẻ địch ít máu
 @stat.ExploreRadiusPct.fmt	{0} bán kính khám phá bản đồ
 @stat.ExtraArrows.ability	Thêm mũi tên
 @stat.ExtraArrows.fmt	{0} mũi tên mỗi phát bắn cung
@@ -6725,7 +6715,6 @@ execute	kết liễu
 @stat.FrostDurationPct.fmt	{0} thời gian đóng băng
 @stat.FrostPotencyPct.fmt	{0} sức mạnh và thời gian đóng băng
 @stat.FrostResistPct.fmt	{0} kháng băng giá
-@stat.FullHpDamagePct.fmt	{0} sát thương khi đầy máu
 @stat.GatherCritChance.fmt	{0} tỷ lệ chí mạng lên cây và quặng
 @stat.GatheringSpeedPct.fmt	{0} tốc độ dùng công cụ trong 2 giây sau khi đánh trúng cây, quặng hoặc đá
 @stat.GlancingChance.fmt	{0} tỷ lệ đòn sượt (nhận ít sát thương hơn)
@@ -6910,7 +6899,6 @@ execute	kết liễu
 @stat.ShockStunChance.ability	Choáng do sét
 @stat.ShockStunChance.fmt	{0} tỷ lệ gây choáng mục tiêu bị sét đánh trúng
 @stat.SleepByFire.ability	Ngủ bên lửa trại
-@stat.SleepByFire.fmt	Bạn có thể ngủ khi ngồi bên đống lửa: không cần giường hay mái che, và đêm vẫn trôi qua dù có người trên máy chủ chưa nằm xuống; ngồi bằng {key.sit} hoặc trên ghế gần đống lửa
 @stat.Slide.ability	Trượt dốc
 @stat.Slide.fmt	Trượt dốc: khi khom người ({key.crouch}) trên dốc, bạn trượt xuống nhanh hơn chạy
 @stat.SmallTailwindChance.fmt	{0} tỷ lệ có gió xuôi nhẹ
@@ -7019,7 +7007,6 @@ execute	kết liễu
 @stat.UnarmedMightScale.ability	Nắm đấm Uy lực
 @stat.UnarmedToolDamagePct.fmt	{0} sát thương nắm đấm lên cây và quặng
 @stat.UnarmedToolTier.ability	Nắm đấm thay công cụ
-@stat.UnarmedToolTier.fmt	{0} cấp công cụ của nắm đấm, cộng thêm 1 cho mỗi trùm đã bị hạ trong thế giới
 @stat.UnarmedVsStaggeredPct.fmt	{0} sát thương nắm đấm lên mục tiêu đang bị choáng
 @stat.VolleyShotgun.fmt	Các viên đạn của một lần thi triển có thể cùng trúng một mục tiêu
 @stat.WaterMelee.ability	Chiến đấu dưới lòng sâu
@@ -7158,9 +7145,9 @@ execute	kết liễu
 @attr.ArrowSaveChance.name	Tỷ lệ không tiêu hao mũi tên
 @attr.AttackSpeedPct.name	Tốc độ đánh
 @attr.AttackStaminaPct.name	Thể lực tiêu hao khi tấn công
-@attr.AttrFinesse.name	Khéo léo
-@attr.AttrMight.name	Sức mạnh
-@attr.AttrSpirit.name	Trí tuệ
+@attr.AttrDexterity.name	Khéo léo
+@attr.AttrStrength.name	Sức mạnh
+@attr.AttrIntelligence.name	Trí tuệ
 @attr.BackstabPct.name	Sát thương đánh lén
 @attr.BareHandDamagePct.name	Sát thương tay không
 @attr.BareHandStaminaPct.name	Thể lực tiêu hao khi đánh tay không
@@ -7342,8 +7329,6 @@ execute	kết liễu
 @attr.EitrRegenPct.name	Hồi phục Eitr
 @attr.ElementalDamagePct.name	Sát thương nguyên tố
 @attr.EquipmentMovePenaltyReductionPct.name	Độ nhẹ nhàng của trang bị
-@attr.ExecuteCritChance.name	Tỷ lệ chí mạng lên kẻ địch thấp máu
-@attr.ExecutePct.name	Sát thương lên kẻ địch thấp máu
 @attr.ExploreRadiusPct.name	Bán kính khám phá bản đồ
 @attr.ExtraArrows.name	Số mũi tên mỗi phát bắn cung
 @attr.ExtraArrowsKeystone.name	Số mũi tên mỗi phát bắn cung
@@ -7376,7 +7361,6 @@ execute	kết liễu
 @attr.FrostDurationPct.name	Thời gian đóng băng
 @attr.FrostPotencyPct.name	Sức mạnh và thời gian đóng băng
 @attr.FrostResistPct.name	Kháng băng giá
-@attr.FullHpDamagePct.name	Sát thương khi đầy máu
 @attr.GatherCritChance.name	Tỷ lệ chí mạng lên cây và quặng
 @attr.GatheringSpeedPct.name	Tốc độ dùng công cụ
 @attr.GlancingChance.name	Tỷ lệ đòn sượt
@@ -7733,10 +7717,8 @@ Thornburst	Bùng nổ gai
 
 
 
-@subject.VsFullLife	lên kẻ địch đầy máu
 @subject.VsNear	lên kẻ địch ở gần
 @subject.VsFar	lên kẻ địch ở xa
-@aim.VsFullLife	một kẻ địch đầy máu
 @aim.VsNear	một kẻ địch ở gần
 @aim.VsFar	một kẻ địch ở xa
 @cond.Moving	khi đang di chuyển
@@ -8977,7 +8959,6 @@ Thornburst	Bùng nổ gai
 @settings.death-xp-loss.name	Kinh nghiệm mất khi chết
 @settings.death-xp-loss.about	Tính theo cấp: 0.5 là nửa cấp kinh nghiệm, 7 là bảy cấp trọn vẹn
 @settings.global-offense.name	Sức tấn công của kẻ địch
-@settings.global-offense.about	Sát thương và xuyên phá
 @settings.star-chance.name	Tỷ lệ sao
 @settings.star-chance.about	Tỷ lệ của mỗi bậc sao; bản gốc là 10%
 @settings.mods-per-star.name	Biến đổi mỗi sao
@@ -8995,11 +8976,9 @@ Thornburst	Bùng nổ gai
 @settings.star-loot.name	Chiến lợi phẩm mỗi sao
 @settings.star-loot.about	Tăng lượng rơi theo mỗi sao thay vì nhân đôi như bản gốc; tỷ lệ rơi và chiến lợi phẩm cúp không đổi
 @settings.star-xp.name	Kinh nghiệm mỗi sao
-@settings.star-xp.about	Kinh nghiệm thêm mỗi sao
 @settings.mod-reward.name	Phần thưởng mỗi biến đổi
 @settings.mod-reward.about	Thêm chiến lợi phẩm và kinh nghiệm Path of Valheiman cho mỗi biến đổi
 @settings.global-defense.name	Sức phòng thủ của kẻ địch
-@settings.global-defense.about	Máu và giáp sẵn có
 @settings.group.rarity-rewards	Phần thưởng theo độ hiếm
 @settings.magic-loot.name	Chiến lợi phẩm sinh vật Phép thuật
 @settings.magic-loot.about	Tổng phần thưởng từ sinh vật Phép thuật
@@ -9031,7 +9010,6 @@ Heavy pickaxe	Cuốc chim nặng
 
 # --- readable release fallbacks for new stable keys ---
 @stat.ShieldDelayPct.ability	Độ trễ khiên rune
-@stat.HealthToShieldPct.ability	Máu hóa khiên rune
 @stat.RegenToShield.ability	Vá lành bằng rune
 @stat.SoulVessel.ability	Bình chứa linh hồn
 @ui.monoliths.cooldown	Rune đang hồi phục: {0}:{1:00}
@@ -14681,7 +14659,6 @@ Heavy pickaxe	Cuốc chim nặng
 @wiki.pickaxe-work-speed.forms	Pickaxe swing speed, pickaxe swing speed, tốc độ vung cuốc chim, tốc độ đào mỏ
 @wiki.low-and-full.title	Thấp và đầy
 @wiki.low-and-full.text	Thấp nghĩa là dưới 35% mức tối đa; đầy nghĩa là ít nhất 99%. Mỗi tài nguyên được so với mức tối đa <link="own">riêng</link> của nó, áp dụng cho cả nhân vật lẫn kẻ địch.
-@wiki.low-and-full.forms	Low and full, low life, low stamina, low eitr, low rune shield, full life, full stamina, full eitr, full rune shield, pleine santé, salud completa, saúde total, menos de 30%, por debajo del 30%, moins de 30%, abaixo de 30%, thấp và đầy, máu thấp, thể lực thấp, eitr thấp, khiên rune thấp, đầy máu, đầy thể lực, đầy eitr, đầy khiên rune
 @wiki.combo-finisher.title	Đòn kết liễu chuỗi
 @wiki.combo-finisher.text	Đòn cuối cùng trong chuỗi tấn công của vũ khí có ít nhất hai đòn. Nó không phụ thuộc vào <link="series">Liên hoàn</link>.
 @wiki.combo-finisher.forms	Combo finisher, combo finisher, combo finishers, đòn kết liễu chuỗi, đòn kết liễu
@@ -14704,7 +14681,6 @@ Heavy pickaxe	Cuốc chim nặng
 @wiki.projectile-volleys.title	Loạt đạn
 @wiki.projectile-volleys.forms	Loạt đạn
 @wiki.chain.title	Dây chuyền
-@wiki.chain.text	Sau khi trúng mục tiêu, <link="proj">đạn</link> tìm đến một kẻ địch gần đó mà nó chưa đánh trúng. Mỗi lần nảy cho phép thêm một bước nhảy, với sát thương giảm dần.
 @wiki.chain.forms	Chain, chain, cadena, encadeamento, golpes em cadeia, nảy đạn, nảy
 @wiki.secondary.title	Đòn phụ
 @wiki.secondary.text	Đòn tấn công thay thế của vũ khí. Vũ khí được ném giữ nguyên loại đòn này cho đến khi va chạm.
@@ -14777,7 +14753,6 @@ Heavy pickaxe	Cuốc chim nặng
 @wiki.recent.text	Một sự kiện được coi là gần đây khi nó nằm trong khoảng thời gian sự kiện gần đây dùng chung. Mỗi điều kiện theo dõi sự kiện được nêu tên <link="own">riêng</link> của nó.
 @wiki.recent.forms	Gần đây
 @wiki.conditional-affix.title	Phần thưởng có điều kiện
-@wiki.conditional-affix.text	Phần thưởng chỉ áp dụng khi điều kiện đã nêu được đáp ứng. Bảng nhân vật không tính phần thưởng sát thương theo tình huống vào ước tính sát thương.
 @wiki.conditional-affix.forms	Phần thưởng có điều kiện
 @wiki.per-stat-affix.title	Phần thưởng theo chỉ số khác
 @wiki.per-stat-affix.text	Phần thưởng tăng theo một chỉ số khác theo từng bậc nguyên. Bậc chưa đủ không cho thêm phần thưởng.
@@ -14789,7 +14764,6 @@ Heavy pickaxe	Cuốc chim nặng
 @wiki.series.text	Mỗi đòn tấn công vũ khí trúng kẻ địch cộng một đòn vào Liên hoàn, bất kể số lượng mục tiêu. Các đòn Liên hoàn cường hóa những đòn tấn công sau đến <link="limit">giới hạn</link>; một khoảng ngừng, bị <link="stagger">choáng</link> hoặc thi triển <link="spells">phép</link> sẽ kết thúc Liên hoàn, còn đánh trượt giữ nguyên nó.
 @wiki.series.forms	Streak, streak, streak links, liên hoàn, chuỗi liên hoàn
 @wiki.crit.title	Chí mạng
-@wiki.crit.text	Chí mạng nhân sát thương của đòn đánh. Tăng tỷ lệ chí mạng nhân theo tỷ lệ gốc của vũ khí; sát thương chí mạng thay đổi hệ số nhân một cách riêng biệt.
 @wiki.crit.forms	Critical hit, critical strike, coups critiques, golpes críticos, acertos críticos, golpe crítico, critical hits, critical damage, chí mạng, đòn chí mạng, sát thương chí mạng
 @wiki.stagger.title	Choáng
 @wiki.stagger.text	Đạt ngưỡng choáng sẽ làm gián đoạn mục tiêu trong chốc lát. <link="build-up">Tích lũy</link> choáng tăng tiến độ từ các đòn đánh; <link="build-up">tích lũy</link> <link="ailment">trạng thái bất lợi</link> chung không ảnh hưởng đến nó.
@@ -14804,7 +14778,6 @@ Heavy pickaxe	Cuốc chim nặng
 @wiki.cross.text	Nút nằm ở giao điểm giữa một con đường và một vòng tròn. Nó cung cấp một <link="mastery">tinh thông</link> tiện ích.
 @wiki.cross.forms	Ngã tư
 @wiki.travel.title	Nút lữ hành
-@wiki.travel.text	Nút trên đường cho phép chọn <link="might">Sức mạnh</link>, <link="finesse">Khéo léo</link> hoặc <link="spirit">Trí tuệ</link>.
 @wiki.travel.forms	Nút lữ hành
 @wiki.keystone.title	Nút then chốt
 @wiki.keystone.text	Nội tại lớn làm thay đổi một cơ chế và kèm theo một nhược điểm. Hệ số nhân cuối cùng trong nhược điểm đó tách biệt với các phần thưởng tăng.
@@ -14933,7 +14906,6 @@ Heavy pickaxe	Cuốc chim nặng
 @wiki.minions.text	Sinh vật được triệu hồi, bị giới hạn khoảng cách với chủ. Đòn đánh của chúng dùng phần thưởng sát thương tay sai, độc lập với phần thưởng sát thương thú nuôi và sát thương chung.
 @wiki.minions.forms	Minions, minion damage, minions, minion, tay sai, sát thương tay sai, vật triệu hồi
 @wiki.spirit-damage.title	Sát thương linh hồn
-@wiki.spirit-damage.text	Loại sát thương tách biệt với <link="physical">sát thương vật lý</link> và <link="elemental-split">sát thương nguyên tố</link>. Nó không làm đầy <link="ailment-gauge">thanh tích lũy trạng thái</link> và xuyên qua <link="shield">khiên rune</link> để gây sát thương lên máu.
 @wiki.spirit-damage.forms	Spirit damage, spirit, spirit damage, dégâts spectraux, daño espiritual, dano espiritual, sát thương linh hồn, linh hồn
 @wiki.conversion.title	Chuyển đổi sát thương
 @wiki.conversion.forms	Damage conversion, damage conversion, chuyển đổi sát thương
@@ -15114,7 +15086,6 @@ Heavy pickaxe	Cuốc chim nặng
 @wiki.harvest.text	Những gì người chơi tự trồng: luống gieo hạt (lúa mạch, lanh, cà rốt, củ cải, hành, cải xoăn, khoai tây, hạt giống) và quả mọng hoặc nấm do người chơi trồng. Nông sản là một phần của <link="forage">hái lượm</link>: phần thưởng hái lượm cũng áp dụng cho nông sản, còn phần thưởng nông sản chỉ áp dụng cho nông sản.
 @wiki.harvest.forms	Crop, crops, harvest, nông sản, mùa màng, thu hoạch
 @wiki.execute.title	Hành quyết
-@wiki.execute.text	Phần thưởng đối với kẻ địch <link="low-and-full">ít máu</link>. Chúng áp dụng dựa trên lượng máu của mục tiêu khi đòn đánh trúng.
 @wiki.execute.forms	Hành quyết
 @wiki.stagger-res.title	Kháng choáng
 @wiki.stagger-res.text	Giảm <link="build-up">tích lũy</link> <link="stagger">choáng</link> phải nhận từ đòn đánh và đỡ đòn. Máu tối đa quyết định cần bao nhiêu <link="build-up">tích lũy</link> để <link="stagger">làm choáng</link> nhân vật.
@@ -15139,8 +15110,6 @@ Heavy pickaxe	Cuốc chim nặng
 @wiki.calm.title	Ngoài chiến đấu
 @wiki.calm.text	Trạng thái đạt được sau một khoảng thời gian không gây hay nhận đòn đánh nào. Một đòn đánh mới sẽ bắt đầu lại thời gian chờ.
 @wiki.calm.forms	Out of combat, out of combat, ngoài chiến đấu, thoát chiến đấu
-@wiki.lifesteal.title	Hút máu
-@wiki.lifesteal.forms	Hút máu
 @wiki.portal-ore.title	Mang quặng qua cổng dịch chuyển
 @wiki.portal-ore.forms	Ore through portals, ore through portals, quặng qua cổng, quặng qua cổng dịch chuyển
 @wiki.refund.title	Hoàn trả
@@ -15150,7 +15119,6 @@ Heavy pickaxe	Cuốc chim nặng
 @wiki.provoke.text	Khiến kẻ địch nhắm vào nhân vật khiêu khích trong một thời gian giới hạn sau đòn khiêu khích gần nhất. Hiệu ứng kết thúc sớm nếu nhân vật đó chết hoặc đi quá xa.
 @wiki.provoke.forms	Provocation, provoke, provoked, provokes, provocation, khiêu khích, bị khiêu khích, gây hấn
 @wiki.gain-as-extra.title	Sát thương nhận thêm dưới dạng phụ
-@wiki.gain-as-extra.text	Thêm một loại sát thương khác mà không làm giảm sát thương gốc. Sát thương được thêm tăng theo loại mới của nó và có thể tích lũy <link="ailment">trạng thái bất lợi</link> tương ứng; phần thưởng nêu rõ sát thương nguồn nào cung cấp nó.
 @wiki.gain-as-extra.forms	Damage gained as extra, gained as extra, as extra fire, as extra frost, as extra lightning, as extra poison, as extra spirit, sát thương nhận thêm, thêm dưới dạng lửa, thêm dưới dạng băng giá, thêm dưới dạng sét, thêm dưới dạng độc, thêm dưới dạng linh hồn
 @wiki.stagger-power.title	Sức gây choáng
 @wiki.stagger-power.text	Lượng mà một đòn đánh góp vào thanh <link="stagger">choáng</link> của mục tiêu. Thanh đầy sẽ làm mục tiêu choáng; sát thương thêm lên mục tiêu đang <link="stagger">choáng</link> cần thưởng <link="own">riêng</link> của nó.
@@ -15241,7 +15209,6 @@ Heavy pickaxe	Cuốc chim nặng
 @wiki.armour-penetration.text	Bỏ qua một phần <link="armor">giáp</link> của mục tiêu cho đòn đánh đó. Không lấy đi <link="armor">giáp</link> của mục tiêu; <link="corrosion">phá giáp</link> là hiệu ứng riêng.
 @wiki.armour-penetration.forms	Armour penetration, armour penetration, xuyên giáp
 @wiki.resistance-penetration.title	Xuyên kháng
-@wiki.resistance-penetration.text	Bỏ qua một phần <link="resist">kháng</link> tương ứng của mục tiêu. <link="resist">Kháng</link> thực tế có thể xuống dưới 0, làm tăng sát thương loại đó.
 @wiki.resistance-penetration.forms	Resistance penetration, resistance penetration, xuyên kháng
 @wiki.projectile-pierce.title	Đạn xuyên
 @wiki.projectile-pierce.text	Cho phép <link="proj">đạn</link> được hỗ trợ đi xuyên qua mục tiêu và tiếp tục bay. Mỗi lượt <link="pierce">xuyên</link> khả dụng cho phép đi xuyên qua thêm một mục tiêu.
@@ -15298,7 +15265,6 @@ Heavy pickaxe	Cuốc chim nặng
 @wiki.craft-treasure-map.text	Mở rương có thể đánh dấu rương chưa mở gần nhất trên bản đồ. Việc tiết lộ dựa trên tỷ lệ.
 @wiki.craft-treasure-map.forms	Bản đồ kho báu
 @wiki.craft-breadcrumbs.title	Vụn bánh mì
-@wiki.craft-breadcrumbs.text	Ghi lại các hành lang hầm ngục đã khám phá lên bản đồ nhỏ khi nhân vật đi qua.
 @wiki.craft-breadcrumbs.forms	Vụn bánh mì
 @wiki.craft-return-path.title	Đường về
 @wiki.craft-return-path.text	Ngồi xuống bên trong hầm ngục sẽ bắt đầu bay đến lối ra và tiêu hao lõi surtling. Có thể dùng một lần mỗi hầm ngục cho đến khi hầm ngục đó được đặt lại.
@@ -16202,7 +16168,6 @@ Steady Swim	Bơi vững vàng
 @wiki.light-armour.text	Giáp và khiên có công thức dùng da, da thuộc, xương, lông vũ, chỉ lanh hoặc đay được nhận thưởng Thợ thuộc da. Công thức đồng thời dùng <link="heavy-armour">kim loại</link> đủ điều kiện cho cả hai nghề.
 @wiki.light-armour.title	Light armour, giáp nhẹ
 @wiki.magic-equipment.forms	Runecarver equipment, trang bị thợ khắc rune, đồ thợ khắc rune
-@wiki.magic-equipment.text	Trang bị có công thức dùng eitr tinh luyện thuộc về nghề Thợ khắc rune trong tương lai. Nguyên liệu kim loại hoặc da cũng giúp nó đủ điều kiện cho các nghề tương ứng; sát thương nguyên tố và kỹ năng vũ khí không quyết định quyền sở hữu.
 @wiki.magic-equipment.title	Runecarver equipment, trang bị thợ khắc rune, đồ thợ khắc rune
 @wiki.metal-equipment.forms	Smith equipment, trang bị thợ rèn, đồ thợ rèn
 @wiki.metal-equipment.text	Trang bị có công thức dùng kim loại, linh kiện kim loại, đá, đá lửa hoặc hắc diện thạch được nhận thưởng Thợ rèn. Công thức hỗn hợp cũng nhận các thưởng áp dụng được từ những nghề khác có nguyên liệu mà nó sử dụng.
@@ -17681,8 +17646,6 @@ Steady Swim	Bơi vững vàng
 @attr.WoodCapacityFlat.gen	sức chứa gỗ
 @attr.WoodCapacityFlat.name	Sức chứa gỗ
 @ui.craft.quest-opening-progress	Hoàn thành nhiệm vụ nghề: {0}/{1} để mở khu vực mới
-@cat.finesse	tinh xảo
-@cat.might	uy lực
 @cat.health-recovery	hồi phục máu
 @cat.intelligence	trí tuệ
 @cat.dodge	lăn né
@@ -17844,6 +17807,7 @@ Steady Swim	Bơi vững vàng
 @opt.own1190o7.extra	Hái bụi cây, nhặt cành, đá và các tài nguyên khác không làm ngắt quãng việc chạy: tay với lấy đồ trong khi chân vẫn tiếp tục chạy.
 @ui.craft.badge.area-plan	Nhấp vào huy hiệu để lên kế hoạch mở khu vực này với {0} điểm chế tác; Áp dụng sẽ mở nó
 @settings.enemy-health-numbers.name	Số máu kẻ địch
+@settings.enemy-health-numbers.about	Hiện hiện tại / tối đa trên thanh máu kẻ địch
 @settings.mod-display.coloured-stars-names	Sao màu + tên
 @settings.mod-display.coloured-stars-names.tip	Sao có màu, và các biến đổi được gắn vào tên của sinh vật.
 @ui.craft.tasks.daily	Nhiệm vụ hằng ngày ({0}/{1})
@@ -17979,8 +17943,6 @@ Steady Swim	Bơi vững vàng
 @ui.craft.points.eureka-l3c	Tối đa {0} khám phá trong mỗi nghề.
 @ui.craft.points.runestones-l3c	Đã đọc: {0} · tối đa {1} điểm mỗi vùng đất.
 @ui.tree.cleared-per-kind	Đã dọn sạch: {0} · tính tối đa {1} cho mỗi loại.
-@ui.builds.locked-discord-title	Trình quản lý build có trên Discord của chúng tôi
-@ui.builds.locked-discord	Trình quản lý build và thư viện build có sẵn qua Discord của chúng tôi: giữ build, chia sẻ mã build và lấy build trực tiếp từ kênh chat build trên Discord.
 @ui.builds.locked-sign-in-title	Đăng nhập vào PoV Link
 @ui.builds.locked-sign-in	Trình quản lý build mở sau khi bạn đăng nhập vào PoV Link qua Discord.
 @ui.builds.sign-in	Đăng nhập
@@ -18032,7 +17994,6 @@ Steady Swim	Bơi vững vàng
 @aim.VsDvergr	một dvergr
 @aim.VsFir	một cây linh sam
 @aim.VsFrozen	một mục tiêu bị đóng băng
-@aim.VsLowLife	một kẻ địch còn ít máu
 @aim.VsMagic	một sinh vật phép thuật
 @aim.VsMoving	một mục tiêu đang di chuyển
 @aim.VsOak	một cây sồi
@@ -18100,7 +18061,6 @@ Steady Swim	Bơi vững vàng
 @modknob.element.share.about	Phần đòn đánh của nó được chuyển thành nguyên tố của nó. Chung cho thiêu đốt, lạnh buốt, sốc điện và độc.
 @modknob.furious.speed	Tốc độ đánh
 @modknob.furious.speed.about	Nó tấn công thường xuyên hơn bao nhiêu.
-@modknob.greedy.leech	Máu hút được
 @modknob.greedy.leech.about	Phần sát thương nó gây ra được hút ngược lại.
 @modknob.hardy.regen	Hồi máu mỗi giây
 @modknob.hardy.regen.about	Phần máu tối đa nó hồi lại mỗi giây khi không ai đánh nó.
@@ -18269,7 +18229,6 @@ Steady Swim	Bơi vững vàng
 @subject.VsFir	lên cây linh sam
 @subject.VsForest	lên sinh vật Rừng Đen
 @subject.VsFrozen	lên mục tiêu bị đóng băng
-@subject.VsLowLife	lên kẻ địch còn ít máu
 @subject.VsMagic	lên sinh vật phép thuật
 @subject.VsMistlands	lên cư dân Vùng Sương Mù
 @subject.VsMountain	lên cư dân vùng Núi
@@ -19689,7 +19648,6 @@ Steady Swim	Bơi vững vàng
 @settings.key-tree-window.name	Cây nội tại
 @settings.key-tree-window.about	Mở và đóng cây
 @item.PT_SceptrePious.name	Quyền trượng của người mộ đạo
-@item.PT_SceptrePious.description	Quyền trượng của thầy tế. Nó đánh như chùy, gây sát thương đập; mỗi đòn còn giáng xuống Trừng phạt, một tia sét vàng đánh cạnh mục tiêu và thiêu đốt khu vực xung quanh. Trừng phạt gây sát thương sét và lửa; nó vừa là phép vừa là đòn giáng.
 @stat.StrikeTargets.ability	Mục tiêu đòn giáng
 @stat.StrikeTargets.fmt	{0} mục tiêu đòn giáng
 @tag.strike	đòn giáng
@@ -19775,8 +19733,6 @@ Steady Swim	Bơi vững vàng
 @stat.DrawStoredAim.fmt	Lăn né giữ nguyên mức kéo cung bạn đã đạt; giữ nó vẫn tiêu hao thể lực.
 @stat.EquipmentQuiverBolts.fmt	Các thuộc tính phụ chiến đấu dạng số của ống tên dành cho cung và mũi tên cũng áp dụng cho nỏ và tên nỏ. Số lượng đạn, sức chứa và quy tắc độc nhất không được sao chép.
 @stat.EquipmentQuiverImpulse.fmt	Tốc độ đạn từ ống tên của bạn trở thành mức tăng tương ứng cho đẩy lùi của mũi tên và tên nỏ phù hợp. Các nguồn tốc độ khác vẫn được giữ.
-@stat.FreeDualWield.fmt	Bạn có thể cầm một vũ khí một tay tương thích ở mỗi tay. Không thể dùng hai gậy phép cùng lúc.
-@stat.HeavyGrip.fmt	Bạn có thể cầm vũ khí hai tay bằng một tay, kể cả gậy phép; khi tay kia đang cầm vật gì đó, các đòn đánh của nó tốn nhiều thể lực hơn.
 @stat.JumpDodgeCarry.fmt	Nhảy vào cuối cú lăn né thủ công sẽ giữ lại quán tính ngang của nó. Độ cao nhảy và tầm nhảy vẫn được áp dụng.
 @stat.JumpFromSprint.fmt	Nhảy sẽ chuyển một phần quán tính chạy nước rút thành độ cao nhảy, làm giảm quãng đường bay ngang.
 @stat.KnockbackInvert.fmt	Các cú đẩy lùi của bạn kéo kẻ địch về phía nguồn xung lực; với đòn nện đất, đó là tâm vùng ảnh hưởng. Sức đẩy lùi làm lực kéo mạnh hơn. Miễn nhiễm dịch chuyển vẫn được giữ.
@@ -19790,12 +19746,10 @@ Steady Swim	Bơi vững vàng
 @stat.MasteryAlternative2.fmt	Đòn phụ trước đòn chính sẽ chuyển phần tụ lực đòn đánh của bạn sang đòn chính.
 @stat.MasteryArmourattacks1.fmt	Một phần sát thương đập mà đòn đánh nhận được từ giáp chuyển thành đẩy lùi. Giáp của bạn không đổi.
 @stat.MasteryArmourbreak2.fmt	Phá giáp để lại một mảnh vỡ trên mặt đất. Đánh trúng nó bằng đòn đánh hoặc phép để kích nổ.
-@stat.MasteryAttrs1.fmt	Sức mạnh đáp ứng một phần yêu cầu khéo léo của vũ khí hai tay tương thích.
 @stat.MasteryAuras1.fmt	Hào quang của bạn lấy đồng hành đã liên kết làm tâm thay vì bạn.
 @stat.MasteryAuras2.fmt	Hào quang của bạn không còn duy trì liên tục: đỡ đòn giải phóng nó thành một đợt bùng phát ngắn và mạnh hơn. Có thời gian hồi.
 @stat.MasteryBleed1.fmt	Đòn kết liễu bằng đòn chính chuyển một phần chảy máu còn lại của mục tiêu sang kẻ địch mới.
 @stat.MasteryBleed2.fmt	Chảy máu được thanh tẩy khỏi bạn để lại một phần trên mặt đất thành vùng chảy máu.
-@stat.MasteryBlock2.fmt	Khi cầm vũ khí một tay và khiên, đòn phụ trở thành cú đập khiên. Sát thương tăng theo sức đỡ đòn.
 @stat.MasteryCarry1.fmt	Đổi một phần sức mang tối đa lấy ngưỡng bền bỉ cao hơn.
 @stat.MasteryCarry2.fmt	Đẩy lùi của cú lao khiên tăng theo sức mang tối đa thay vì sức đỡ đòn.
 @stat.MasteryCharged1.fmt	Phần tụ lực chỉ bị tiêu bởi đòn phụ. Đòn chính giữ lại tụ lực nhưng không được lợi gì từ nó.
@@ -19851,7 +19805,6 @@ Steady Swim	Bơi vững vàng
 @stat.MovementCharge.fmt	Chạy nước rút đủ xa sẽ tụ lực cho đòn đánh tiếp theo. Thời gian hồi: 2 giây.
 @stat.ProjectileChainCreated.fmt	Nảy đạn có thể chọn bào tử, tinh thể băng và các mục tiêu chiến đấu khác do bạn và đồng minh tạo ra. Đòn trúng kích hoạt phản ứng thông thường của mục tiêu.
 @stat.ProjectileReturn.fmt	Lần nảy bật cuối cùng đưa đạn quay về bạn. Đạn quay về không gây hại cho chủ nhân và không còn nảy bật.
-@stat.ShieldThrow.fmt	Khi không có vũ khí nào khác sẵn sàng, đòn đánh sẽ ném khiên của bạn. Nó gây sát thương đập dựa trên sức đỡ đòn và được tính là đạn ném. Sau khi bay, khiên rơi xuống để nhặt lên; hiệu ứng quay về sẽ đưa chính chiếc khiên đó trở lại ô.
 @stat.SpellBlockAnchor.fmt	Bắt đầu niệm phép khi đang giơ khiên sẽ giữ đỡ đòn cho đến khi phép được tung ra, tốn nhiều eitr hơn. Không đỡ được từ mọi phía.
 @stat.SporeRelay.fmt	Khi bào tử của bạn nổ, nó cũng làm nổ các bào tử khác của bạn ở gần. Mỗi bào tử nổ một lần mỗi chuỗi và lan trạng thái bất lợi của nó; chuỗi không tạo bào tử mới.
 @stat.SprintGuard.fmt	Giơ khiên đỡ đòn không dừng chạy nước rút ngay lập tức: quán tính còn lại đẩy bạn tới trước một chút khi đang đỡ.
@@ -21570,7 +21523,6 @@ ui.stats.per-impale-on-target	mỗi đâm xuyên trên mục tiêu
 @mastery.affix.MasteryClubs2.1	Hệ số choáng nhận +{club.stagger-per-push|pct} mỗi điểm đẩy lùi được đổi
 @mastery.affix.MasteryMelee2.0	Thay {melee.push-share|pct} sát thương cận chiến cộng thêm của bạn bằng đẩy lùi
 @mastery.affix.MasteryMelee2.1	Nhận {melee.push-per-damage|num} đẩy lùi mỗi điểm sát thương được đổi
-@mastery.affix.MasteryAttrs1.0	{attrs.might-covers|pct} Sức mạnh của bạn cũng được tính vào yêu cầu Khéo léo của vũ khí hai tay tương thích
 @mastery.affix.MasteryAdrenaline1.0	Kích hoạt trang sức sẽ tụ lực cho đòn đánh tiếp theo của bạn
 @mastery.affix.MasteryAdrenaline1.1	×{adrenaline.flash-duration|num} thời gian hiệu lực của trang sức
 @mastery.affix.MasteryAdrenaline2.0	Chuyển {link.trinket-share|pct} thời gian hiệu lực trang sức đã kích hoạt cho đồng minh đã liên kết thay vì tự nhận
@@ -22046,7 +21998,6 @@ Weightless Hammer	Búa không trọng lượng
 @wiki.phantom-recursion.text	Đòn ma ảnh có thể kích hoạt đòn ma ảnh. Mỗi thế hệ kế tiếp nhân tỷ lệ kích hoạt của nó với hệ số được liệt kê; hình phạt tỷ lệ ma ảnh toàn cục riêng biệt cũng được áp dụng. Điều kiện "ở gần" giữ nguyên quy tắc điểm xuất phát đòn đánh hiện có.
 @wiki.charged-effects-double.title	Tụ lực bất kham
 @wiki.charged-effects-double.text	Gieo một lần cho đòn tụ lực gốc. Nếu thành công, nhân đôi các phần thưởng số và số lượng hiệu ứng bổ sung do tụ lực mang lại, bao gồm tiếng vọng, dư chấn và đòn ma ảnh. Đây không phải lần dùng đòn thứ hai. Quyền nhập lệnh, quy tắc mục tiêu, chi phí và thời gian trễ không nhân đôi.
-@stat.GuardAttackTeleportBehind.fmt	Tấn công từ thế đỡ đòn bằng dao đã tụ lực sẽ dịch chuyển bạn ra sau lưng kẻ địch ở gần đang ngắm
 @mastery.affix.GuardAttackTeleportBehind.0	Tấn công từ thế đỡ đòn bằng dao đã tụ lực sẽ dịch chuyển bạn ra sau lưng kẻ địch ở gần đang ngắm
 @stat.PhantomStrikeChance.fmt\t{0} Phantom strike chance
 @attr.PhantomStrikeChance.name\tPhantom strike chance
@@ -22364,7 +22315,6 @@ Weightless Hammer	Búa không trọng lượng
 @stat.DivineChance.fmt	{0} tỷ lệ thần thánh
 @stat.DivineVeinChance.ability	Tỷ lệ mạch thần thánh
 @stat.DivineVeinChance.fmt	{0} tỷ lệ để một đòn sét trời biến mạch azurite bạn đi qua thành thần thánh
-@stat.EffectDurationPct.fmt	{0} thời gian hiệu ứng
 @stat.EikthyrChainChance.fmt	{0} tỷ lệ thi triển Sét dây chuyền khi đánh trúng
 @stat.EikthyrWetStrike.fmt	Cứ mỗi 1.4 giây, sét đánh xuống một kẻ địch ướt ngẫu nhiên trong phạm vi {0} m
 @stat.EquipmentSlots.fmt	{0} ô trang bị
@@ -22381,14 +22331,11 @@ Weightless Hammer	Búa không trọng lượng
 @stat.LinkAdrenaline.ability	Adrenaline đồng minh
 @stat.LinkAdrenaline.fmt	Các hành động tạo adrenaline của đồng minh liên kết cũng cấp adrenaline cho người mang. Lượng nhận được qua chuyển giao không thể chuyển tiếp lần nữa.
 @stat.LinkNearby.ability	Liên kết lân cận
-@stat.LinkNearby.fmt	Đồng minh ở gần tự động được liên kết, độc lập với giới hạn liên kết thủ công.
 @stat.LinkPersistence.ability	Liên kết được ghi nhớ
 @stat.LinkPersistence.fmt	Liên kết của gậy phép duy trì năm giây sau lần tiếp xúc cuối. Các phần thưởng duy trì liên kết kéo dài thời gian này.
 @stat.LinkSpectralWeapon.ability	Đáp trả hồn ma
-@stat.LinkSpectralWeapon.fmt	Đòn đánh của đồng minh liên kết tung ra một đòn hồn ma bằng vũ khí của người mang vào cùng mục tiêu.
 @stat.LinkTransferPct.fmt	{0} hiệu ứng liên kết
 @stat.MinionInstability.ability	Tay sai bất ổn
-@stat.MinionInstability.fmt	Tay sai của bạn phát nổ khi máu xuống dưới 35% tối đa, gây sát thương lửa bằng 33% máu tối đa của chúng lên kẻ địch ở gần. Tay sai bị tiêu hao. Chỉ áp dụng cho tay sai do bạn triệu hồi. Thú nuôi và đồng hành không bị ảnh hưởng. Đòn kết liễu hoặc hết thời gian tồn tại mà chưa từng xuống máu thấp khi còn sống sẽ không gây nổ. Máu tay sai và các bổ trợ sát thương tay sai phù hợp tăng cường nó; bổ trợ phép/lửa của chính bạn không tự động chuyển sang.
 @stat.PenetrationPct.fmt	{0} xuyên kháng
 @stat.PortalRemoveAnywhere.ability	Thùng cổng dịch chuyển
 @stat.PortalRemoveAnywhere.fmt	Có thể tháo dỡ cổng dịch chuyển bằng búa mà không cần bàn chế tác ở gần; khi ở xa bàn chế tác, cổng bị tháo được đóng vào thùng cùng nhãn và chữ khắc, rồi có thể dựng lại từ thùng đó
@@ -22408,7 +22355,6 @@ Weightless Hammer	Búa không trọng lượng
 @stat.TrinketHandSlot.ability	Trang sức ở tay trống
 @stat.TrinketHandSlot.fmt	Thêm một ô trang sức. Khi có đồ, ô này chiếm tay phụ. Để trống ô sẽ giải phóng tay.
 @stat.WeaponThrow.ability	Ném vũ khí
-@stat.WeaponThrow.fmt	Đòn đánh phụ ném vũ khí đi
 @wiki.azurite.text	Đá của thợ khắc rune. Mạch azurite được đẽo bằng đục, không phải cuốc chim: mạch thường cho azurite, mạch biến chất cho azurite biến chất, mạch thần thánh cho azurite thần thánh. Lò nung azurite nghiền từng loại thành bột riêng, rồi Bàn thợ khắc rune biến bột thành rune.
 @wiki.azurite.title	Azurite
 @wiki.corruption.title	Biến chất
@@ -22643,7 +22589,6 @@ Weightless Hammer	Búa không trọng lượng
 @name.weight-behind-the-shield	Sức nặng sau khiên
 @name.weightless-hammer	Búa không trọng lượng
 @name.wolf-s-breath	Hơi thở sói
-@opt.o1604.extra	Sức mạnh đáp ứng một phần yêu cầu khéo léo của vũ khí hai tay tương thích.
 @opt.o1605.extra	Mỗi điểm Sức mạnh tăng ngưỡng bền bỉ thêm 0.0575.
 @opt.o1607.extra	Gậy liên kết có thể liên kết với người đồng hành được chỉ định thay vì người chơi. Thú nuôi thông thường và tay sai triệu hồi không thể liên kết. Áp dụng cùng tầm, thời gian duy trì và giới hạn mục tiêu.
 @opt.o1608.extra	Khi một đồng minh liên kết tự nguyện đánh vào khiên đang giơ, đồng minh đó bị phóng theo hướng đã chọn thay vì gây sát thương. Có thời gian hồi.
@@ -22831,7 +22776,6 @@ Weightless Hammer	Búa không trọng lượng
 @opt.o1847.extra	Có thể tẩm dầu vũ khí lên chùy.
 @opt.o1848.extra	Có thể tẩm dầu vũ khí lên nắm đấm.
 @opt.o1849.extra	Dầu tẩm vũ khí có thể cường hóa một số phép của gậy phép, tốn thêm eitr.
-@opt.o1850.extra	Sức mạnh đáp ứng một phần yêu cầu khéo léo của vũ khí hai tay tương thích.
 @opt.o1851.extra	Mỗi điểm Sức mạnh tăng ngưỡng bền bỉ thêm 0.0575.
 @opt.o1853.extra	Gậy liên kết có thể liên kết với người đồng hành được chỉ định thay vì người chơi. Thú nuôi thông thường và tay sai triệu hồi không thể liên kết. Áp dụng cùng tầm, thời gian duy trì và giới hạn mục tiêu.
 @opt.o1854.extra	Khi một đồng minh liên kết tự nguyện đánh vào khiên đang giơ, đồng minh đó bị phóng theo hướng đã chọn thay vì gây sát thương. Có thời gian hồi.
@@ -23123,7 +23067,6 @@ Weightless Hammer	Búa không trọng lượng
 @blight.notice.mother	Mẹ Sương Mù đang chờ bạn
 @blight.notice.spread	Sương Mù Tàn lụi đang lan rộng
 @cond.started-full-eitr	nếu bắt đầu khi đầy Eitr
-@cond.started-full-health	nếu bắt đầu khi đầy máu
 @cond.started-full-stamina	nếu bắt đầu khi đầy thể lực
 @item.packed-portal.desc	Một cổng dịch chuyển đã tháo rời và đóng vào thùng. Khi chọn trên thanh nhanh, nó mở chế độ xây dựng để dựng lại cổng, giữ nguyên tên và dòng khắc, không cần nguyên liệu hay bàn chế tác.
 @item.packed-portal.name	Cổng dịch chuyển đóng thùng
@@ -23340,7 +23283,6 @@ Weightless Hammer	Búa không trọng lượng
 @ui.source.projectile-from-this-node	đạn bổ sung từ nút này
 @ui.stats.bomb-target-radius	Bán kính tìm mục tiêu
 @ui.stats.from-equipped	từ {0} đang trang bị
-@ui.stats.immobilized-enemies-explode	Kẻ địch bị bất động phát nổ độc khi chết, gây {0} máu tối đa của chúng lên kẻ địch trong phạm vi {1} m
 @ui.stats.inventory-bomb-throw	Ném ngẫu nhiên một quả bom đang mang vào một kẻ địch ngẫu nhiên trong phạm vi {0} m. Thời gian hồi: {1} giây. Cần có bom thật trong hành trang.
 @ui.stats.on-item-types	trên {0}
 @ui.stats.per-each	mỗi {0}
@@ -26725,7 +26667,6 @@ who stands in the first rank	kẻ đứng ở hàng đầu
 @wiki.spore.title	Bào tử
 @wiki.spore.text	Bào tử mọc lên nơi đòn đánh của bạn chạm đất, tường, cây hoặc chướng ngại vật khác. Nó gây độc nhẹ cho kẻ địch gần đó. Khi bị phá hủy, nó nổ tung và lan chất độc cùng mọi trạng thái bất lợi trên nó sang kẻ địch xung quanh.
 @wiki.ice-crystal.title	Tinh thể băng
-@wiki.ice-crystal.text	Tinh thể băng mọc lên khi bạn đóng băng kẻ địch hoặc giết kẻ địch bằng băng giá, nếu nội tại của bạn cho phép. Đòn tấn công hoặc phép phá vỡ nó sẽ giải phóng một vụ nổ băng giá tích lũy lạnh buốt xung quanh.
 @wiki.endurance.title	Bền bỉ
 @power.hover-reset	Đặt lại sức mạnh quái vật về +0%
 @power.altar-reset-none	Không có gì để đặt lại: chưa có chiến lợi phẩm nào được dâng ở đây
