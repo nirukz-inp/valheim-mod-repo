@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-07T16:10:22.8882136Z",
+  "generatedAt": "2026-12-08T03:08:46.6874091Z",
   "files": [
     {
       "path": "BepInEx/config/adrian.valheim.marketplace.cfg",
@@ -895,9 +895,7 @@
     {
       "path": "BepInEx/config/avesatanas.senealui.povskills.cfg",
       "sha256": "e70cd01ee5d04d2ccf7105de6111925af2092a62f1233acddda5473e68ad7638",
-      "size": 25747,
-      "overwriteId": "e70cd01ee5d04d2c",
-      "preserve": true
+      "size": 25747
     },
     {
       "path": "BepInEx/config/Azumatt.AzuCraftyBoxes.cfg",
@@ -1663,7 +1661,6 @@
       "path": "BepInEx/config/seneaL.valheim.ui.cfg",
       "sha256": "c01ed8e4bf74822e712017c2b740ae444847464e838c41039be154a8a76ee2de",
       "size": 303645,
-      "overwriteId": "c01ed8e4bf74822e",
       "preserve": true
     },
     {
@@ -2375,7 +2372,6 @@
       "path": "BepInEx/config/treextr.pathofvalheiman.cfg",
       "sha256": "a59784879872de34eb4236a598091b0d150901b62d50f278e25a0bf766905366",
       "size": 214210,
-      "overwriteId": "a59784879872de34",
       "preserve": true
     },
     {
@@ -2627,6 +2623,31 @@
       "path": "BepInEx/plugins/CW_Jesse-BetterNetworking_Valheim/README.md",
       "sha256": "5a8065279400115f0208b45198328e5b2ae9510c465ebdd3c1d66fefedb2025a",
       "size": 4356
+    },
+    {
+      "path": "BepInEx/plugins/JereKuusela-Server_devcommands/CHANGELOG.md",
+      "sha256": "588881ff2ee5bf1ce526802e0a1f5483dd42184b919e02865b4ecd94b87b1803",
+      "size": 3408
+    },
+    {
+      "path": "BepInEx/plugins/JereKuusela-Server_devcommands/icon.png",
+      "sha256": "34a7487c980c49a20c9f4ccf81ceaf3ed1d76febd19d74c09afaa98c03568a8e",
+      "size": 95290
+    },
+    {
+      "path": "BepInEx/plugins/JereKuusela-Server_devcommands/manifest.json",
+      "sha256": "493d987bc38df765e3b846e05896ed8a7916e5ed440d52b0a81d3c948f4549a4",
+      "size": 265
+    },
+    {
+      "path": "BepInEx/plugins/JereKuusela-Server_devcommands/README.md",
+      "sha256": "b6e84cd563bf39a50469a23ff8b4da8e4b887c9c1a3bbb2d090b470dcd58c4fd",
+      "size": 703
+    },
+    {
+      "path": "BepInEx/plugins/JereKuusela-Server_devcommands/ServerDevcommands.dll",
+      "sha256": "3aac8fe109f7e81a2456d966edcf3fb1a369d8a02e208593f6f6b8d7ae5e422b",
+      "size": 605696
     },
     {
       "path": "BepInEx/plugins/M2Valheim-SocialSystem/CHANGELOG.md",
